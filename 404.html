@@ -181,11 +181,21 @@ a{color:inherit}
   </div>
 </footer>
 <style>
-.js-rv .rv{opacity:0;translate:0 28px;transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms),translate .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.js-rv .rv{opacity:0;translate:0 16px;transition:opacity .45s ease var(--d,0ms),translate .55s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
 .js-rv .rv.in{opacity:1;translate:none}
 .js-rv .st.rv{translate:none;scale:.55;transition:opacity .35s ease var(--d,0ms),scale .5s cubic-bezier(.34,1.56,.64,1) var(--d,0ms)}
 .js-rv .st.rv.in{scale:1}
+.js-rv .rv.fast{transition-duration:.15s;transition-delay:0s}
 @media print{.js-rv .rv{opacity:1!important;translate:none!important;scale:1!important}}
+/* headings: each word rises into place */
+.js-rv .hw{display:inline-block;vertical-align:top;overflow:hidden;padding:.12em .14em .16em 0;margin:-.12em -.14em -.16em 0}
+.js-rv .hw>span{display:inline-block;translate:0 110%;transition:translate .75s cubic-bezier(.2,.8,.2,1) var(--d,0ms)}
+.js-rv .hup .hw>span{translate:none}
+.js-rv .hdone .hw{overflow:visible}
+.js-rv .hfast .hw>span{transition:none}
+/* scroll progress: the line under the menu fills orange as you go */
+.nav .llbar{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--loud);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+@media print{.js-rv .hw>span{translate:none!important}.llbar{display:none}}
 </style>
 <svg class="grain" aria-hidden="true"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
 <script>
@@ -194,13 +204,52 @@ a{color:inherit}
   // gentle reveal as you scroll; off for anyone who has turned motion off
   if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
     d.documentElement.classList.add('js-rv');
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('in');io.unobserve(t);
-      t.addEventListener('transitionend',function done(){t.classList.remove('rv','in');t.style.removeProperty('--d');t.removeEventListener('transitionend',done)});}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
-    ['.wall .h2,.wall .body','.st','.svc .intro','.pl','.ex','.range .intro','.look','.how .h2','.stop','.work .h2','.case','.about .grid > *','.faq .h2','details','.cta .head','.enq','.reach',
-     '.cs-band .h2','.cs-card','.cs-shot','.cs-site figure','.cs-out','.cs-next'].forEach(function(sel){
-      d.querySelectorAll(sel).forEach(function(el,i){el.classList.add('rv');el.style.setProperty('--d',(i%6)*70+'ms');io.observe(el)});
+    // a quick flick skips the show, so nothing is ever left blank while you scroll
+    var vel=0,ly=scrollY,lt=Date.now();
+    addEventListener('scroll',function(){var n=Date.now(),dt=n-lt;if(dt>0)vel=Math.abs(scrollY-ly)/dt;ly=scrollY;lt=n},{passive:true});
+    var quick=function(){return vel>1.8&&Date.now()-lt<150};
+    var io=new IntersectionObserver(function(es){var k=0,q=quick();es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;io.unobserve(t);
+      if(q)t.classList.add('fast');else t.style.setProperty('--d',Math.min(k++,4)*60+'ms');
+      t.classList.add('in');
+      t.addEventListener('transitionend',function done(ev){if(ev.target!==t)return;t.classList.remove('rv','in','fast');t.style.removeProperty('--d');t.removeEventListener('transitionend',done)});
+    })},{rootMargin:'0px 0px 12% 0px',threshold:0});
+    ['.wall .body','.st','.svc .intro p','.pl','.ex','.range .intro p','.look','.stop','.case','.about .me','.about .grid > div:not(.me) > :not(h2)','details','.cta .head p','.enq','.reach',
+     '.cs-card','.cs-shot','.cs-site figure','.cs-out','.cs-next'].forEach(function(sel){
+      d.querySelectorAll(sel).forEach(function(el){el.classList.add('rv');io.observe(el)});
     });
     setTimeout(function(){d.querySelectorAll('.rv:not(.in)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('in')})},1500);
+    // three big headings: the words rise up one after another
+    var ho=new IntersectionObserver(function(es){var q=quick();es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target,n=t.querySelectorAll('.hw').length;ho.unobserve(t);
+      if(q){t.classList.add('hfast','hup','hdone');return}
+      t.classList.add('hup');setTimeout(function(){t.classList.add('hdone')},800+n*90)})},{rootMargin:'0px 0px -5% 0px',threshold:.1});
+    d.querySelectorAll('#h-wall,#h-work,#h-cta').forEach(function(h){
+      var k=0;
+      (function walk(n){Array.prototype.slice.call(n.childNodes).forEach(function(c){
+        if(c.nodeType===1){walk(c);return}
+        if(c.nodeType!==3||!c.textContent.trim())return;
+        var fr=d.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(function(p){
+          if(!p)return;
+          if(/^\s+$/.test(p)){fr.appendChild(d.createTextNode(p));return}
+          var o=d.createElement('span'),i=d.createElement('span');o.className='hw';i.textContent=p;i.style.setProperty('--d',(k++*90)+'ms');o.appendChild(i);fr.appendChild(o);
+        });
+        c.parentNode.replaceChild(fr,c);
+      })})(h);
+      ho.observe(h);
+    });
+    // how it works: the steps light up one by one
+    var so=new IntersectionObserver(function(es){var q=quick();es.forEach(function(e){if(e.isIntersecting){if(q)e.target.classList.add('fast');e.target.classList.add('go');so.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px',threshold:.2});
+    d.querySelectorAll('.steps').forEach(function(s){so.observe(s)});
+    // the Saves badge shakes once when the prices come into view
+    var fo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('shake');fo.unobserve(e.target)}})},{threshold:1});
+    d.querySelectorAll('.tier .flag').forEach(function(f){fo.observe(f)});
+  }
+  // progress line under the menu
+  var nav=d.querySelector('.nav');
+  if(nav){
+    var bar=d.createElement('i'),tk=0;bar.className='llbar';bar.setAttribute('aria-hidden','true');nav.appendChild(bar);
+    var upd=function(){tk=0;var m=d.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?Math.min(1,Math.max(0,scrollY/m)):0)+')'};
+    addEventListener('scroll',function(){if(!tk){tk=1;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
   }
   // enquiry form: sends straight to Stevie's Google Form, stays on the page
   var f=d.getElementById('enq');
