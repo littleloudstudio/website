@@ -16,17 +16,30 @@
 <meta property="og:url" content="https://littleloud.studio/privacy">
 <meta property="og:image" content="https://littleloud.studio/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800;900&family=DM+Mono:wght@500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-<style>
+<link rel="preload" href="/fonts/big-shoulders-latin-2c1856.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/dm-sans-latin-b9df62.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family:'Big Shoulders';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-latin-ext-64b517.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face {font-family:'Big Shoulders';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-latin-2c1856.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face {font-family:'Big Shoulders';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/big-shoulders-latin-ext-64b517.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face {font-family:'Big Shoulders';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/big-shoulders-latin-2c1856.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face {font-family:'DM Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/dm-mono-latin-ext-b219a4.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face {font-family:'DM Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/dm-mono-latin-9bb717.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face {font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dm-sans-latin-ext-33d679.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face {font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dm-sans-latin-b9df62.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face {font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/dm-sans-latin-ext-33d679.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face {font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/dm-sans-latin-b9df62.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face {font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/dm-sans-latin-ext-33d679.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face {font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/dm-sans-latin-b9df62.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face {font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin-ext-4bed00.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face {font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin-99cc6e.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
 /* VOICE occasion: a confident little creative studio, cheeky and warm, plain-spoken
    IDEA a screen-printed gig poster from an Ouseburn / Northern Quarter print shop: black outline, one loud ink slightly off-register, paper stock, stickers slapped on
    PICTURE a small shopfront blasting sound waves, carrying a website, a brand card, a social post and a camera across the page
    COLOUR paper #F3ECDF ground, ink #141414 outlines, loud orange #FF4B1F off-register ink, tile green #1E4D3A for depth
    TYPE Big Shoulders 900 outlined for display, DM Sans for text, Instrument Serif italic only in the logo
    LAYOUT title across the top, scene full width beneath; phone stacks title, scene, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#F3ECDF,#141414);--ink:light-dark(#141414,#F3ECDF);--card:light-dark(#FBF7EF,#1E1C19);--line:light-dark(#141414,#F3ECDF);--soft:light-dark(#46403A,#D3CABC);--loud:#FF4B1F;--green:light-dark(#1E4D3A,#2E6B52);--glass:light-dark(#DCE7E2,#2A3A34)}
+:root{color-scheme:light;--bg:light-dark(#F3ECDF,#141414);--ink:light-dark(#141414,#F3ECDF);--card:light-dark(#FBF7EF,#1E1C19);--line:light-dark(#141414,#F3ECDF);--soft:light-dark(#46403A,#D3CABC);--loud:#FF4B1F;--green:light-dark(#1E4D3A,#2E6B52);--glass:light-dark(#DCE7E2,#2A3A34)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px;scroll-behavior:smooth}
@@ -153,25 +166,40 @@ a{color:inherit}
   <div class="wrap prose">
     <p class="crumb"><a href="./">Home</a> / Privacy</p>
     <h1 id="h-priv" class="big" style="font-size:clamp(48px,8vw,104px);line-height:.88">Privacy</h1>
-    <p style="margin-top:22px">The short version... I only collect what I need to get back to you and do the work, I keep it safe, and I never sell it or pass it on to anyone for marketing.</p>
+    <p style="margin-top:22px">The short version... I only collect what I need to get back to you and do the work. I keep it safe, I'm the only one who looks at it, and I never sell it or pass it on for anyone's marketing.</p>
     <h2>Who I am</h2>
     <p>Little Loud Studio is the trading name of Steven (Stevie) Malcolm, based in Gateshead in the North East of England. If you've got any questions about your information, email <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a>.</p>
     <h2>What I collect</h2>
     <ul>
       <li>What you send me through the enquiry form: your name, business name, email, phone number and anything you tell me about your project.</li>
+      <li>If you book a free chat: your name, your email and the time you picked.</li>
       <li>Emails and messages you send me directly.</li>
       <li>If we work together, the details I need to do the job and invoice you.</li>
     </ul>
-    <h2>Why</h2>
-    <p>To reply to your enquiry, give you a price and, if you go ahead, to do the work and keep proper business records. I won't add you to a mailing list unless you ask me to.</p>
-    <h2>Where it's kept</h2>
-    <p>Enquiries go into my Google Workspace account (Google Forms, Sheets and Gmail), which is password protected. If you book a call, that goes through Google Calendar. The website itself is hosted on GitHub Pages and the fonts load from Google Fonts, so like most websites, those services will see your IP address when the page loads.</p>
+    <h2>Why I use it, and what lets me</h2>
+    <p>Data protection law says I need a proper reason for using your information. It's called a lawful basis, and here are mine:</p>
+    <ul>
+      <li><b>Replying to you and giving you a price.</b> You've asked me to, so I use your details to do what you've asked before we agree any work. If we go ahead, I use them to do the job we've agreed.</li>
+      <li><b>Keeping records.</b> The law says I have to keep invoices and business records for tax.</li>
+      <li><b>Running the business sensibly.</b> Things like one quick follow-up on a quote, or counting how many people visit the site. That's called legitimate interests... it's low-key, it's what you'd expect, and you can tell me to stop any time.</li>
+    </ul>
+    <p>I won't add you to a mailing list unless you ask me to.</p>
+    <h2>Who helps me, and where it's kept</h2>
+    <p>I use a few services to run things. They only handle your information to provide their service to me:</p>
+    <ul>
+      <li><b>Google Workspace</b> (Forms, Sheets, Gmail, Calendar and Meet). This is where enquiries, emails and booked chats live, and it's password protected.</li>
+      <li><b>GitHub Pages</b> hosts this website. Like any web host, it sees your IP address when a page loads.</li>
+      <li><b>Cloudflare Web Analytics</b> counts visits. There's more on that below.</li>
+      <li><b>AI tools, like Claude.</b> I use AI tools to help me write replies, quotes and work, so details from your enquiry can go through them. I only put in what's needed for the job.</li>
+    </ul>
+    <p>Some of these companies are based in the US, so your information may be handled there. When it is, they rely on the safeguards UK law asks for, like the UK-US data bridge or standard contract clauses.</p>
     <h2>Visitor counts</h2>
-    <p>To see how many people visit and which pages they look at, I use Cloudflare Web Analytics. It doesn't use cookies, doesn't follow you around other websites and doesn't build a profile of you. I only ever see totals, like how many visits a page got and roughly which country they came from. This site doesn't set any cookies and doesn't use ads.</p>
+    <p>To see how many people visit and which pages they look at, I use Cloudflare Web Analytics. It doesn't use cookies, doesn't follow you around other websites and doesn't build a profile of you. I only ever see totals, like how many visits a page got and roughly which country they came from.</p>
+    <p>This site doesn't set any cookies and doesn't use ads. The fonts are hosted here too, so nothing loads from Google when you visit.</p>
     <h2>How long I keep it</h2>
     <p>Enquiries that don't go anywhere are deleted after 12 months. If we work together, I keep project and invoice records for as long as the law says I have to for tax, which is usually six years.</p>
     <h2>Your rights</h2>
-    <p>You can ask to see what I hold about you, ask me to correct it, or ask me to delete it. Just email <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a>. If you're not happy with how I've handled your information, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
+    <p>You can ask to see what I hold about you, ask me to correct it or delete it, ask me to stop using it, or ask for a copy to take somewhere else. Just email <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a> and I'll sort it within a month. If you're not happy with how I've handled your information, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
     <p style="margin-top:32px;color:var(--soft)">Last updated December 2026.</p>
   </div>
 </section>
