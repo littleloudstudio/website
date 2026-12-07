@@ -19,7 +19,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Little Loud Studio","url":"https://littleloud.studio/","logo":"https://littleloud.studio/apple-touch-icon.png","image":"https://littleloud.studio/og.png","email":"hello@littleloud.studio","description":"A small creative studio making logos, brands, websites and social media for independent businesses in the North East of England.","founder":{"@type":"Person","name":"Stevie Malcolm"},"areaServed":[{"@type":"City","name":"Newcastle upon Tyne"},{"@type":"City","name":"Gateshead"},{"@type":"AdministrativeArea","name":"North East England"}],"knowsAbout":["Logo design","Branding","Web design","Social media management","Photography"],"sameAs":["https://www.instagram.com/littleloud.studio/","https://www.facebook.com/littleloudstudio"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Little Loud Studio","url":"https://littleloud.studio/","logo":"https://littleloud.studio/apple-touch-icon.png","image":"https://littleloud.studio/og.png","email":"hello@littleloud.studio","description":"A small creative studio making logos, brands, websites and social media for independent businesses in the North East of England.","foundingDate":"2026","founder":{"@type":"Person","name":"Stevie Malcolm"},"areaServed":[{"@type":"City","name":"Newcastle upon Tyne"},{"@type":"City","name":"Gateshead"},{"@type":"AdministrativeArea","name":"North East England"}],"knowsAbout":["Logo design","Branding","Web design","Social media management","Photography"],"sameAs":["https://www.instagram.com/littleloud.studio/","https://www.facebook.com/littleloudstudio"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -94,13 +94,19 @@ a{color:inherit}
 .hero .lede{font-size:clamp(18px,1.6vw,21px);max-width:36ch}
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
 .hero .for{margin-top:18px;font-size:15px;color:var(--soft);max-width:40ch}
+.est{display:inline-flex;align-items:stretch;margin:0 0 22px;border:3px solid var(--line);border-radius:999px;overflow:hidden;box-shadow:4px 4px 0 var(--line);rotate:-2.5deg;font-family:"DM Mono",monospace;font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.est span{display:flex;align-items:center;padding:8px 14px}
+.est .yr{background:var(--loud);color:#141414;border-right:3px solid var(--line)}
+.est .tx{background:var(--card);color:var(--ink)}
+@media(max-width:480px){.est{font-size:11px;letter-spacing:.08em}.est span{padding:7px 10px}}
 .scene{display:block;width:100%;height:clamp(240px,34vw,440px);margin-top:clamp(20px,3vw,40px)}
 @media(max-width:860px){.hero .top{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band hero" aria-labelledby="h-hero">
   <div class="wrap">
     <div class="top">
-      <h1 id="h-hero" class="big">Small business.<br>Big noise.</h1>
+      <div><p class="est"><span class="yr">Est. 2026</span><span class="tx">Brand new. Not new to this.</span></p>
+      <h1 id="h-hero" class="big">Small business.<br>Big noise.</h1></div>
       <div>
         <p class="lede">I'm Stevie, and Little Loud is my little studio for independent businesses. Logos, websites, social media... the lot. All done properly, so more people notice you and walk through the door.</p>
         <div class="ctas"><a class="btn loud" href="#contact">Start a project</a><a class="btn" href="#concept">Have a look around</a></div>
@@ -692,7 +698,7 @@ details p{padding:0 20px 20px;color:var(--soft)}
       <svg viewBox="0 0 220 220" aria-hidden="true"><g fill="#FF4B1F" transform="translate(10 10)"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="#141414" stroke="#F3ECDF" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="none" stroke="#F3ECDF" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"/><path d="M138 60A34 34 0 0 1 138 108"/><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"/></g></svg>
       <span class="l1">little</span><span class="l2">LOUD</span><span class="l3">STUDIO</span>
     </a>
-    <small>Logos, websites and social media for North East businesses · © 2026 Little Loud Studio · <a href="privacy.html">Privacy</a></small>
+    <small>Logos, websites and social media for North East businesses · Est. 2026 · <a href="privacy.html">Privacy</a></small>
   </div>
 </footer>
 
