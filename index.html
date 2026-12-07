@@ -478,7 +478,7 @@ a{color:inherit}
         <figcaption class="cap"><span><b>Rerun</b> · vintage and reworked</span><small>Logo · tissue wrap · swing tags</small></figcaption>
       </figure>
       <figure class="look">
-        <div class="art"><svg viewBox="0 0 360 460" role="img" aria-label="Night Shift tattoo studio. A fine-line moth with dotwork shading flies up towards a hanging bulb, above the name in a sharp modern blackletter.">
+        <div class="art has-peek"><svg viewBox="0 0 360 460" role="img" aria-label="Night Shift tattoo studio. A fine-line moth with dotwork shading flies up towards a hanging bulb, above the name in a sharp modern blackletter.">
   <defs>
     <clipPath id="nsFc"><path d="M104 58C130 38 166 27 193 30C189 52 177 78 160 97C138 99 118 95 106 85Z"/></clipPath>
     <clipPath id="nsHc"><path d="M106 84C126 92 150 100 158 116C162 132 150 148 132 150C118 150 108 140 106 128C104 112 104 98 106 84Z"/></clipPath>
@@ -516,7 +516,7 @@ a{color:inherit}
   <text x="180" y="366" text-anchor="middle" fill="#E9E1D0" style="font:600 50px 'Grenze Gotisch',serif">Night Shift</text>
   <text x="182" y="392" text-anchor="middle" fill="#E9E1D0" style="font:600 9.5px 'Inter Tight',sans-serif;letter-spacing:4.5px">TATTOO · UPSTAIRS</text>
   <text x="181" y="436" text-anchor="middle" fill="#E9E1D0" opacity=".62" style="font:500 8.5px 'Inter Tight',sans-serif;letter-spacing:2px">FINE LINE · BLACKWORK · WALK-INS FRIDAYS</text>
-</svg></div>
+</svg><a class="peek" href="work/img/nightshift-window.jpg" data-pop="ns-window" aria-haspopup="dialog" aria-label="See it on a shop window: Night Shift"><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5"/><path d="M4 9.5V20h16V9.5"/><path d="M10 20v-6h4v6"/></svg>See it on a shop window</span></a></div>
         <figcaption class="cap"><span><b>Night Shift</b> · tattoo studio</span><small>Logo · window sign · aftercare cards</small></figcaption>
       </figure>
       <figure class="look">
@@ -990,5 +990,51 @@ details p{padding:0 0 24px;max-width:60ch}
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74f497ec7c5049b789f3282fe571bbc5"}'></script><!-- End Cloudflare Web Analytics -->
+<dialog class="pop" id="ns-window" aria-labelledby="ns-window-t">
+  <div class="pop-in">
+    <button class="pop-x" type="button" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <img src="work/img/nightshift-window.jpg" srcset="work/img/nightshift-window-sm.jpg 1000w, work/img/nightshift-window.jpg 2000w" sizes="(max-width: 1200px) 96vw, 1160px" width="2000" height="1333" loading="lazy" decoding="async" alt="A black painted shopfront. The big window has the Night Shift moth flying up to a hanging bulb, with the name underneath, all cut in cream vinyl. The door glass has the name again, smaller.">
+    <div class="txt">
+      <h3 id="ns-window-t">Night Shift on the glass</h3>
+      <p>The moth and bulb cut in cream vinyl on a black shopfront... with the name again on the door so you know you've found it. One colour, so any sign maker can cut it.</p>
+      <p class="credit">Shopfront photo by Maria Lupan on Unsplash. Night Shift is a made-up brand.</p>
+    </div>
+  </div>
+</dialog>
+<style>
+.look .art.has-peek{position:relative}
+.peek{position:absolute;inset:0;z-index:1}
+.peek span{position:absolute;top:14px;left:50%;translate:-50% 0;display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border:2px solid #141414;border-radius:999px;background:#FF4B1F;color:#141414;font:500 11px/1 "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:3px 3px 0 #141414;transition:scale .15s}
+.peek:hover span{scale:1.05}
+.peek:focus-visible{outline:none}
+.peek:focus-visible span{outline:3px solid #F3ECDF;outline-offset:3px}
+dialog.pop{padding:0;border:0;border-radius:6px;background:#0D0D0F;color:#F3ECDF;width:min(1160px,calc(100vw - 24px),max(320px,calc((100dvh - 200px) * 1.5)));max-width:none;max-height:calc(100dvh - 24px);overflow:auto;box-shadow:8px 8px 0 #FF4B1F}
+dialog.pop::backdrop{background:rgba(10,10,12,.84)}
+dialog.pop[open]{animation:llpop .45s cubic-bezier(.34,1.56,.64,1)}
+html:has(dialog.pop[open]){overflow:hidden}
+.pop-in{position:relative}
+.pop img{display:block;width:100%;height:auto;background:#1A1A1C}
+.pop .txt{display:grid;gap:8px;padding:18px 22px 22px}
+.pop h3{margin:0;font:900 clamp(26px,3vw,36px)/1 "Big Shoulders",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;color:#F3ECDF}
+.pop .txt p{margin:0;max-width:68ch;font-size:16px;line-height:1.45;color:#C9C0B2}
+.pop .txt .credit{font-size:13px;color:#A39A8D}
+.pop-x{position:absolute;top:12px;right:12px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:2px solid #141414;border-radius:999px;background:#FF4B1F;color:#141414;cursor:pointer;box-shadow:3px 3px 0 #141414}
+.pop-x:hover{scale:1.06}
+.pop-x:focus-visible{outline:3px solid #F3ECDF;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){dialog.pop[open]{animation:none}.peek span,.pop-x{transition:none}}
+</style>
+<script>
+(function(){
+  var d=document;if(!window.HTMLDialogElement)return;var last=null;
+  d.addEventListener('pointerover',function(e){var t=e.target.closest&&e.target.closest('[data-pop]');if(!t)return;var dl=d.getElementById(t.getAttribute('data-pop'));var im=dl&&dl.querySelector('img[loading=lazy]');if(im)im.loading='eager'});
+  d.addEventListener('click',function(e){
+    var t=e.target.closest('[data-pop]');
+    if(t){var dl=d.getElementById(t.getAttribute('data-pop'));if(dl&&dl.showModal){e.preventDefault();last=t;dl.showModal()}return}
+    var p=e.target.closest('dialog.pop');
+    if(p&&(e.target===p||e.target.closest('.pop-x')))p.close();
+  });
+  d.querySelectorAll('dialog.pop').forEach(function(dl){dl.addEventListener('close',function(){if(last){last.focus();last=null}})});
+})();
+</script>
 </body>
 </html>
