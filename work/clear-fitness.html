@@ -26,7 +26,7 @@
    COLOUR paper #F3ECDF ground, ink #141414 outlines, loud orange #FF4B1F off-register ink, tile green #1E4D3A for depth
    TYPE Big Shoulders 900 outlined for display, DM Sans for text, Instrument Serif italic only in the logo
    LAYOUT title across the top, scene full width beneath; phone stacks title, scene, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#F3ECDF,#141414);--ink:light-dark(#141414,#F3ECDF);--card:light-dark(#FBF7EF,#1E1C19);--line:light-dark(#141414,#F3ECDF);--soft:light-dark(#5A544B,#C9C0B2);--loud:#FF4B1F;--green:light-dark(#1E4D3A,#2E6B52);--glass:light-dark(#DCE7E2,#2A3A34)}
+:root{color-scheme:light dark;--bg:light-dark(#F3ECDF,#141414);--ink:light-dark(#141414,#F3ECDF);--card:light-dark(#FBF7EF,#1E1C19);--line:light-dark(#141414,#F3ECDF);--soft:light-dark(#46403A,#D3CABC);--loud:#FF4B1F;--green:light-dark(#1E4D3A,#2E6B52);--glass:light-dark(#DCE7E2,#2A3A34)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px;scroll-behavior:smooth}
@@ -43,7 +43,7 @@ a{color:inherit}
 .btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--line)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--loud);outline-offset:3px}
 .btn.loud{background:var(--loud);color:#141414}
-.grain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;opacity:.07;mix-blend-mode:multiply;z-index:50}
+.grain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;opacity:.07;mix-blend-mode:multiply;z-index:-1}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 .nav{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:3px solid var(--line);padding-inline:max(5vw,16px)}
@@ -132,7 +132,7 @@ a{color:inherit}
       <span class="l1">little</span><span class="l2">LOUD</span><span class="l3">STUDIO</span>
     </a>
     <nav class="links" aria-label="Main">
-      <a href="../#services">What we make</a>
+      <a href="../#services">What I make</a>
       <a href="../#work">Work</a>
       <a href="../#about">About</a>
       <a class="btn loud" href="../#contact">Start a project</a>
@@ -154,7 +154,7 @@ a{color:inherit}
   </div>
 </section>
 <div class="cs-cover" style="background:#0E0E0E">
-  <img src="img/cf-logo.png" width="640" height="504" alt="Clear Fitness logo">
+  <img src="img/cf-logo.svg" width="640" height="504" alt="Clear Fitness logo">
 </div>
 <section class="band cs-band" aria-labelledby="h-job">
   <div class="wrap cs-two">
@@ -210,7 +210,7 @@ a{color:inherit}
       <svg viewBox="0 0 220 220" aria-hidden="true"><g fill="#FF4B1F" transform="translate(10 10)"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="#141414" stroke="#F3ECDF" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="none" stroke="#F3ECDF" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"/><path d="M138 60A34 34 0 0 1 138 108"/><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"/></g></svg>
       <span class="l1">little</span><span class="l2">LOUD</span><span class="l3">STUDIO</span>
     </a>
-    <small>Logos, websites and social media for North East businesses · © 2026 Little Loud Studio · <a href="../privacy.html">Privacy</a></small>
+    <small>Logos, websites and social media for North East businesses · Est. 2026 · <a href="../privacy.html">Privacy</a></small>
   </div>
 </footer>
 <style>
