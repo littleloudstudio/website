@@ -318,6 +318,66 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 .hv-soc .i3{right:0;top:20%;width:42%;rotate:5deg;z-index:3}
 @media(max-width:860px){.svc-top{grid-template-columns:minmax(0,1fr)}.hero-vis{max-width:540px}}
 </style>
+<style>
+/* ===== v9: calmer movement ===== */
+#arcs path{animation:none!important}
+@keyframes llbob9{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(calc(var(--bx,0px) * .5),calc(var(--by,-14px) * .5)) rotate(calc(var(--br,2deg) * .5))}}
+.scene .bob{animation-name:llbob9!important;animation-duration:calc(var(--bt,6s) * 2.8)!important}
+.badge text,.look.wide .art img,.hero h1.big,.hero .est,.tier .flag.shake,.js-rv .steps.go b{animation:none!important}
+.js-rv .steps b,.js-rv .steps span{opacity:1!important;translate:none!important;transition:none!important}
+.js-rv .rv{translate:0 8px}
+@keyframes llfade9{from{opacity:0}to{opacity:1}}
+dialog.pop[open]{animation:llfade9 .25s ease-out}
+.pl,.ex,.tier,.case,.look .art{transition:none!important}
+.pl:hover,.ex:hover,.tier:hover,.look:hover .art{translate:none!important;box-shadow:none!important}
+.case:hover{translate:none!important;box-shadow:8px 8px 0 var(--line)!important}
+
+/* ===== v9: orange means click me ===== */
+.quote,.cs-say .quote{border-left-color:var(--line)}
+.rules li::before,.mnav .msub a::before{background:var(--green)}
+.prices .tag,.mk .tag{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.est .yr{background:var(--ink);color:var(--bg)}
+.foot.v8 .fh{color:#A39A8D}
+.state.live{background:var(--green);color:#F3ECDF}
+.steps li:last-child b{background:var(--green);color:#F3ECDF}
+.tier.hot{box-shadow:none}
+.tier.hot h3,.tier.hot .price b{color:#F3ECDF}
+.tier .flag{background:#F3ECDF;color:#141414}
+.pop-hit span,.pop-x{background:#F3ECDF}
+dialog.pop{box-shadow:none}
+.tick{box-shadow:none}.tick .amt{color:#F3ECDF}.tick .tag{background:transparent;color:#F3ECDF}
+/* no hard shadows on pictures, forms or boxes; buttons and stickers keep theirs */
+.me img,.hero-vis img,.cs-shot,.cs-site figure,.gal img,.real .cs-cover,.gg-work img,.enq,.cs-out{box-shadow:none!important}
+/* endings: tile green, with the orange kept for the button */
+.cs-next,.cta{background:var(--green);color:#F3ECDF}
+.cs-next h2,.cta h2{color:#F3ECDF;-webkit-text-stroke:3px #141414;text-shadow:6px 6px 0 var(--loud)}
+.cs-next p,.cta p,.cta .head p{color:#E4EEE8}
+.cs-next .btn.dark,.enq .btn.ink{background:var(--loud);color:#141414;border-color:#141414;box-shadow:5px 5px 0 #141414}
+.cs-next .btn{background:#FBF7EF;color:#141414}
+.cs-next .svc-more .btn{background:none;color:#F3ECDF}
+.cta .enq{border-color:#141414}
+
+/* ===== v9: easier headlines on phones ===== */
+@media(max-width:640px){
+.hero h1.big{color:var(--ink);-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--loud)}
+.cs-next h2,.cta h2{-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--loud)}
+}
+/* ===== v9: fewer tiny capitals ===== */
+.mk .swipe{text-transform:none;letter-spacing:0;font-family:"DM Sans",sans-serif;font-size:15px}
+
+/* ===== v9 social page: a month on a page ===== */
+.cal{margin-top:36px;border:3px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.cal-h,.cal-w{display:grid;grid-template-columns:96px repeat(3,minmax(0,1fr))}
+.cal-h span{padding:12px 16px;border-bottom:3px solid var(--line);font-weight:700;font-size:15px}
+.cal-w+.cal-w{border-top:2px solid var(--line)}
+.cal-w .wk{padding:16px;border-right:2px solid var(--line);font-weight:700;font-size:15px;color:var(--soft)}
+.day{display:flex;gap:14px;align-items:center;padding:14px 16px;min-height:104px}
+.day+.day{border-left:2px solid #D9D2C4}
+.day img{flex:none;width:64px;height:80px;object-fit:cover;border:2px solid var(--line);border-radius:6px;background:#fff}
+.day b{display:block;font-size:16px;line-height:1.25}
+.day small{display:block;color:var(--soft);font-size:15px;line-height:1.3;margin-top:2px}
+@media(max-width:700px){.cal-h,.cal-w{grid-template-columns:repeat(3,minmax(0,1fr))}.cal-h .wkh,.cal-w .wk{display:none}.day{flex-direction:column;align-items:flex-start;gap:8px;padding:10px}.day+.day{border-left:2px solid #D9D2C4}.day img{width:100%;height:auto;aspect-ratio:4/5}.day b{font-size:14px}.day small{font-size:13px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -358,7 +418,7 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
       <p class="lede">Stay Loud is me looking after your Facebook and Instagram... 12 posts a month that sound like you, made from your own photos. And nothing goes out till you've said yes.</p>
       <div class="acts"><a class="btn loud" href="./?need=social#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
     </div>
-    <figure class="hero-vis hv-soc"><img class="i1" src="work/img/gg-no-profit-sm.jpg" width="540" height="675" decoding="async" alt="A Gather and Give post: No profit. No catch. Just Christmas dinner."><img class="i2" src="work/img/cf-post-2-sm.jpg" width="540" height="675" decoding="async" alt="A Clear Fitness post: someone doing hammer curls on the gym floor"><img class="i3" src="work/img/haar-post-1-sm.jpg" width="540" height="675" decoding="async" alt="A HAAR post: First light, Craster."></figure>
+    <figure class="hero-vis hv-soc"><img class="i1" src="work/img/gg-no-profit-sm.jpg" width="540" height="675" decoding="async" alt="A Gather and Give post: No profit. No catch. Just Christmas dinner."><img class="i2" src="work/img/haar-post-1-sm.jpg" width="540" height="675" decoding="async" alt="A HAAR post: First light, Craster."><img class="i3" src="work/img/gg-little-sprout-sm.jpg" width="540" height="675" decoding="async" alt="A Gather and Give post: We're only a little sprout"></figure>
     <dl class="facts"><div><dt>Founding price</dt><dd>£99 a month</dd></div><div><dt>Posts</dt><dd>12 a month</dd></div><div><dt>Where</dt><dd>Facebook &amp; Instagram</dd></div><div><dt>Contract</dt><dd>None, month to month</dd></div></dl>
   </div>
 </section>
@@ -368,11 +428,18 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
     <ul class="rules"><li>12 posts a month on Facebook and Instagram</li><li>Written to sound like you, not like a robot</li><li>Your own photos, edited properly with your logo on</li><li>The month's posts to look through before anything goes out</li><li>A simple report every month: what worked and what's next</li><li>Month to month, no long contract</li></ul>
   </div>
 </section>
+<section class="band cs-band" aria-labelledby="h-month">
+  <div class="wrap">
+    <div class="cs-two"><h2 id="h-month" class="h2">A month on a page</h2><div class="copy"><p>Here's the kind of plan you'd get... 12 posts, three a week, mixing real photos, little stories and the stuff people actually ask about. You see the whole month before anything goes out.</p></div></div>
+    <div class="cal"><div class="cal-h"><span class="wkh"></span><span>Monday</span><span>Wednesday</span><span>Friday</span></div><div class="cal-w"><span class="wk">Week 1</span><div class="day"><img src="work/img/gg-no-profit-sm.jpg" width="400" height="500" loading="lazy" decoding="async" alt="A Gather and Give post: No profit. No catch. Just Christmas dinner."><span><b>Say who you are</b><small>What you do, and why</small></span></div><div class="day"><span><b>Behind the scenes</b><small>The bit customers don't see</small></span></div><div class="day"><span><b>What's on</b><small>This weekend, in one line</small></span></div></div><div class="cal-w"><span class="wk">Week 2</span><div class="day"><img src="work/img/haar-post-1-sm.jpg" width="400" height="500" loading="lazy" decoding="async" alt="A HAAR post: a cold, grey morning at Craster"><span><b>A real photo</b><small>No words needed</small></span></div><div class="day"><span><b>Customer favourite</b><small>The thing everyone orders</small></span></div><div class="day"><img src="work/img/gg-yorkshires-sm.jpg" width="400" height="500" loading="lazy" decoding="async" alt="A Gather and Give poll post: Yorkshire puddings with Christmas dinner?"><span><b>A question</b><small>Get people talking</small></span></div></div><div class="cal-w"><span class="wk">Week 3</span><div class="day"><img src="work/img/gg-how-it-works-sm.jpg" width="400" height="500" loading="lazy" decoding="async" alt="A Gather and Give post explaining how it works"><span><b>How it works</b><small>Answer the usual questions</small></span></div><div class="day"><span><b>A little story</b><small>How it all started</small></span></div><div class="day"><span><b>Opening times</b><small>Plain and simple</small></span></div></div><div class="cal-w"><span class="wk">Week 4</span><div class="day"><span><b>Meet the team</b><small>The faces behind it</small></span></div><div class="day"><span><b>Something new</b><small>New stock, new dates</small></span></div><div class="day"><span><b>Thank you</b><small>See you next month</small></span></div></div></div>
+    <p class="ex-cap">An example plan. The pictures are real posts I made for Gather &amp; Give, plus one for HAAR, a made-up brand.</p>
+  </div>
+</section>
 <section class="band cs-band" aria-labelledby="h-ex">
   <div class="wrap">
     <h2 id="h-ex" class="h2">Some I've made</h2>
-    <div class="cs-shots"><figure class="cs-shot"><img src="work/img/gg-no-profit.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Gather and Give post reading: No profit. No catch. Just Christmas dinner."></figure><figure class="cs-shot"><img src="work/img/haar-post-1.jpg" width="864" height="1080" loading="lazy" decoding="async" alt="HAAR post with a grey sea photo and a few plain words"></figure><figure class="cs-shot"><img src="work/img/gg-could-you-give.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Gather and Give post asking: Could you give a Christmas dinner?"></figure><figure class="cs-shot"><img src="work/img/gg-newcastle.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Gather and Give post about Newcastle with a Tyne Bridge drawing"></figure><figure class="cs-shot"><img src="work/img/cf-post-1.jpg" width="864" height="1080" loading="lazy" decoding="async" alt="A Clear Fitness post: someone on the leg press, with a small logo in the corner"></figure><figure class="cs-shot"><img src="work/img/gg-little-sprout.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Gather and Give post with a sprout drawing reading: We're only a little sprout"></figure></div>
-    <p class="ex-cap">Posts for <a href="work/gather-and-give.html">Gather &amp; Give</a>, a real Christmas community group, <a href="work/clear-fitness.html">Clear Fitness</a>, a gym in Newcastle, and <a href="work/haar.html">HAAR</a>, a made-up surf shop.</p>
+    <div class="cs-shots"><figure class="cs-shot"><img src="work/img/gg-no-profit.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Gather and Give post reading: No profit. No catch. Just Christmas dinner."></figure><figure class="cs-shot"><img src="work/img/haar-post-1.jpg" width="864" height="1080" loading="lazy" decoding="async" alt="HAAR post with a grey sea photo and a few plain words"></figure><figure class="cs-shot"><img src="work/img/gg-could-you-give.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Gather and Give post asking: Could you give a Christmas dinner?"></figure><figure class="cs-shot"><img src="work/img/gg-newcastle.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Gather and Give post about Newcastle with a Tyne Bridge drawing"></figure><figure class="cs-shot"><img src="work/img/haar-post-2.jpg" width="864" height="1080" loading="lazy" decoding="async" alt="HAAR post with a cold-water photo"></figure><figure class="cs-shot"><img src="work/img/gg-little-sprout.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Gather and Give post with a sprout drawing reading: We're only a little sprout"></figure></div>
+    <p class="ex-cap">Posts for <a href="work/gather-and-give.html">Gather &amp; Give</a>, a real Christmas community group, and <a href="work/haar.html">HAAR</a>, a made-up surf shop. For weekly posts made from real gym photos, see <a href="work/clear-fitness.html">Clear Fitness</a>.</p>
   </div>
 </section>
 <section class="band cs-band cs-say" aria-label="What clients said"><div class="wrap"><blockquote class="quote"><p>&ldquo;Stevie got what Clear Fitness is about from the first chat. The new website finally explains how my sessions work, and the posts look like real people training... because they are. I don't have to think about any of it, so I can get on with coaching.&rdquo;</p><footer>Jordan<span>Owner and coach, Clear Fitness</span></footer></blockquote></div></section>
@@ -453,7 +520,7 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
     var ho=new IntersectionObserver(function(es){var q=quick();es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target,n=t.querySelectorAll('.hw').length;ho.unobserve(t);
       if(q){t.classList.add('hfast','hup','hdone');return}
       t.classList.add('hup');setTimeout(function(){t.classList.add('hdone')},800+n*90)})},{rootMargin:'0px 0px -5% 0px',threshold:.1});
-    d.querySelectorAll('#h-wall,#h-work,#h-cta').forEach(function(h){
+    d.querySelectorAll('.llrise').forEach(function(h){
       var k=0;
       (function walk(n){Array.prototype.slice.call(n.childNodes).forEach(function(c){
         if(c.nodeType===1){walk(c);return}
