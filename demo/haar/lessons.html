@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hire and lessons · HAAR (a demo by Little Loud Studio)</title>
+<meta name="description" content="A demo website for HAAR, a made-up cold-water surf and swim shop, designed and built by Little Loud Studio.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E1417">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-tight-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="haar.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<p class="demo"><span><b>HAAR is a made-up brand.</b> This is a demo website by Little Loud Studio... nothing here is for sale.</span><a href="/work/haar">About the concept</a><a href="/">Little Loud Studio &rarr;</a></p>
+<header class="top page-top">
+  <a class="brand" href="index.html" aria-label="HAAR, home">HAAR</a>
+  <nav id="menu" class="menu" aria-label="Main"><a href="shop.html#surf">Wetsuits</a><a href="shop.html#swim">Swim</a><a href="shop.html#layers">Layers</a><a href="lessons.html" aria-current="page">Hire and lessons</a><a href="visit.html">Visit us</a></nav>
+  <div class="tools"><button class="tbtn bagbtn" type="button">Bag (<span class="bagcount">0</span>)</button><button class="tbtn burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
+</header>
+<main id="main">
+<section class="phero" aria-labelledby="h-les">
+  <img src="img/beach-wide-1600.jpg" srcset="img/beach-wide-900.jpg 900w, img/beach-wide-1600.jpg 1600w" sizes="100vw" alt="Waves breaking on a dark beach under a heavy grey sky" fetchpriority="high">
+  <div class="in"><h1 id="h-les">Hire and lessons</h1><p class="lead">Your first go, with someone who knows the water.</p></div>
+</section>
+<section class="band light" aria-labelledby="h-what">
+  <div class="wrap">
+    <div class="split"><p class="kick" id="h-what">What we run</p><div class="main"><h2 class="statement">Small groups, warm suits and a coach who's been in every day this week.</h2></div></div>
+    <div class="cards">
+      <article class="card"><h3>First surf</h3><p class="meta">2 hours · up to 6 people · 12 and over</p><ul><li>Winter suit, boots and board</li><li>A coach in the water with you</li><li>Hot drink after</li></ul><p class="cost">£45 a person</p></article>
+      <article class="card"><h3>Cold-water swim</h3><p class="meta">90 minutes · up to 8 people</p><ul><li>How to get in without the gasp</li><li>Tow float to keep</li><li>Robes and a warm room after</li></ul><p class="cost">£30 a person</p></article>
+      <article class="card"><h3>Kit hire</h3><p class="meta">Half or full day</p><ul><li>Suit, boots, gloves and hood</li><li>Foam or hard board</li><li>Tide times and a chat before you go</li></ul><p class="cost">From £25</p></article>
+    </div>
+  </div>
+</section>
+<section class="band sea tight" aria-labelledby="h-tide">
+  <div class="wrap split">
+    <p class="kick" id="h-tide">Tides</p>
+    <div class="main"><h2 class="statement">We teach by the tide, not the clock. Times change every week, so we'll text you the night before.</h2></div>
+  </div>
+</section>
+<section class="band light" id="book" aria-labelledby="h-book">
+  <div class="wrap">
+    <h2 id="h-book" class="statement">Book a lesson</h2>
+    <form class="form" data-demo="This is a demo site, so nothing's been booked. On a real one you'd pick a time and pay here.">
+      <label>Lesson<select><option>First surf</option><option>Cold-water swim</option><option>Kit hire, half day</option><option>Kit hire, full day</option></select></label>
+      <label>Day<input type="date"></label>
+      <label>People<select><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+      <button class="btn solid" type="submit">Check times</button>
+      <p class="note" aria-live="polite" style="grid-column:1/-1"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="row">
+    <form class="signup" data-demo="This is a demo site, so nothing was sent and nobody's emailing you. HAAR isn't real... yet.">
+      <label for="email">Sea temps, new stock and the odd swim meet. Once a month.</label>
+      <div class="f"><input id="email" type="email" placeholder="Your email" autocomplete="off"><button class="btn solid" type="submit">Sign up</button></div>
+      <p class="note" aria-live="polite"></p>
+    </form>
+    <nav class="links" aria-label="Footer">
+      <div><a href="shop.html#surf">Wetsuits</a><br><a href="shop.html#swim">Swim</a><br><a href="shop.html#layers">Layers</a></div>
+      <div><a href="lessons.html">Hire</a><br><a href="lessons.html#book">Lessons</a><br><a href="visit.html#repairs">Repairs</a></div>
+      <div><a href="visit.html">Visit us</a><br><a href="visit.html#jobs">Jobs</a><br><a href="/work/haar">The concept</a></div>
+    </nav>
+  </div>
+  <p class="giant" aria-hidden="true">HAAR</p>
+  <p class="credit">HAAR is a made-up brand, designed and built by <a href="/">Little Loud Studio</a> to show what a website like this could do for a real business. Not a real shop... nothing here is for sale. Photos from Unsplash, colour graded by Little Loud. <a href="/websites-and-online-shops">Want one like it?</a></p>
+</footer>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="bag" aria-labelledby="bag-h" hidden>
+  <div class="dh"><h2 id="bag-h">Your bag</h2><button class="tbtn close" type="button">Close</button></div>
+  <p class="empty">Nothing in here yet.</p>
+  <ul></ul>
+  <p class="tot"><span>Total</span><span>£0</span></p>
+  <div class="demo-box"><b>This is where checkout would go.</b> HAAR is a made-up brand, so there's nothing to buy and no card details are ever asked for. Want a shop like this for your business? <a href="/websites-and-online-shops">See websites &amp; online shops</a></div>
+</aside>
+<script src="haar.js"></script>
+</body>
+</html>
