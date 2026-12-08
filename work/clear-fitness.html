@@ -258,7 +258,12 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 <style>
 /* ===== v9: calmer movement ===== */
 /* 8 Dec, later: Stevie wants the hero waves, the bobbing cards and the shaking orange flag back */
-.badge text,.look.wide .art img,.hero h1.big,.hero .est,.js-rv .steps.go b{animation:none!important}
+.look.wide .art img,.hero h1.big,.hero .est,.js-rv .steps.go b{animation:none!important}
+/* and the waves pulse at half the speed */
+#arcs path{animation-duration:5.2s!important}
+#arcs path:nth-child(2){animation-delay:.3s!important}#arcs path:nth-child(3){animation-delay:.6s!important}#arcs path:nth-child(4){animation-delay:.9s!important}
+#arcs path:nth-child(5){animation-delay:1.2s!important}#arcs path:nth-child(6){animation-delay:1.5s!important}#arcs path:nth-child(7){animation-delay:1.8s!important}#arcs path:nth-child(8){animation-delay:2.1s!important}
+@media(prefers-reduced-motion:reduce){#arcs path,.badge text{animation:none!important}}
 .js-rv .steps b,.js-rv .steps span{opacity:1!important;translate:none!important;transition:none!important}
 .js-rv .rv{translate:0 8px}
 @keyframes llfade9{from{opacity:0}to{opacity:1}}
@@ -306,6 +311,15 @@ dialog.pop{box-shadow:none}
 .tmpl svg{display:block;width:100%;height:auto;border:3px solid var(--line);border-radius:10px}
 .tmpl figcaption{font-size:15px;color:var(--soft)}
 @media(max-width:820px){.rulesx{grid-template-columns:minmax(0,1fr)}.tmpl{justify-self:start}}
+/* 8 Dec: the live website */
+.gg-work.cfx img{border-color:#F3ECDF;background:#0E0E0E}
+.cs-pages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+.cs-pages figure{margin:0}
+.cs-pages img{display:block;width:100%;height:auto;border:3px solid var(--line);border-radius:12px}
+.cs-pages figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
+.cs-live{margin:26px 0 0;font-weight:700}
+.cs-live a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--loud);text-decoration-thickness:3px;text-underline-offset:5px}
+@media(max-width:700px){.cs-pages{grid-template-columns:minmax(0,1fr);gap:18px}}
 </style>
 </head>
 <body>
@@ -351,8 +365,8 @@ dialog.pop{box-shadow:none}
     </dl>
   </div>
 </section>
-<div class="cs-cover" style="background:#0E0E0E">
-  <img src="img/cf-logo.svg" width="640" height="504" alt="Clear Fitness logo">
+<div class="cs-cover gg-work cfx" style="background:#0E0E0E">
+  <div class="stage"><img class="p1" src="img/cf-post-rules-sm.jpg" width="540" height="675" decoding="async" alt="How a Clear Fitness post is laid out: a real photo, a small logo in the corner and no selling lines"><img class="lap" src="img/cf-site-desktop.jpg" srcset="img/cf-site-desktop-sm.jpg 800w, img/cf-site-desktop.jpg 1600w" sizes="(max-width:700px) 86vw, 700px" width="1600" height="1000" fetchpriority="high" decoding="async" alt="The Clear Fitness website on a laptop: Small groups. Proper coaching."><img class="ph" src="img/cf-site-phone-sm.jpg" width="300" height="649" decoding="async" alt="The Clear Fitness website on a phone"><img class="p2" src="img/cf-logo-tall-sm.jpg" width="540" height="675" decoding="async" alt="The Clear Fitness logo on burnt orange"></div>
 </div>
 <section class="band cs-band" aria-labelledby="h-job">
   <div class="wrap cs-two">
@@ -368,8 +382,23 @@ dialog.pop{box-shadow:none}
     <h2 id="h-made" class="h2">What I'm doing</h2>
     <div class="cs-cards">
       
-      <article class="cs-card"><h3>Posts every week <span class="state live">Weekly</span></h3><p>Made from the gym's own photos and videos, edited properly with the Clear Fitness colour and logo, then scheduled to Facebook and Instagram so they just go out.</p></article><article class="cs-card"><h3>A new website <span class="state">In the works</span></h3><p>A new site that makes it clear who Jordan is, how the sessions work and how to get booked in... without wading through gym jargon.</p></article>
+      <article class="cs-card"><h3>Posts every week <span class="state live">Weekly</span></h3><p>Made from the gym's own photos and videos, edited properly with the Clear Fitness colour and logo, then scheduled to Facebook and Instagram so they just go out.</p></article><article class="cs-card"><h3>A new website <span class="state live">Live</span></h3><p>A new site that makes it clear who Jordan is, how the sessions work and how to get booked in... without wading through gym jargon. <a href="https://clearfitnessuk.com/" target="_blank" rel="noopener">See it at clearfitnessuk.com</a></p></article>
     </div>
+  </div>
+</section>
+<section class="band cs-band" aria-labelledby="h-site">
+  <div class="wrap">
+    <h2 id="h-site" class="h2">The website</h2>
+    <div class="cs-site">
+      <figure><img src="img/cf-site-desktop.jpg" srcset="img/cf-site-desktop-sm.jpg 800w, img/cf-site-desktop.jpg 1600w" sizes="(max-width:700px) 92vw, 900px" width="1600" height="1000" loading="lazy" decoding="async" alt="The Clear Fitness homepage on a laptop: Small groups. Proper coaching."></figure>
+      <figure class="ph"><img src="img/cf-site-phone.jpg" width="600" height="1298" loading="lazy" decoding="async" alt="The Clear Fitness homepage on a phone"></figure>
+    </div>
+    <div class="cs-pages">
+      <figure><img src="img/cf-web-1-sm.jpg" srcset="img/cf-web-1-sm.jpg 600w, img/cf-web-1.jpg 1200w" sizes="(max-width:700px) 92vw, 400px" width="1200" height="750" loading="lazy" decoding="async" alt="Not some big gym: four boxes on how the sessions work"><figcaption>How it works, in four boxes.</figcaption></figure>
+      <figure><img src="img/cf-web-2-sm.jpg" srcset="img/cf-web-2-sm.jpg 600w, img/cf-web-2.jpg 1200w" sizes="(max-width:700px) 92vw, 400px" width="1200" height="750" loading="lazy" decoding="async" alt="Jordan on why he started Clear Fitness, next to a photo of two people laughing in the gym"><figcaption>Why Jordan started it, in his own words.</figcaption></figure>
+      <figure><img src="img/cf-web-3-sm.jpg" srcset="img/cf-web-3-sm.jpg 600w, img/cf-web-3.jpg 1200w" sizes="(max-width:700px) 92vw, 400px" width="1200" height="750" loading="lazy" decoding="async" alt="Starting is easy: three steps, then a big orange Fancy a session? panel"><figcaption>Three steps to start... then a big orange nudge.</figcaption></figure>
+    </div>
+    <p class="cs-live"><a href="https://clearfitnessuk.com/" target="_blank" rel="noopener">See it live at clearfitnessuk.com <span aria-hidden="true">&rarr;</span></a></p>
   </div>
 </section>
 <section class="band cs-band" aria-labelledby="h-rules">
