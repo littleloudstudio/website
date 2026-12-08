@@ -75,7 +75,7 @@
       var f = parseFloat(el.getAttribute('data-px')) || 0;
       var lim = r.height * .065;
       var off = Math.max(-lim, Math.min(lim, (r.top + r.height / 2 - vh / 2) * f));
-      var img = el.querySelector('img') || el;
+      var img = el.querySelector('.stack') || el.querySelector('img') || el;
       img.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0) scale(1.14)';
     });
     if (wine && hero && motion) {
@@ -87,6 +87,23 @@
   w.addEventListener('scroll', req, {passive: true});
   w.addEventListener('resize', req);
   frame();
+
+  // ---------------------------------------------------------------- the sea outside the window
+  // a slow, blurred loop of real water, only behind the glass of the window. Loads late, only plays on screen, never with reduced motion.
+  var sea = d.querySelector('video.sea');
+  if (sea && motion && 'IntersectionObserver' in w) {
+    var seaIO = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (e.isIntersecting) {
+          if (!sea.src) { sea.src = sea.getAttribute('data-src'); sea.load(); }
+          sea.playbackRate = .8;
+          var pr = sea.play(); if (pr && pr.catch) pr.catch(function(){});
+        } else if (sea.src) { sea.pause(); }
+      });
+    }, {rootMargin: '200px 0px'});
+    seaIO.observe(sea);
+    sea.addEventListener('playing', function(){ sea.playbackRate = .8; sea.classList.add('on'); });
+  } else if (sea) { sea.remove(); }
 
   // ---------------------------------------------------------------- booking (pretend)
   var form = d.getElementById('booking');
