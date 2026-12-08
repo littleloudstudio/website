@@ -601,7 +601,12 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 <style>
 /* ===== v9: calmer movement ===== */
 /* 8 Dec, later: Stevie wants the hero waves, the bobbing cards and the shaking orange flag back */
-.badge text,.look.wide .art img,.hero h1.big,.hero .est,.js-rv .steps.go b{animation:none!important}
+.look.wide .art img,.hero h1.big,.hero .est,.js-rv .steps.go b{animation:none!important}
+/* and the waves pulse at half the speed */
+#arcs path{animation-duration:5.2s!important}
+#arcs path:nth-child(2){animation-delay:.3s!important}#arcs path:nth-child(3){animation-delay:.6s!important}#arcs path:nth-child(4){animation-delay:.9s!important}
+#arcs path:nth-child(5){animation-delay:1.2s!important}#arcs path:nth-child(6){animation-delay:1.5s!important}#arcs path:nth-child(7){animation-delay:1.8s!important}#arcs path:nth-child(8){animation-delay:2.1s!important}
+@media(prefers-reduced-motion:reduce){#arcs path,.badge text{animation:none!important}}
 .js-rv .steps b,.js-rv .steps span{opacity:1!important;translate:none!important;transition:none!important}
 .js-rv .rv{translate:0 8px}
 @keyframes llfade9{from{opacity:0}to{opacity:1}}
@@ -667,9 +672,6 @@ dialog.pop{box-shadow:none}
 .fimg.cfx{background:#0E0E0E;padding:5% 4%}
 .fimg.gg,.fimg.cfx{align-content:center}
 .fimg.cfx .stage img{border-color:#F3ECDF;background:#0E0E0E}
-.fimg.cfx .p1{left:0;top:15%;width:23%;rotate:-4deg;z-index:1}
-.fimg.cfx .lap{left:21%;top:5%;width:58%;z-index:2}
-.fimg.cfx .p2{left:auto;right:0;top:9%;width:23%;rotate:4deg;z-index:1}
 .fimg.cf{background:#0E0E0E;display:grid;place-items:center;gap:22px;align-content:center}
 .fimg.cf img{width:min(300px,46%);height:auto}
 .fimg.cf span{padding:7px 14px;border:2px solid #D0632A;border-radius:999px;color:#F3ECDF;font:500 13px/1 "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
@@ -702,6 +704,16 @@ dialog.pop{box-shadow:none}
 .tier .time{margin-top:auto}
 .tier ul{gap:8px}
 .xtras ul{display:block}
+/* 8 Dec, later: extras back in boxes, easier to read than rows of words */
+.xgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:14px}
+.xb{display:flex;flex-direction:column;gap:6px;padding:18px 20px 20px;border:3px solid var(--line);border-radius:16px;background:var(--card)}
+.xb h3{margin:0;font:700 18px/1.2 "DM Sans",sans-serif;letter-spacing:0;text-transform:none}
+.xb .xp{margin:0;font:900 34px/1 "Big Shoulders",Impact,sans-serif;color:var(--ink)}
+.xb .xp small{font:500 15px "DM Sans",sans-serif;color:var(--soft);margin-left:3px}
+.xb p:last-child{margin:2px 0 0;font-size:15px;line-height:1.5;color:var(--soft)}
+@media(max-width:1100px){.xgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.xgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.xb:last-child:nth-child(odd){grid-column:1/-1}.xb{padding:15px 16px 16px}.xb .xp{font-size:28px}}
+@media(max-width:400px){.xb h3{font-size:16px}.xb p:last-child{font-size:14px}}
 .xtras li{display:grid;grid-template-columns:minmax(150px,.7fr) minmax(0,2fr) auto;gap:4px 24px;align-items:baseline;padding:13px 0;border-top:2px solid var(--line)}
 .xtras li:last-child{border-bottom:2px solid var(--line)}
 .xtras li>span:not(.xp){color:var(--soft);font-size:16px;grid-column:auto}
@@ -830,11 +842,11 @@ dialog.pop{box-shadow:none}
       </div>
     </article>
     <article class="feat flip">
-      <a class="fimg cfx" href="work/clear-fitness.html" tabindex="-1" aria-hidden="true"><span class="stage"><img class="p1" src="work/img/cf-post-rules-sm.jpg" width="540" height="675" loading="lazy" decoding="async" alt=""><img class="lap" src="work/img/cf-logo-orange-sm.jpg" srcset="work/img/cf-logo-orange-sm.jpg 800w, work/img/cf-logo-orange.jpg 1600w" sizes="(max-width:860px) 80vw, 460px" width="1600" height="1000" loading="lazy" decoding="async" alt=""><img class="p2" src="work/img/cf-colours-sm.jpg" width="540" height="675" loading="lazy" decoding="async" alt=""></span></a>
+      <a class="fimg cfx" href="work/clear-fitness.html" tabindex="-1" aria-hidden="true"><span class="stage"><img class="p1" src="work/img/cf-post-rules-sm.jpg" width="540" height="675" loading="lazy" decoding="async" alt=""><img class="lap" src="work/img/cf-site-desktop-sm.jpg" srcset="work/img/cf-site-desktop-sm.jpg 800w, work/img/cf-site-desktop.jpg 1600w" sizes="(max-width:860px) 80vw, 420px" width="1600" height="1000" loading="lazy" decoding="async" alt="The Clear Fitness website on a laptop"><img class="ph" src="work/img/cf-site-phone-sm.jpg" width="300" height="649" loading="lazy" decoding="async" alt=""><img class="p2" src="work/img/cf-logo-tall-sm.jpg" width="540" height="675" loading="lazy" decoding="async" alt=""></span></a>
       <div class="ftxt">
         <p class="fk">Personal training gym · Newcastle</p>
         <h3>Clear Fitness</h3>
-        <p>A gym that's been going since 2015, run by one coach. Weekly posts made from real photos of real people training... nothing staged, nothing cheesy, and nothing for Jordan to think about.</p>
+        <p>A gym that's been going since 2015, run by one coach. A new website that explains how the sessions work, and weekly posts made from real photos of real people training... nothing staged, nothing cheesy, and nothing for Jordan to think about.</p>
         <blockquote class="quote short"><p>&ldquo;I don't have to think about any of it, so I can get on with coaching.&rdquo;</p><footer>Jordan<span>Owner and coach, Clear Fitness</span></footer></blockquote>
         <a class="more" href="work/clear-fitness.html">Read the full story <span aria-hidden="true">&rarr;</span><span class="vh"> about Clear Fitness</span></a>
       </div>
@@ -863,7 +875,7 @@ dialog.pop{box-shadow:none}
           <figcaption class="cap"><span><b>Ground Floor Roasters</b> · coffee</span><small>Logo · bag labels · online shop · <a href="work/img/flat-groundfloor.jpg" data-pop="pop-groundfloor" aria-haspopup="dialog">see the design</a></small></figcaption>
         </figure>
         <figure class="look bcard">
-          <div class="art has-pop"><img src="work/img/still-pass-sm.jpg" width="1000" height="666" loading="lazy" decoding="async" alt="A round tomato red Still sign on the wall of a pilates studio, behind the reformers"><a class="pop-hit" href="work/img/flat-still.jpg" data-pop="pop-still" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
+          <div class="art has-pop"><img class="tall" src="work/img/still-studio-sm.jpg" width="666" height="943" loading="lazy" decoding="async" alt="A round tomato red Still sign on the wall of a reformer pilates studio, above someone stretching on a reformer"><a class="pop-hit" href="work/img/flat-still.jpg" data-pop="pop-still" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
           <figcaption class="cap"><span><b>Still</b> · pilates studio</span><small>Logo · studio signs · booking site · <a href="work/img/flat-still.jpg" data-pop="pop-still" aria-haspopup="dialog">see the design</a></small></figcaption>
         </figure>
         <figure class="look bcard">
@@ -929,14 +941,14 @@ dialog.pop{box-shadow:none}
     <p class="swipe" aria-hidden="true">Swipe for more &rarr;</p>
     <div class="xtras">
       <p class="xh">Extras</p>
-      <ul>
-        <li><b>Photo Day</b><span>A couple of hours at your place: 30+ edited photos and 5 short videos. Travel added outside the North East.</span><span class="xp">£99</span></li>
-        <li><b>Online shop</b><span>On Shopify or Square, with up to 20 products added for you. Plus the platform's own fee.</span><span class="xp">+£195</span></li>
-        <li><b>AI helper</b><span>Answers the usual questions on your website, day and night. Plus a small monthly cost for the tool.</span><span class="xp">+£99</span></li>
-        <li><b>Behind the Scenes</b><span>Forms that reply, reminders that send themselves and review requests.</span><span class="xp">Quote</span></li>
-        <li><b>Care plan</b><span>Hosting, your web address, a hello@ email and small changes. Free for 3 months, then £10 a month.</span><span class="xp">£10/mo</span></li>
-      </ul>
-      <p class="fine">Every price is fixed and agreed in writing before I start, and there's no VAT to add. Times count from when I've got your brief, words and photos. Shops, AI tools and Squarespace have their own running costs, and I'll tell you exactly what they are before you pay a penny.</p>
+      <div class="xgrid">
+        <div class="xb"><h3>Photo Day</h3><p class="xp">£99</p><p>A couple of hours at your place. 30+ edited photos and 5 short videos.</p></div>
+        <div class="xb"><h3>Online shop</h3><p class="xp">+£195</p><p>Shopify or Square, with up to 20 products added for you.</p></div>
+        <div class="xb"><h3>AI helper</h3><p class="xp">+£99</p><p>Answers the usual questions on your website, day and night.</p></div>
+        <div class="xb"><h3>Behind the Scenes</h3><p class="xp">Quote</p><p>Forms that reply, reminders that send themselves and review requests.</p></div>
+        <div class="xb"><h3>Care plan</h3><p class="xp">£10<small>/month</small></p><p>Hosting, your web address, a hello@ email and small changes. Free for 3 months.</p></div>
+      </div>
+      <p class="fine">Every price is fixed and agreed in writing before I start, and there's no VAT to add. Times count from when I've got your brief, words and photos. Photo Day travel is added outside the North East. Shops, AI tools and Squarespace have their own running costs, and I'll tell you exactly what they are before you pay a penny.</p>
     </div>
     <div class="go"><a class="btn loud" href="#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
   </div>
@@ -1056,7 +1068,7 @@ dialog.pop{box-shadow:none}
       <div><p class="fh">Work</p><a href="work/gather-and-give.html">Gather &amp; Give</a><a href="work/clear-fitness.html">Clear Fitness</a><a href="work/haar.html">HAAR <small>made up</small></a><a href="demo/low-tide/">Low Tide <small>made up</small></a></div>
       <div><p class="fh">Say hello</p><a href="mailto:hello@littleloud.studio">Email</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a><a href="https://www.instagram.com/littleloud.studio/">Instagram</a><a href="https://www.facebook.com/littleloudstudio">Facebook</a></div>
     </nav>
-    <p class="legal">Little Loud Studio is the trading name of Steven Malcolm · Gateshead · Est. 2026 · <a href="privacy.html">Privacy</a><br>Photos of the made-up brands and the North East by Jannet Serhan, With Mahdy, Ahmet Kurt, Mediamodifier, Maria Lupan, Ed Parker, Loujane Alasi, Toa Heftiba, Ben Wicks, Nicole Almendrada and Dan Loftus on Unsplash.</p>
+    <p class="legal">Little Loud Studio is the trading name of Steven Malcolm · Gateshead · Est. 2026 · <a href="privacy.html">Privacy</a><br>Photos of the made-up brands and the North East by Jannet Serhan, With Mahdy, Roxana Popovici, Mediamodifier, Maria Lupan, Ed Parker, Loujane Alasi, Toa Heftiba, Ben Wicks, Nicole Almendrada and Dan Loftus on Unsplash.</p>
   </div>
 </footer>
 

@@ -321,7 +321,12 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 <style>
 /* ===== v9: calmer movement ===== */
 /* 8 Dec, later: Stevie wants the hero waves, the bobbing cards and the shaking orange flag back */
-.badge text,.look.wide .art img,.hero h1.big,.hero .est,.js-rv .steps.go b{animation:none!important}
+.look.wide .art img,.hero h1.big,.hero .est,.js-rv .steps.go b{animation:none!important}
+/* and the waves pulse at half the speed */
+#arcs path{animation-duration:5.2s!important}
+#arcs path:nth-child(2){animation-delay:.3s!important}#arcs path:nth-child(3){animation-delay:.6s!important}#arcs path:nth-child(4){animation-delay:.9s!important}
+#arcs path:nth-child(5){animation-delay:1.2s!important}#arcs path:nth-child(6){animation-delay:1.5s!important}#arcs path:nth-child(7){animation-delay:1.8s!important}#arcs path:nth-child(8){animation-delay:2.1s!important}
+@media(prefers-reduced-motion:reduce){#arcs path,.badge text{animation:none!important}}
 .js-rv .steps b,.js-rv .steps span{opacity:1!important;translate:none!important;transition:none!important}
 .js-rv .rv{translate:0 8px}
 @keyframes llfade9{from{opacity:0}to{opacity:1}}
@@ -413,7 +418,7 @@ dialog.pop{box-shadow:none}
       <p class="lede">A logo people remember, made from scratch for your business... not picked off a template. Plus the colours, fonts and bits you need so it looks right everywhere, from the sign to the coffee cups.</p>
       <div class="acts"><a class="btn loud" href="./?need=logo#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
     </div>
-    <figure class="hero-vis hv-logo"><img class="i1" src="work/img/groundfloor-bag-sm.jpg" width="1000" height="666" decoding="async" alt="The Ground Floor Roasters label on a kraft coffee bag"><img class="i2" src="work/img/nightshift-window-sm.jpg" width="1000" height="667" decoding="async" alt="The Night Shift moth cut in cream vinyl on a black shop window"><img class="i3" src="work/img/still-pass-sm.jpg" width="1000" height="667" decoding="async" alt="The round Still sign on a pilates studio wall"></figure>
+    <figure class="hero-vis hv-logo"><img class="i1" src="work/img/groundfloor-bag-sm.jpg" width="1000" height="666" decoding="async" alt="The Ground Floor Roasters label on a kraft coffee bag"><img class="i2" src="work/img/nightshift-window-sm.jpg" width="1000" height="667" decoding="async" alt="The Night Shift moth cut in cream vinyl on a black shop window"><img class="i3" src="work/img/still-pass-sm.jpg" width="1000" height="667" decoding="async" alt="The round Still sign on the wall of a reformer pilates studio"></figure>
     <dl class="facts"><div><dt>Founding price</dt><dd>£149</dd></div><div><dt>Ready in</dt><dd>About 2 weeks</dd></div><div><dt>Changes</dt><dd>Two rounds</dd></div><div><dt>Yours to keep</dt><dd>Every file</dd></div></dl>
   </div>
 </section>
@@ -518,7 +523,7 @@ dialog.pop{box-shadow:none}
       <div><p class="fh">Work</p><a href="./work/gather-and-give.html">Gather &amp; Give</a><a href="./work/clear-fitness.html">Clear Fitness</a><a href="./work/haar.html">HAAR <small>made up</small></a><a href="./demo/low-tide/">Low Tide <small>made up</small></a></div>
       <div><p class="fh">Say hello</p><a href="mailto:hello@littleloud.studio">Email</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a><a href="https://www.instagram.com/littleloud.studio/">Instagram</a><a href="https://www.facebook.com/littleloudstudio">Facebook</a></div>
     </nav>
-    <p class="legal">Little Loud Studio is the trading name of Steven Malcolm · Gateshead · Est. 2026 · <a href="./privacy.html">Privacy</a><br>Mockup photos by With Mahdy, Maria Lupan and Ahmet Kurt on Unsplash.</p>
+    <p class="legal">Little Loud Studio is the trading name of Steven Malcolm · Gateshead · Est. 2026 · <a href="./privacy.html">Privacy</a><br>Mockup photos by With Mahdy, Maria Lupan and Roxana Popovici on Unsplash.</p>
   </div>
 </footer>
 <svg class="grain" aria-hidden="true"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
