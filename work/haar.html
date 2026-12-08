@@ -14,7 +14,9 @@
 <meta property="og:title" content="HAAR, a made-up brand | Little Loud Studio">
 <meta property="og:description" content="HAAR is a made-up brand by Little Loud Studio for a cold-water surf and swim shop: one big photo, a few plain words. Brand, website, posters and socials.">
 <meta property="og:url" content="https://littleloud.studio/work/haar">
-<meta property="og:image" content="https://littleloud.studio/og.png">
+<meta property="og:image" content="https://littleloud.studio/og/haar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/big-shoulders-latin-2c1856.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/dm-sans-latin-b9df62.woff2" as="font" type="font/woff2" crossorigin>
@@ -143,7 +145,8 @@ a{color:inherit}
 .cs-say .quote footer span{display:block;font-weight:500;color:var(--soft)}
 
 .cs-cover.haar{padding:0;background:#0E1417}
-.cs-cover.haar img{width:100%;max-width:none;height:auto;display:block}</style>
+.cs-cover.haar img{width:100%;max-width:none;height:auto;display:block}
+.demo-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:36px}.demo-cta .btn{gap:8px}.demo-cta span{color:var(--soft);max-width:46ch}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -194,6 +197,7 @@ a{color:inherit}
       <figure><img src="img/haar-site-desktop.jpg" width="1600" height="978" loading="lazy" decoding="async" alt="HAAR homepage: a surfer walking out of the sea over rocks, with the words Built for the cold."></figure>
       <figure class="ph"><img src="img/haar-site-phone.jpg" width="600" height="1298" loading="lazy" decoding="async" alt="HAAR homepage on a phone: a person walking along a cold beach"></figure>
     </div>
+    <p class="demo-cta"><a class="btn loud" href="../demo/haar/">Click round the website <span aria-hidden="true">&rarr;</span></a><span>It's a working demo... the shop, the lesson booking, the lot. Nothing's for sale.</span></p>
   </div>
 </section>
 <section class="band cs-band" aria-labelledby="h-shots">
@@ -229,7 +233,7 @@ a{color:inherit}
       <svg viewBox="0 0 220 220" aria-hidden="true"><g fill="#FF4B1F" transform="translate(10 10)"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="#141414" stroke="#F3ECDF" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="none" stroke="#F3ECDF" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"/><path d="M138 60A34 34 0 0 1 138 108"/><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"/></g></svg>
       <span class="l1">little</span><span class="l2">LOUD</span><span class="l3">STUDIO</span>
     </a>
-    <small>Logos, websites and social media for independents · Made in Gateshead · Est. 2026 · <a href="../privacy.html">Privacy</a><br>Little Loud Studio is the trading name of Steven Malcolm · Gateshead · <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a></small>
+    <small><a href="../logos-and-branding.html">Logos</a>, <a href="../websites-and-online-shops.html">websites</a> and <a href="../social-media.html">social media</a> for independents · Made in Gateshead · Est. 2026 · <a href="../privacy.html">Privacy</a><br>Little Loud Studio is the trading name of Steven Malcolm · Gateshead · <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a></small>
   </div>
 </footer>
 <style>
@@ -303,6 +307,9 @@ a{color:inherit}
     var upd=function(){tk=0;var m=d.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?Math.min(1,Math.max(0,scrollY/m)):0)+')'};
     addEventListener('scroll',function(){if(!tk){tk=1;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
   }
+  // ?need=logo (from a service page) opens the form with that service ticked
+  try{var nd={logo:'Logo and branding',website:'A website',shop:'An online shop',social:'Social media'}[new URLSearchParams(location.search).get('need')];
+    if(nd){var ip=d.querySelector('.enq input[value="'+nd+'"]');if(ip)ip.checked=true}}catch(e){}
   // enquiry form: sends straight to Stevie's Google Form, stays on the page
   var f=d.getElementById('enq');
   if(f && window.fetch){
