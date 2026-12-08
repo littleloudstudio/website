@@ -318,6 +318,65 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 .hv-soc .i3{right:0;top:20%;width:42%;rotate:5deg;z-index:3}
 @media(max-width:860px){.svc-top{grid-template-columns:minmax(0,1fr)}.hero-vis{max-width:540px}}
 </style>
+<style>
+/* ===== v9: calmer movement ===== */
+#arcs path{animation:none!important}
+@keyframes llbob9{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(calc(var(--bx,0px) * .5),calc(var(--by,-14px) * .5)) rotate(calc(var(--br,2deg) * .5))}}
+.scene .bob{animation-name:llbob9!important;animation-duration:calc(var(--bt,6s) * 2.8)!important}
+.badge text,.look.wide .art img,.hero h1.big,.hero .est,.tier .flag.shake,.js-rv .steps.go b{animation:none!important}
+.js-rv .steps b,.js-rv .steps span{opacity:1!important;translate:none!important;transition:none!important}
+.js-rv .rv{translate:0 8px}
+@keyframes llfade9{from{opacity:0}to{opacity:1}}
+dialog.pop[open]{animation:llfade9 .25s ease-out}
+.pl,.ex,.tier,.case,.look .art{transition:none!important}
+.pl:hover,.ex:hover,.tier:hover,.look:hover .art{translate:none!important;box-shadow:none!important}
+.case:hover{translate:none!important;box-shadow:8px 8px 0 var(--line)!important}
+
+/* ===== v9: orange means click me ===== */
+.quote,.cs-say .quote{border-left-color:var(--line)}
+.rules li::before,.mnav .msub a::before{background:var(--green)}
+.prices .tag,.mk .tag{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.est .yr{background:var(--ink);color:var(--bg)}
+.foot.v8 .fh{color:#A39A8D}
+.state.live{background:var(--green);color:#F3ECDF}
+.steps li:last-child b{background:var(--green);color:#F3ECDF}
+.tier.hot{box-shadow:none}
+.tier.hot h3,.tier.hot .price b{color:#F3ECDF}
+.tier .flag{background:#F3ECDF;color:#141414}
+.pop-hit span,.pop-x{background:#F3ECDF}
+dialog.pop{box-shadow:none}
+.tick{box-shadow:none}.tick .amt{color:#F3ECDF}.tick .tag{background:transparent;color:#F3ECDF}
+/* no hard shadows on pictures, forms or boxes; buttons and stickers keep theirs */
+.me img,.hero-vis img,.cs-shot,.cs-site figure,.gal img,.real .cs-cover,.gg-work img,.enq,.cs-out{box-shadow:none!important}
+/* endings: tile green, with the orange kept for the button */
+.cs-next,.cta{background:var(--green);color:#F3ECDF}
+.cs-next h2,.cta h2{color:#F3ECDF;-webkit-text-stroke:3px #141414;text-shadow:6px 6px 0 var(--loud)}
+.cs-next p,.cta p,.cta .head p{color:#E4EEE8}
+.cs-next .btn.dark,.enq .btn.ink{background:var(--loud);color:#141414;border-color:#141414;box-shadow:5px 5px 0 #141414}
+.cs-next .btn{background:#FBF7EF;color:#141414}
+.cs-next .svc-more .btn{background:none;color:#F3ECDF}
+.cta .enq{border-color:#141414}
+
+/* ===== v9: easier headlines on phones ===== */
+@media(max-width:640px){
+.hero h1.big{color:var(--ink);-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--loud)}
+.cs-next h2,.cta h2{-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--loud)}
+}
+/* ===== v9: fewer tiny capitals ===== */
+.mk .swipe{text-transform:none;letter-spacing:0;font-family:"DM Sans",sans-serif;font-size:15px}
+
+/* ===== v9 websites page: have a scroll ===== */
+.tryit{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px clamp(28px,5vw,72px);align-items:center;margin-top:64px;padding-top:56px;border-top:2px solid var(--line)}
+.tryit .phone{width:300px;height:620px;border:10px solid #141414;border-radius:40px;overflow:hidden;background:#141414}
+.tryit iframe{display:block;width:375px;height:804px;border:0;transform:scale(.7467);transform-origin:0 0;background:#fff}
+.tryit .tabs{display:flex;gap:10px;margin:18px 0 6px}
+.tryit .tabs button{min-height:44px;padding:0 18px;border:3px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:700 16px "DM Sans",sans-serif;cursor:pointer}
+.tryit .tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tryit .tabs button:focus-visible{outline:3px solid var(--loud);outline-offset:3px}
+.tryit h3{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(38px,4vw,56px);line-height:.92}
+.tryit .ttxt>p{font-size:18px;max-width:46ch;margin-top:14px}
+@media(max-width:760px){.tryit{grid-template-columns:minmax(0,1fr)}.tryit .phone{justify-self:center}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -376,18 +435,15 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
       <figure class="ph"><img src="work/img/gg-site-phone.jpg" srcset="work/img/gg-site-phone-sm.jpg 300w, work/img/gg-site-phone.jpg 600w" sizes="(max-width:700px) 240px, 22vw" width="600" height="1298" loading="lazy" decoding="async" alt="The Gather and Give website on a phone"></figure>
     </div>
     <p class="ex-cap"><b>Gather &amp; Give</b> · a real one. A website that matches people giving Christmas dinners with people who need one, and sends every email on its own. <a href="work/gather-and-give.html">Read the full story</a></p>
-    <div class="cs-site">
-      <figure><a href="demo/haar/"><img src="work/img/haar-site-desktop.jpg" srcset="work/img/haar-site-desktop-sm.jpg 800w, work/img/haar-site-desktop.jpg 1600w" sizes="(max-width:700px) 92vw, 70vw" width="1600" height="978" loading="lazy" decoding="async" alt="The HAAR demo website on a laptop: a surfer walking out of grey water, sea fog low over the rocks, and the morning&rsquo;s sea temperature. Opens the demo."></a></figure>
-      <figure class="ph"><a href="demo/haar/"><img src="work/img/haar-site-phone.jpg" srcset="work/img/haar-site-phone-sm.jpg 300w, work/img/haar-site-phone.jpg 600w" sizes="(max-width:700px) 240px, 22vw" width="600" height="1298" loading="lazy" decoding="async" alt="The HAAR demo website on a phone. Opens the demo."></a></figure>
+    <div class="tryit">
+      <div class="phone"><iframe src="demo/low-tide/" title="The Low Tide demo website. Scroll inside it." loading="lazy"></iframe></div>
+      <div class="ttxt">
+        <h3>Go on, have a scroll</h3>
+        <p>Two made-up businesses with proper working websites. Scroll inside the phone, tap round, have a nosey... nothing can actually be booked or bought.</p>
+        <div class="tabs" role="group" aria-label="Pick a website"><button type="button" aria-pressed="true" data-src="demo/low-tide/" data-title="The Low Tide demo website. Scroll inside it.">Low Tide, wine bar</button><button type="button" aria-pressed="false" data-src="demo/haar/" data-title="The HAAR demo website. Scroll inside it.">HAAR, surf shop</button></div>
+        <p class="svc-more" style="margin-top:14px"><a class="btn" href="demo/low-tide/">Open Low Tide full size</a><a class="btn" href="demo/haar/">Open HAAR full size</a><a class="btn" href="work/haar.html">About HAAR</a></p>
+      </div>
     </div>
-    <p class="ex-cap"><b>HAAR</b> · a made-up cold-water surf and swim shop, built as a working website. Add things to the bag, book a lesson, have a nosey... nothing's for sale.</p>
-    <p class="svc-more" style="margin-top:18px"><a class="btn" href="demo/haar/">Click round the HAAR website <span aria-hidden="true">&rarr;</span></a><a class="btn" href="work/haar.html">About the concept</a></p>
-    <div class="cs-site" style="margin-top:56px">
-      <figure><a href="demo/low-tide/"><img src="work/img/lowtide-site-desktop.jpg" srcset="work/img/lowtide-site-desktop-sm.jpg 800w, work/img/lowtide-site-desktop.jpg 1600w" sizes="(max-width:700px) 92vw, 70vw" width="1600" height="978" loading="lazy" decoding="async" alt="The Low Tide demo website on a laptop, deep sea green, with Open from five till low tide, a wine glass and the name sitting on a waterline. Opens the demo."></a></figure>
-      <figure class="ph"><a href="demo/low-tide/"><img src="work/img/lowtide-site-phone.jpg" srcset="work/img/lowtide-site-phone-sm.jpg 300w, work/img/lowtide-site-phone.jpg 600w" sizes="(max-width:700px) 240px, 22vw" width="600" height="1298" loading="lazy" decoding="async" alt="The Low Tide demo website on a phone. Opens the demo."></a></figure>
-    </div>
-    <p class="ex-cap"><b>Low Tide</b> · a made-up wine bar on the coast at Seaham, built as a working website. Read the wine list, see what's on, pick a table... nothing can actually be booked.</p>
-    <p class="svc-more" style="margin-top:18px"><a class="btn" href="demo/low-tide/">Click round the Low Tide website <span aria-hidden="true">&rarr;</span></a></p>
   </div>
 </section>
 <section class="band cs-band" aria-labelledby="h-steps">
@@ -467,7 +523,7 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
     var ho=new IntersectionObserver(function(es){var q=quick();es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target,n=t.querySelectorAll('.hw').length;ho.unobserve(t);
       if(q){t.classList.add('hfast','hup','hdone');return}
       t.classList.add('hup');setTimeout(function(){t.classList.add('hdone')},800+n*90)})},{rootMargin:'0px 0px -5% 0px',threshold:.1});
-    d.querySelectorAll('#h-wall,#h-work,#h-cta').forEach(function(h){
+    d.querySelectorAll('.llrise').forEach(function(h){
       var k=0;
       (function walk(n){Array.prototype.slice.call(n.childNodes).forEach(function(c){
         if(c.nodeType===1){walk(c);return}
@@ -542,6 +598,14 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
   });
   addEventListener('resize',function(){if(!m.hidden)place()});
   var mq=matchMedia('(min-width:901px)');(mq.addEventListener?mq.addEventListener('change',function(e){if(e.matches)close(false)}):0);
+})();
+</script>
+<script>
+(function(){var t=document.querySelector('.tryit');if(!t)return;var f=t.querySelector('iframe');
+  t.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+    t.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    f.src=b.getAttribute('data-src');f.title=b.getAttribute('data-title');
+  })});
 })();
 </script>
 </body>
