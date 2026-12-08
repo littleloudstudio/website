@@ -255,6 +255,53 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 .state{display:inline-block;vertical-align:middle;margin-left:10px;padding:4px 10px;border:2px solid var(--line);border-radius:999px;font:500 12px/1.2 "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
 .state.live{background:var(--loud);color:#141414}
 </style>
+<style>
+/* ===== v9: calmer movement ===== */
+#arcs path{animation:none!important}
+@keyframes llbob9{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(calc(var(--bx,0px) * .5),calc(var(--by,-14px) * .5)) rotate(calc(var(--br,2deg) * .5))}}
+.scene .bob{animation-name:llbob9!important;animation-duration:calc(var(--bt,6s) * 2.8)!important}
+.badge text,.look.wide .art img,.hero h1.big,.hero .est,.tier .flag.shake,.js-rv .steps.go b{animation:none!important}
+.js-rv .steps b,.js-rv .steps span{opacity:1!important;translate:none!important;transition:none!important}
+.js-rv .rv{translate:0 8px}
+@keyframes llfade9{from{opacity:0}to{opacity:1}}
+dialog.pop[open]{animation:llfade9 .25s ease-out}
+.pl,.ex,.tier,.case,.look .art{transition:none!important}
+.pl:hover,.ex:hover,.tier:hover,.look:hover .art{translate:none!important;box-shadow:none!important}
+.case:hover{translate:none!important;box-shadow:8px 8px 0 var(--line)!important}
+
+/* ===== v9: orange means click me ===== */
+.quote,.cs-say .quote{border-left-color:var(--line)}
+.rules li::before,.mnav .msub a::before{background:var(--green)}
+.prices .tag,.mk .tag{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.est .yr{background:var(--ink);color:var(--bg)}
+.foot.v8 .fh{color:#A39A8D}
+.state.live{background:var(--green);color:#F3ECDF}
+.steps li:last-child b{background:var(--green);color:#F3ECDF}
+.tier.hot{box-shadow:none}
+.tier.hot h3,.tier.hot .price b{color:#F3ECDF}
+.tier .flag{background:#F3ECDF;color:#141414}
+.pop-hit span,.pop-x{background:#F3ECDF}
+dialog.pop{box-shadow:none}
+.tick{box-shadow:none}.tick .amt{color:#F3ECDF}.tick .tag{background:transparent;color:#F3ECDF}
+/* no hard shadows on pictures, forms or boxes; buttons and stickers keep theirs */
+.me img,.hero-vis img,.cs-shot,.cs-site figure,.gal img,.real .cs-cover,.gg-work img,.enq,.cs-out{box-shadow:none!important}
+/* endings: tile green, with the orange kept for the button */
+.cs-next,.cta{background:var(--green);color:#F3ECDF}
+.cs-next h2,.cta h2{color:#F3ECDF;-webkit-text-stroke:3px #141414;text-shadow:6px 6px 0 var(--loud)}
+.cs-next p,.cta p,.cta .head p{color:#E4EEE8}
+.cs-next .btn.dark,.enq .btn.ink{background:var(--loud);color:#141414;border-color:#141414;box-shadow:5px 5px 0 #141414}
+.cs-next .btn{background:#FBF7EF;color:#141414}
+.cs-next .svc-more .btn{background:none;color:#F3ECDF}
+.cta .enq{border-color:#141414}
+
+/* ===== v9: easier headlines on phones ===== */
+@media(max-width:640px){
+.hero h1.big{color:var(--ink);-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--loud)}
+.cs-next h2,.cta h2{-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--loud)}
+}
+/* ===== v9: fewer tiny capitals ===== */
+.mk .swipe{text-transform:none;letter-spacing:0;font-family:"DM Sans",sans-serif;font-size:15px}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -406,7 +453,7 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
     var ho=new IntersectionObserver(function(es){var q=quick();es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target,n=t.querySelectorAll('.hw').length;ho.unobserve(t);
       if(q){t.classList.add('hfast','hup','hdone');return}
       t.classList.add('hup');setTimeout(function(){t.classList.add('hdone')},800+n*90)})},{rootMargin:'0px 0px -5% 0px',threshold:.1});
-    d.querySelectorAll('#h-wall,#h-work,#h-cta').forEach(function(h){
+    d.querySelectorAll('.llrise').forEach(function(h){
       var k=0;
       (function walk(n){Array.prototype.slice.call(n.childNodes).forEach(function(c){
         if(c.nodeType===1){walk(c);return}

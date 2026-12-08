@@ -255,6 +255,61 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 .state{display:inline-block;vertical-align:middle;margin-left:10px;padding:4px 10px;border:2px solid var(--line);border-radius:999px;font:500 12px/1.2 "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
 .state.live{background:var(--loud);color:#141414}
 </style>
+<style>
+/* ===== v9: calmer movement ===== */
+#arcs path{animation:none!important}
+@keyframes llbob9{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(calc(var(--bx,0px) * .5),calc(var(--by,-14px) * .5)) rotate(calc(var(--br,2deg) * .5))}}
+.scene .bob{animation-name:llbob9!important;animation-duration:calc(var(--bt,6s) * 2.8)!important}
+.badge text,.look.wide .art img,.hero h1.big,.hero .est,.tier .flag.shake,.js-rv .steps.go b{animation:none!important}
+.js-rv .steps b,.js-rv .steps span{opacity:1!important;translate:none!important;transition:none!important}
+.js-rv .rv{translate:0 8px}
+@keyframes llfade9{from{opacity:0}to{opacity:1}}
+dialog.pop[open]{animation:llfade9 .25s ease-out}
+.pl,.ex,.tier,.case,.look .art{transition:none!important}
+.pl:hover,.ex:hover,.tier:hover,.look:hover .art{translate:none!important;box-shadow:none!important}
+.case:hover{translate:none!important;box-shadow:8px 8px 0 var(--line)!important}
+
+/* ===== v9: orange means click me ===== */
+.quote,.cs-say .quote{border-left-color:var(--line)}
+.rules li::before,.mnav .msub a::before{background:var(--green)}
+.prices .tag,.mk .tag{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.est .yr{background:var(--ink);color:var(--bg)}
+.foot.v8 .fh{color:#A39A8D}
+.state.live{background:var(--green);color:#F3ECDF}
+.steps li:last-child b{background:var(--green);color:#F3ECDF}
+.tier.hot{box-shadow:none}
+.tier.hot h3,.tier.hot .price b{color:#F3ECDF}
+.tier .flag{background:#F3ECDF;color:#141414}
+.pop-hit span,.pop-x{background:#F3ECDF}
+dialog.pop{box-shadow:none}
+.tick{box-shadow:none}.tick .amt{color:#F3ECDF}.tick .tag{background:transparent;color:#F3ECDF}
+/* no hard shadows on pictures, forms or boxes; buttons and stickers keep theirs */
+.me img,.hero-vis img,.cs-shot,.cs-site figure,.gal img,.real .cs-cover,.gg-work img,.enq,.cs-out{box-shadow:none!important}
+/* endings: tile green, with the orange kept for the button */
+.cs-next,.cta{background:var(--green);color:#F3ECDF}
+.cs-next h2,.cta h2{color:#F3ECDF;-webkit-text-stroke:3px #141414;text-shadow:6px 6px 0 var(--loud)}
+.cs-next p,.cta p,.cta .head p{color:#E4EEE8}
+.cs-next .btn.dark,.enq .btn.ink{background:var(--loud);color:#141414;border-color:#141414;box-shadow:5px 5px 0 #141414}
+.cs-next .btn{background:#FBF7EF;color:#141414}
+.cs-next .svc-more .btn{background:none;color:#F3ECDF}
+.cta .enq{border-color:#141414}
+
+/* ===== v9: easier headlines on phones ===== */
+@media(max-width:640px){
+.hero h1.big{color:var(--ink);-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--loud)}
+.cs-next h2,.cta h2{-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--loud)}
+}
+/* ===== v9: fewer tiny capitals ===== */
+.mk .swipe{text-transform:none;letter-spacing:0;font-family:"DM Sans",sans-serif;font-size:15px}
+
+/* ===== v9 Clear Fitness: how every post is laid out ===== */
+.rulesx{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px clamp(28px,5vw,64px);align-items:center;margin-top:36px}
+.rulesx .rules{grid-template-columns:minmax(0,1fr);margin:0}
+.tmpl{margin:0;display:grid;gap:10px;max-width:400px;justify-self:end;width:100%}
+.tmpl svg{display:block;width:100%;height:auto;border:3px solid var(--line);border-radius:10px}
+.tmpl figcaption{font-size:15px;color:var(--soft)}
+@media(max-width:820px){.rulesx{grid-template-columns:minmax(0,1fr)}.tmpl{justify-self:start}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -324,18 +379,24 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
   <div class="wrap">
     <h2 id="h-rules" class="h2">The rules for the photos</h2>
     <p style="margin-top:14px;font-size:clamp(18px,1.5vw,20px);max-width:52ch">Most gym accounts look the same... shouting at you to join. We went the other way.</p>
-    <ul class="rules">
+    <div class="rulesx"><ul class="rules">
       <li>Real people training, not models posing</li>
       <li>Shot on the spot, so it looks like the real place</li>
       <li>A small logo in the corner and nothing else on top</li>
       <li>No "join us today" lines... the photos do the talking</li>
-    </ul>
-  </div>
-</section>
-<section class="band cs-band" aria-labelledby="h-shots">
-  <div class="wrap">
-    <h2 id="h-shots" class="h2">A few of the posts</h2>
-    <div class="cs-shots"><figure class="cs-shot"><img src="img/cf-post-1.jpg" srcset="img/cf-post-1-sm.jpg 540w, img/cf-post-1.jpg 864w" sizes="(max-width:860px) 46vw, 380px" width="864" height="1080" loading="lazy" decoding="async" alt="A Clear Fitness post: someone on the leg press, with a small Clear Fitness logo in the corner"></figure><figure class="cs-shot"><img src="img/cf-post-2.jpg" srcset="img/cf-post-2-sm.jpg 540w, img/cf-post-2.jpg 864w" sizes="(max-width:860px) 46vw, 380px" width="864" height="1080" loading="lazy" decoding="async" alt="A Clear Fitness post: someone doing hammer curls on the gym floor, with a small logo in the corner"></figure><figure class="cs-shot"><img src="img/cf-post-3.jpg" srcset="img/cf-post-3-sm.jpg 540w, img/cf-post-3.jpg 864w" sizes="(max-width:860px) 46vw, 380px" width="864" height="1080" loading="lazy" decoding="async" alt="A Clear Fitness post: someone doing a dumbbell floor press, with a small logo in the corner"></figure></div>
+    </ul><figure class="tmpl"><svg viewBox="0 0 400 500" role="img" aria-label="How a Clear Fitness post is laid out: a real photo fills the whole post, a small logo sits in the bottom corner, and there are no big selling words on top">
+<defs><pattern id="llhatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V14" stroke="#2F2F2F" stroke-width="6"/></pattern></defs>
+<rect width="400" height="500" fill="#262626"/><rect width="400" height="500" fill="url(#llhatch)"/>
+<g fill="none" stroke="#F3ECDF" stroke-width="3" stroke-linejoin="round"><rect x="164" y="196" width="72" height="54" rx="8"/><circle cx="200" cy="223" r="15"/><path d="M182 196l8-12h20l8 12"/></g>
+<text x="200" y="286" text-anchor="middle" fill="#F3ECDF" style="font:700 19px 'DM Sans',sans-serif">Real photo, taken on the spot</text>
+<text x="200" y="312" text-anchor="middle" fill="#B3AA9C" style="font:500 15px 'DM Sans',sans-serif">real people, the real gym</text>
+<g opacity=".7"><text x="200" y="92" text-anchor="middle" fill="#8F877B" style="font:900 40px 'Big Shoulders',Impact,sans-serif">JOIN US TODAY!</text><path d="M86 78H314" stroke="#D0632A" stroke-width="5" stroke-linecap="round"/></g>
+<text x="200" y="124" text-anchor="middle" fill="#B3AA9C" style="font:500 15px 'DM Sans',sans-serif">no selling lines on top</text>
+<circle cx="336" cy="438" r="46" fill="none" stroke="#D0632A" stroke-width="2.5" stroke-dasharray="7 6"/>
+<image href="img/cf-logo.svg" x="306" y="415" width="60" height="47"/>
+<text x="270" y="444" text-anchor="end" fill="#F3ECDF" style="font:700 15px 'DM Sans',sans-serif">small logo,</text>
+<text x="270" y="463" text-anchor="end" fill="#F3ECDF" style="font:700 15px 'DM Sans',sans-serif">corner only</text>
+</svg><figcaption>How every Clear Fitness post is laid out.</figcaption></figure></div>
   </div>
 </section>
 <section class="band cs-band" aria-labelledby="h-out">
@@ -399,7 +460,7 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
     var ho=new IntersectionObserver(function(es){var q=quick();es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target,n=t.querySelectorAll('.hw').length;ho.unobserve(t);
       if(q){t.classList.add('hfast','hup','hdone');return}
       t.classList.add('hup');setTimeout(function(){t.classList.add('hdone')},800+n*90)})},{rootMargin:'0px 0px -5% 0px',threshold:.1});
-    d.querySelectorAll('#h-wall,#h-work,#h-cta').forEach(function(h){
+    d.querySelectorAll('.llrise').forEach(function(h){
       var k=0;
       (function walk(n){Array.prototype.slice.call(n.childNodes).forEach(function(c){
         if(c.nodeType===1){walk(c);return}
