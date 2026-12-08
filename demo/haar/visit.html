@@ -10,18 +10,20 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/inter-tight-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="haar.css">
+<script>document.documentElement.className+=' js'+(matchMedia('(prefers-reduced-motion: reduce)').matches?'':' mo')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
-<p class="demo"><span><b>HAAR is a made-up brand.</b> This is a demo website by Little Loud Studio... nothing here is for sale.</span><a href="/work/haar">About the concept</a><a href="/">Little Loud Studio &rarr;</a></p>
+<div class="ll-demo" role="note"><span class="ll-pill">Demo</span><span class="ll-txt"><b>HAAR is made up.</b> A demo website by Little Loud Studio. It isn&rsquo;t a real shop and nothing here is for sale.</span><a href="/work/haar">About the concept</a></div>
 <header class="top page-top">
-  <a class="brand" href="index.html" aria-label="HAAR, home">HAAR</a>
+  <a class="brand" href="index.html" aria-label="HAAR, home"><span>HAAR</span><small>Cold water goods. Tynemouth.</small></a>
   <nav id="menu" class="menu" aria-label="Main"><a href="shop.html#surf">Wetsuits</a><a href="shop.html#swim">Swim</a><a href="shop.html#layers">Layers</a><a href="lessons.html">Hire and lessons</a><a href="visit.html" aria-current="page">Visit us</a></nav>
   <div class="tools"><button class="tbtn bagbtn" type="button">Bag (<span class="bagcount">0</span>)</button><button class="tbtn burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
 </header>
 <main id="main">
 <section class="phero" aria-labelledby="h-vis">
   <img src="img/craster-wide-1600.jpg" srcset="img/craster-wide-900.jpg 900w, img/craster-wide-1600.jpg 1600w" sizes="100vw" alt="Grey boulders and a long cliff on the Northumberland coast at Craster" fetchpriority="high">
+  <div class="fog f1" aria-hidden="true"></div><div class="fog f2" aria-hidden="true"></div>
   <div class="in"><h1 id="h-vis">Visit us</h1><p class="lead">Our first shop opens in Tynemouth this spring.</p></div>
 </section>
 <section class="band light" aria-labelledby="h-where">
@@ -53,6 +55,14 @@
   </div>
 </section>
 </main>
+<section class="ll-end" aria-labelledby="ll-end-h">
+  <div class="ll-wrap">
+    <p class="ll-by"><svg class="ll-mark" viewBox="0 0 220 220" aria-hidden="true" focusable="false"><g fill="#FF4B1F" transform="translate(10 10)"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="#F3ECDF" stroke="#141414" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"/><path d="M138 60A34 34 0 0 1 138 108"/><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"/></g></svg><span>A demo by Little Loud Studio</span></p>
+    <h2 id="ll-end-h">HAAR is made up.<br>Your business isn&rsquo;t.</h2>
+    <p class="ll-say">I made this one up to show what a proper website can do for a shop... a proper online shop, lesson bookings, the lot. Want one like it for yours? Fixed prices, and you see everything before it goes live.</p>
+    <div class="ll-acts"><a class="ll-btn" href="/?need=website#contact">Start a project <span aria-hidden="true">&rarr;</span></a><a class="ll-link" href="/websites-and-online-shops">See websites and prices</a></div>
+  </div>
+</section>
 <footer class="foot">
   <div class="row">
     <form class="signup" data-demo="This is a demo site, so nothing was sent and nobody's emailing you. HAAR isn't real... yet.">
@@ -66,7 +76,7 @@
       <div><a href="visit.html">Visit us</a><br><a href="visit.html#jobs">Jobs</a><br><a href="/work/haar">The concept</a></div>
     </nav>
   </div>
-  <p class="giant" aria-hidden="true">HAAR</p>
+  <div class="signoff"><p class="big">Five degrees.<br>Still going in.</p><p class="lockup"><b>HAAR</b><span>Cold water goods. Tynemouth.</span></p></div>
   <p class="credit">HAAR is a made-up brand, designed and built by <a href="/">Little Loud Studio</a> to show what a website like this could do for a real business. Not a real shop... nothing here is for sale. Photos from Unsplash, colour graded by Little Loud, with HAAR labels mocked up on a couple of them. <a href="/websites-and-online-shops">Want one like it?</a></p>
 </footer>
 <div class="scrim" id="scrim" hidden></div>

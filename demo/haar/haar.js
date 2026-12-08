@@ -1,5 +1,38 @@
 (function(){
-  var d = document;
+  var d = document, w = window, root = d.documentElement;
+  var motion = root.classList.contains('mo');
+
+  // things drift up into view as you scroll. Scroll fast and they just appear, so there are never blank gaps.
+  var items = d.querySelectorAll('[data-rv]');
+  var lastY = w.scrollY, lastT = Date.now(), vel = 0;
+  w.addEventListener('scroll', function(){
+    var now = Date.now(), dt = Math.max(1, now - lastT);
+    vel = Math.abs(w.scrollY - lastY) / dt; lastY = w.scrollY; lastT = now;
+  }, {passive: true});
+  function quick(){ return vel > 1.8 && Date.now() - lastT < 150; }
+  if (!motion || !('IntersectionObserver' in w)) {
+    items.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting || e.boundingClientRect.top < 0) { if (quick()) e.target.classList.add('fast'); e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {rootMargin: '0px 0px 10% 0px', threshold: 0});
+    items.forEach(function(el){ io.observe(el); });
+  }
+  // gentle parallax on the big photo
+  var pxs = motion ? Array.prototype.slice.call(d.querySelectorAll('[data-px]')) : [];
+  var tick = false;
+  function frame(){
+    tick = false;
+    var vh = w.innerHeight;
+    pxs.forEach(function(el){
+      var r = el.getBoundingClientRect();
+      if (r.bottom < -100 || r.top > vh + 100) return;
+      var lim = r.height * .06, f = parseFloat(el.getAttribute('data-px')) || 0;
+      var off = Math.max(-lim, Math.min(lim, (r.top + r.height / 2 - vh / 2) * f));
+      var im = el.querySelector('img'); if (im) im.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0) scale(1.13)';
+    });
+  }
+  if (pxs.length) { w.addEventListener('scroll', function(){ if (!tick) { tick = true; w.requestAnimationFrame(frame); } }, {passive: true}); frame(); }
   // menu on phones
   var burger = d.querySelector('.burger'), menu = d.getElementById('menu');
   if (burger && menu) burger.addEventListener('click', function(){

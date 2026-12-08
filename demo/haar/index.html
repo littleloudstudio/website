@@ -10,55 +10,134 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/inter-tight-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="haar.css">
+<script>document.documentElement.className+=' js'+(matchMedia('(prefers-reduced-motion: reduce)').matches?'':' mo')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
-<p class="demo"><span><b>HAAR is a made-up brand.</b> This is a demo website by Little Loud Studio... nothing here is for sale.</span><a href="/work/haar">About the concept</a><a href="/">Little Loud Studio &rarr;</a></p>
+<div class="ll-demo" role="note"><span class="ll-pill">Demo</span><span class="ll-txt"><b>HAAR is made up.</b> A demo website by Little Loud Studio. It isn&rsquo;t a real shop and nothing here is for sale.</span><a href="/work/haar">About the concept</a></div>
 <main id="main">
 <section class="hero" aria-label="Intro">
-  <img src="img/hero-2000.jpg" srcset="img/hero-1000.jpg 1000w, img/hero-2000.jpg 2000w" sizes="100vw" alt="A surfer in a black wetsuit walks out of rough grey water over dark rocks, board under his arm" fetchpriority="high">
+  <img src="img/hero-2000.jpg" srcset="img/hero-760.jpg 760w, img/hero-1000.jpg 1000w, img/hero-2000.jpg 2000w" sizes="100vw" alt="A surfer in a black wetsuit walks out of rough grey water over dark rocks, board under his arm" fetchpriority="high">
+  <div class="fog f1" aria-hidden="true"></div><div class="fog f2" aria-hidden="true"></div>
   <header class="top">
-  <a class="brand" href="index.html" aria-label="HAAR, home">HAAR</a>
+  <a class="brand" href="index.html" aria-label="HAAR, home"><span>HAAR</span><small>Cold water goods. Tynemouth.</small></a>
   <nav id="menu" class="menu" aria-label="Main"><a href="shop.html#surf">Wetsuits</a><a href="shop.html#swim">Swim</a><a href="shop.html#layers">Layers</a><a href="lessons.html">Hire and lessons</a><a href="visit.html">Visit us</a></nav>
   <div class="tools"><button class="tbtn bagbtn" type="button">Bag (<span class="bagcount">0</span>)</button><button class="tbtn burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
 </header>
 
   <div class="hcopy">
-    <div style="max-width:760px">
+    <div style="max-width:920px">
       <h1>Built for the cold.</h1>
       <p class="lead">Wetsuits, warm layers and honest advice for the North Sea. Made for Tynemouth winters.</p>
       <div class="acts"><a class="btn solid" href="shop.html#surf">Shop winter wetsuits</a><a class="btn" href="lessons.html#book">Book a cold-water lesson</a></div>
     </div>
-    <p class="temp">Sea at Long Sands this morning: 7°C</p>
+    <div class="cond">
+      <p class="ch">Long Sands, 7am</p>
+      <dl><div><dt>Sea</dt><dd>7&deg;</dd></div><div><dt>Air</dt><dd>4&deg;</dd></div><div><dt>Swell</dt><dd>2 to 3ft</dd></div><div><dt>Low tide</dt><dd>9.42</dd></div></dl>
+    </div>
   </div>
 </section>
 <section class="band light" aria-labelledby="why">
   <div class="wrap split">
-    <p class="kick" id="why">Why HAAR</p>
+    <p class="kick" id="why" data-rv>Why HAAR</p>
     <div class="main">
-      <h2 class="statement">The North Sea is cold, grey and brilliant. We sell the kit that gets you in it, and back out grinning.</h2>
+      <h2 class="statement" data-rv>The North Sea is cold, grey and brilliant. We sell the kit that gets you in it, and back out grinning.</h2>
       <div class="trio">
-        <div><strong>Fitted in the shop</strong>Try it on, get it right. No guessing your size online.</div>
-        <div><strong>Fixed on the coast</strong>Rips and split seams mended here, not posted off.</div>
-        <div><strong>Locals behind the till</strong>We surf and swim here all year. Ask us anything.</div>
+        <div data-rv><strong>Fitted in the shop</strong>Try it on, get it right. No guessing your size online.</div>
+        <div data-rv style="--d:90ms"><strong>Fixed on the coast</strong>Rips and split seams mended here, not posted off.</div>
+        <div data-rv style="--d:180ms"><strong>Locals behind the till</strong>We surf and swim here all year. Ask us anything.</div>
       </div>
     </div>
   </div>
 </section>
-<section class="tiles" aria-label="Shop by">
-  <a class="tile" href="shop.html#surf"><img src="img/waves-1200.jpg" srcset="img/waves-700.jpg 700w, img/waves-1200.jpg 1200w" sizes="(max-width:700px) 100vw, 34vw" alt="" loading="lazy"><span><b>Surf</b><small>Winter suits, boots, gloves and hoods</small></span></a>
-  <a class="tile" href="shop.html#swim"><img src="img/shore-1000.jpg" srcset="img/shore-600.jpg 600w, img/shore-1000.jpg 1000w" sizes="(max-width:700px) 100vw, 34vw" alt="" style="object-position:center 55%" loading="lazy"><span><b>Swim</b><small>Robes, tow floats and something warm after</small></span></a>
-  <a class="tile" href="lessons.html"><img src="img/beach-800.jpg" srcset="img/beach-800.jpg 800w" sizes="(max-width:700px) 100vw, 34vw" alt="" style="object-position:center 60%" loading="lazy"><span><b>Hire and lessons</b><small>Your first go, with someone who knows the water</small></span></a>
+<section class="band light kit" aria-labelledby="h-kit">
+  <div class="wrap">
+    <div class="railhead"><h2 id="h-kit" class="h2" data-rv>Winter kit.</h2>
+      <nav class="cats" aria-label="Shop by" data-rv><a href="shop.html#surf">Surf</a><a href="shop.html#swim">Swim</a><a href="shop.html#layers">Layers</a><a class="all" href="shop.html">Shop everything <span aria-hidden="true">&rarr;</span></a></nav></div>
+    <div class="rail"><article class="prod" data-cat="surf" data-rv style="--d:0ms">
+      <div class="pic">
+        <img class="a" src="img/shop-winter-suit-studio-480.jpg" srcset="img/shop-winter-suit-studio-480.jpg 480w, img/shop-winter-suit-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Surfer in a hooded winter wetsuit walking into the sea, board under one arm" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-winter-suit-480.jpg" srcset="img/shop-winter-suit-480.jpg 480w, img/shop-winter-suit-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Surf</span>
+        <button class="quick add" type="button" data-name="Winter 5/4 chest-zip" data-price="289" aria-label="Add Winter 5/4 chest-zip to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Winter 5/4 chest-zip</h3><span class="price">£289</span></div>
+      <p>For October to May. Taped seams, warm lining.</p>
+    </article><article class="prod" data-cat="swim" data-rv style="--d:90ms">
+      <div class="pic">
+        <img class="a" src="img/shop-robe-studio-480.jpg" srcset="img/shop-robe-studio-480.jpg 480w, img/shop-robe-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Swimmer in an orange changing robe stepping into the surf" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-robe-480.jpg" srcset="img/shop-robe-480.jpg 480w, img/shop-robe-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Swim</span>
+        <button class="quick add" type="button" data-name="Changing robe" data-price="129" aria-label="Add Changing robe to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Changing robe</h3><span class="price">£129</span></div>
+      <p>Fleece inside, windproof outside, big pockets.</p>
+    </article><article class="prod" data-cat="layers" data-rv style="--d:180ms">
+      <div class="pic">
+        <img class="a" src="img/shop-beanie-studio-480.jpg" srcset="img/shop-beanie-studio-480.jpg 480w, img/shop-beanie-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Navy ribbed beanie with a HAAR label, on wet rock" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-beanie-480.jpg" srcset="img/shop-beanie-480.jpg 480w, img/shop-beanie-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Layers</span>
+        <button class="quick add" type="button" data-name="Lined beanie" data-price="22" aria-label="Add Lined beanie to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Lined beanie</h3><span class="price">£22</span></div>
+      <p>For straight after. Every time.</p>
+    </article><article class="prod" data-cat="layers" data-rv style="--d:270ms">
+      <div class="pic">
+        <img class="a" src="img/shop-flask-studio-480.jpg" srcset="img/shop-flask-studio-480.jpg 480w, img/shop-flask-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Black flask, a cup of tea and a snack tin on a snowy rock" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-flask-480.jpg" srcset="img/shop-flask-480.jpg 480w, img/shop-flask-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Layers</span>
+        <button class="quick add" type="button" data-name="Insulated flask, 500ml" data-price="28" aria-label="Add Insulated flask, 500ml to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Insulated flask, 500ml</h3><span class="price">£28</span></div>
+      <p>Tea stays hot till you get back out.</p>
+    </article></div>
+  </div>
 </section>
-<section class="poster" aria-labelledby="soon">
-  <img src="img/craster-wide-1600.jpg" srcset="img/craster-wide-900.jpg 900w, img/craster-wide-1600.jpg 1600w" sizes="100vw" alt="Grey boulders and a long cliff on the Northumberland coast at Craster" loading="lazy">
+<section class="spread" aria-labelledby="h-first">
+  <div class="pfr" data-px="0.1"><img src="img/craster-wide-1600.jpg" srcset="img/craster-wide-900.jpg 900w, img/craster-wide-1600.jpg 1600w" sizes="100vw" alt="Grey boulders and a long cliff on the Northumberland coast at Craster" loading="lazy"></div>
+  <div class="fog f1" aria-hidden="true"></div><div class="fog f2" aria-hidden="true"></div>
   <div class="in">
-    <h2 id="soon">Opening soon.</h2>
-    <div class="words"><p>Our first shop opens in Tynemouth this spring.</p><p>Know your tides? Come and work with us.</p>
-      <div class="acts"><a class="btn" href="visit.html#jobs">See the jobs</a></div></div>
+    <h2 id="h-first" data-rv>First light, Craster.</h2>
+    <div data-rv style="--d:150ms"><p>Worth the 6am alarm. Dawn sessions with a coach, Saturdays through the winter.</p><div class="acts"><a class="btn" href="lessons.html">See lessons</a></div></div>
+  </div>
+</section>
+<section class="band sea opening" aria-labelledby="h-open">
+  <div class="wrap ogrid">
+    <div>
+      <p class="kick" data-rv>Opening soon</p>
+      <h2 id="h-open" class="statement" data-rv>Tynemouth. This spring.</h2>
+      <p class="lead" data-rv>A small shop a few minutes from Long Sands. Try suits on, get them fixed, put the kettle on.</p>
+      <dl class="facts" data-rv>
+        <div><dt>Opens</dt><dd>Saturday 20 March</dd></div>
+        <div><dt>Hours</dt><dd>8am till 6pm. Earlier when there&rsquo;s swell.</dd></div>
+        <div><dt>Tides this week</dt><dd>Low 9.42am · High 3.58pm</dd></div>
+      </dl>
+      <div class="acts" data-rv><a class="btn solid" href="visit.html">Find the shop</a><a class="btn" href="visit.html#jobs">We&rsquo;re hiring</a></div>
+    </div>
+    <figure class="map" data-rv><svg class="coast" viewBox="0 0 400 480" role="img" aria-labelledby="coast-t">
+  <title id="coast-t">A simple drawn map: the shop sits just behind Long Sands, north of the Tynemouth headland and the mouth of the Tyne</title>
+  <path class="sea" d="M250 0H400V480H190C200 440 214 420 236 404C262 386 262 360 246 344C232 330 236 300 256 280C282 254 292 214 284 176C276 138 254 120 250 88C246 58 252 28 250 0Z"/>
+  <path class="shore" d="M250 0C252 28 246 58 250 88C254 120 276 138 284 176C292 214 282 254 256 280C236 300 232 330 246 344C262 360 262 386 236 404C214 420 200 440 190 480"/>
+  <path class="pier" d="M236 404L300 396M224 430L292 448"/>
+  <path class="road" d="M40 0C70 120 90 220 150 300S190 420 180 480"/>
+  <circle class="pin" cx="218" cy="196" r="9"/><circle class="pinring" cx="218" cy="196" r="18"/>
+  <text class="lbl strong" x="122" y="200">HAAR</text>
+  <text class="lbl" x="300" y="200">Long Sands</text>
+  <text class="lbl" x="276" y="330">Tynemouth</text>
+  <text class="lbl" x="300" y="470">River Tyne</text>
+  <text class="lbl sea-l" x="330" y="70">North Sea</text>
+</svg></figure>
   </div>
 </section>
 </main>
+<section class="ll-end" aria-labelledby="ll-end-h">
+  <div class="ll-wrap">
+    <p class="ll-by"><svg class="ll-mark" viewBox="0 0 220 220" aria-hidden="true" focusable="false"><g fill="#FF4B1F" transform="translate(10 10)"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="#F3ECDF" stroke="#141414" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"/><path d="M138 60A34 34 0 0 1 138 108"/><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"/></g></svg><span>A demo by Little Loud Studio</span></p>
+    <h2 id="ll-end-h">HAAR is made up.<br>Your business isn&rsquo;t.</h2>
+    <p class="ll-say">I made this one up to show what a proper website can do for a shop... a proper online shop, lesson bookings, the lot. Want one like it for yours? Fixed prices, and you see everything before it goes live.</p>
+    <div class="ll-acts"><a class="ll-btn" href="/?need=website#contact">Start a project <span aria-hidden="true">&rarr;</span></a><a class="ll-link" href="/websites-and-online-shops">See websites and prices</a></div>
+  </div>
+</section>
 <footer class="foot">
   <div class="row">
     <form class="signup" data-demo="This is a demo site, so nothing was sent and nobody's emailing you. HAAR isn't real... yet.">
@@ -72,7 +151,7 @@
       <div><a href="visit.html">Visit us</a><br><a href="visit.html#jobs">Jobs</a><br><a href="/work/haar">The concept</a></div>
     </nav>
   </div>
-  <p class="giant" aria-hidden="true">HAAR</p>
+  <div class="signoff"><p class="big">Five degrees.<br>Still going in.</p><p class="lockup"><b>HAAR</b><span>Cold water goods. Tynemouth.</span></p></div>
   <p class="credit">HAAR is a made-up brand, designed and built by <a href="/">Little Loud Studio</a> to show what a website like this could do for a real business. Not a real shop... nothing here is for sale. Photos from Unsplash, colour graded by Little Loud, with HAAR labels mocked up on a couple of them. <a href="/websites-and-online-shops">Want one like it?</a></p>
 </footer>
 <div class="scrim" id="scrim" hidden></div>

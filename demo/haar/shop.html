@@ -10,12 +10,13 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/inter-tight-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="haar.css">
+<script>document.documentElement.className+=' js'+(matchMedia('(prefers-reduced-motion: reduce)').matches?'':' mo')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
-<p class="demo"><span><b>HAAR is a made-up brand.</b> This is a demo website by Little Loud Studio... nothing here is for sale.</span><a href="/work/haar">About the concept</a><a href="/">Little Loud Studio &rarr;</a></p>
+<div class="ll-demo" role="note"><span class="ll-pill">Demo</span><span class="ll-txt"><b>HAAR is made up.</b> A demo website by Little Loud Studio. It isn&rsquo;t a real shop and nothing here is for sale.</span><a href="/work/haar">About the concept</a></div>
 <header class="top page-top">
-  <a class="brand" href="index.html" aria-label="HAAR, home">HAAR</a>
+  <a class="brand" href="index.html" aria-label="HAAR, home"><span>HAAR</span><small>Cold water goods. Tynemouth.</small></a>
   <nav id="menu" class="menu" aria-label="Main"><a href="shop.html#surf">Wetsuits</a><a href="shop.html#swim">Swim</a><a href="shop.html#layers">Layers</a><a href="lessons.html">Hire and lessons</a><a href="visit.html">Visit us</a></nav>
   <div class="tools"><button class="tbtn bagbtn" type="button">Bag (<span class="bagcount">0</span>)</button><button class="tbtn burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
 </header>
@@ -29,68 +30,116 @@
       </div>
     </div>
     <div class="grid">
-    <article class="prod" data-cat="surf">
-      <div class="pic"><img src="img/shop-winter-suit-480.jpg" srcset="img/shop-winter-suit-480.jpg 480w, img/shop-winter-suit-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Surfer in a hooded winter wetsuit walking into the sea, board under one arm" loading="lazy" decoding="async"><span class="tag">Surf</span></div>
-      <h3>Winter 5/4 chest-zip</h3><p>For October to May. Taped seams, warm lining.</p>
-      <div class="row"><span class="price">£289</span><button class="add" type="button" data-name="Winter 5/4 chest-zip" data-price="289">Add to bag<span class="vh">: Winter 5/4 chest-zip</span></button></div>
-    </article>
-    <article class="prod" data-cat="surf">
-      <div class="pic"><img src="img/shop-hooded-suit-480.jpg" srcset="img/shop-hooded-suit-480.jpg 480w, img/shop-hooded-suit-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Surfer in a hooded wetsuit on a grassy headland, board at her feet" loading="lazy" decoding="async"><span class="tag">Surf</span></div>
-      <h3>Hooded 6/5 suit</h3><p>For the properly cold days in January.</p>
-      <div class="row"><span class="price">£349</span><button class="add" type="button" data-name="Hooded 6/5 suit" data-price="349">Add to bag<span class="vh">: Hooded 6/5 suit</span></button></div>
-    </article>
-    <article class="prod" data-cat="surf">
-      <div class="pic"><img src="img/shop-mid-length-480.jpg" srcset="img/shop-mid-length-480.jpg 480w, img/shop-mid-length-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Surfboards stood up against a rock by the sea" loading="lazy" decoding="async"><span class="tag">Surf</span></div>
-      <h3>7'0 mid-length board</h3><p>Easy to paddle, fun all winter.</p>
-      <div class="row"><span class="price">£495</span><button class="add" type="button" data-name="7'0 mid-length board" data-price="495">Add to bag<span class="vh">: 7'0 mid-length board</span></button></div>
-    </article>
-    <article class="prod" data-cat="surf">
-      <div class="pic"><img src="img/shop-board-hire-480.jpg" srcset="img/shop-board-hire-480.jpg 480w, img/shop-board-hire-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Hire board with a HAAR sticker, fins up on the sand" loading="lazy" decoding="async"><span class="tag">Surf</span></div>
-      <h3>Board hire, per day</h3><p>Soft-tops and mid-lengths. Leash included.</p>
-      <div class="row"><span class="price">£15</span><button class="add" type="button" data-name="Board hire, per day" data-price="15">Add to bag<span class="vh">: Board hire, per day</span></button></div>
-    </article>
-    <article class="prod" data-cat="swim">
-      <div class="pic"><img src="img/shop-robe-480.jpg" srcset="img/shop-robe-480.jpg 480w, img/shop-robe-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Swimmer in an orange changing robe stepping into the surf" loading="lazy" decoding="async"><span class="tag">Swim</span></div>
-      <h3>Changing robe</h3><p>Fleece inside, windproof outside, big pockets.</p>
-      <div class="row"><span class="price">£129</span><button class="add" type="button" data-name="Changing robe" data-price="129">Add to bag<span class="vh">: Changing robe</span></button></div>
-    </article>
-    <article class="prod" data-cat="swim">
-      <div class="pic"><img src="img/shop-tow-float-480.jpg" srcset="img/shop-tow-float-480.jpg 480w, img/shop-tow-float-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Sea swimmer pulling an orange tow float" loading="lazy" decoding="async"><span class="tag">Swim</span></div>
-      <h3>Tow float</h3><p>Keeps you seen. Keeps your keys dry.</p>
-      <div class="row"><span class="price">£24</span><button class="add" type="button" data-name="Tow float" data-price="24">Add to bag<span class="vh">: Tow float</span></button></div>
-    </article>
-    <article class="prod" data-cat="swim">
-      <div class="pic"><img src="img/shop-goggles-480.jpg" srcset="img/shop-goggles-480.jpg 480w, img/shop-goggles-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Clear swim goggles on a towel" loading="lazy" decoding="async"><span class="tag">Swim</span></div>
-      <h3>Anti-fog goggles</h3><p>Wide lenses, so you can still spot the buoy.</p>
-      <div class="row"><span class="price">£18</span><button class="add" type="button" data-name="Anti-fog goggles" data-price="18">Add to bag<span class="vh">: Anti-fog goggles</span></button></div>
-    </article>
-    <article class="prod" data-cat="swim">
-      <div class="pic"><img src="img/shop-towel-480.jpg" srcset="img/shop-towel-480.jpg 480w, img/shop-towel-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Blue and white striped towel on a flat rock by the sea" loading="lazy" decoding="async"><span class="tag">Swim</span></div>
-      <h3>Stripe beach towel</h3><p>Thin, dries fast, shakes off the sand.</p>
-      <div class="row"><span class="price">£38</span><button class="add" type="button" data-name="Stripe beach towel" data-price="38">Add to bag<span class="vh">: Stripe beach towel</span></button></div>
-    </article>
-    <article class="prod" data-cat="layers">
-      <div class="pic"><img src="img/shop-beanie-480.jpg" srcset="img/shop-beanie-480.jpg 480w, img/shop-beanie-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Navy ribbed beanie with a HAAR label, on wet rock" loading="lazy" decoding="async"><span class="tag">Layers</span></div>
-      <h3>Lined beanie</h3><p>For straight after. Every time.</p>
-      <div class="row"><span class="price">£22</span><button class="add" type="button" data-name="Lined beanie" data-price="22">Add to bag<span class="vh">: Lined beanie</span></button></div>
-    </article>
-    <article class="prod" data-cat="layers">
-      <div class="pic"><img src="img/shop-flask-480.jpg" srcset="img/shop-flask-480.jpg 480w, img/shop-flask-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Black flask, a cup of tea and a snack tin on a snowy rock" loading="lazy" decoding="async"><span class="tag">Layers</span></div>
-      <h3>Insulated flask, 500ml</h3><p>Tea stays hot till you get back out.</p>
-      <div class="row"><span class="price">£28</span><button class="add" type="button" data-name="Insulated flask, 500ml" data-price="28">Add to bag<span class="vh">: Insulated flask, 500ml</span></button></div>
-    </article>
-    <article class="prod" data-cat="layers">
-      <div class="pic"><img src="img/shop-socks-480.jpg" srcset="img/shop-socks-480.jpg 480w, img/shop-socks-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Three pairs of folded wool socks in red, pale blue and navy" loading="lazy" decoding="async"><span class="tag">Layers</span></div>
-      <h3>Wool socks, three pairs</h3><p>Warm toes for the drive home.</p>
-      <div class="row"><span class="price">£24</span><button class="add" type="button" data-name="Wool socks, three pairs" data-price="24">Add to bag<span class="vh">: Wool socks, three pairs</span></button></div>
-    </article>
-    <article class="prod" data-cat="layers">
-      <div class="pic"><img src="img/shop-blanket-480.jpg" srcset="img/shop-blanket-480.jpg 480w, img/shop-blanket-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Person wrapped in a striped woven blanket on a foggy clifftop" loading="lazy" decoding="async"><span class="tag">Layers</span></div>
-      <h3>Woven blanket</h3><p>Wrap up for the walk back to the car.</p>
-      <div class="row"><span class="price">£68</span><button class="add" type="button" data-name="Woven blanket" data-price="68">Add to bag<span class="vh">: Woven blanket</span></button></div>
-    </article>
-    </div>
-    <p class="note" style="margin-top:48px">Demo photos from Unsplash, with the HAAR labels mocked up. On a real shop I'd shoot your actual stock, in the same light, so the whole range sits together.</p>
+    <article class="prod" data-cat="surf" data-rv style="--d:0ms">
+      <div class="pic">
+        <img class="a" src="img/shop-winter-suit-studio-480.jpg" srcset="img/shop-winter-suit-studio-480.jpg 480w, img/shop-winter-suit-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Surfer in a hooded winter wetsuit walking into the sea, board under one arm" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-winter-suit-480.jpg" srcset="img/shop-winter-suit-480.jpg 480w, img/shop-winter-suit-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Surf</span>
+        <button class="quick add" type="button" data-name="Winter 5/4 chest-zip" data-price="289" aria-label="Add Winter 5/4 chest-zip to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Winter 5/4 chest-zip</h3><span class="price">£289</span></div>
+      <p>For October to May. Taped seams, warm lining.</p>
+    </article><article class="prod" data-cat="surf" data-rv style="--d:70ms">
+      <div class="pic">
+        <img class="a" src="img/shop-hooded-suit-studio-480.jpg" srcset="img/shop-hooded-suit-studio-480.jpg 480w, img/shop-hooded-suit-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Surfer in a hooded wetsuit on a grassy headland, board at her feet" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-hooded-suit-480.jpg" srcset="img/shop-hooded-suit-480.jpg 480w, img/shop-hooded-suit-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Surf</span>
+        <button class="quick add" type="button" data-name="Hooded 6/5 suit" data-price="349" aria-label="Add Hooded 6/5 suit to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Hooded 6/5 suit</h3><span class="price">£349</span></div>
+      <p>For the properly cold days in January.</p>
+    </article><article class="prod" data-cat="surf" data-rv style="--d:140ms">
+      <div class="pic">
+        <img class="a" src="img/shop-mid-length-studio-480.jpg" srcset="img/shop-mid-length-studio-480.jpg 480w, img/shop-mid-length-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Surfboards stood up against a rock by the sea" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-mid-length-480.jpg" srcset="img/shop-mid-length-480.jpg 480w, img/shop-mid-length-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Surf</span>
+        <button class="quick add" type="button" data-name="7'0 mid-length board" data-price="495" aria-label="Add 7'0 mid-length board to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>7'0 mid-length board</h3><span class="price">£495</span></div>
+      <p>Easy to paddle, fun all winter.</p>
+    </article><article class="prod" data-cat="surf" data-rv style="--d:210ms">
+      <div class="pic">
+        <img class="a" src="img/shop-board-hire-studio-480.jpg" srcset="img/shop-board-hire-studio-480.jpg 480w, img/shop-board-hire-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Hire board with a HAAR sticker, fins up on the sand" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-board-hire-480.jpg" srcset="img/shop-board-hire-480.jpg 480w, img/shop-board-hire-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Surf</span>
+        <button class="quick add" type="button" data-name="Board hire, per day" data-price="15" aria-label="Add Board hire, per day to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Board hire, per day</h3><span class="price">£15</span></div>
+      <p>Soft-tops and mid-lengths. Leash included.</p>
+    </article><article class="prod" data-cat="swim" data-rv style="--d:0ms">
+      <div class="pic">
+        <img class="a" src="img/shop-robe-studio-480.jpg" srcset="img/shop-robe-studio-480.jpg 480w, img/shop-robe-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Swimmer in an orange changing robe stepping into the surf" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-robe-480.jpg" srcset="img/shop-robe-480.jpg 480w, img/shop-robe-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Swim</span>
+        <button class="quick add" type="button" data-name="Changing robe" data-price="129" aria-label="Add Changing robe to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Changing robe</h3><span class="price">£129</span></div>
+      <p>Fleece inside, windproof outside, big pockets.</p>
+    </article><article class="prod" data-cat="swim" data-rv style="--d:70ms">
+      <div class="pic">
+        <img class="a" src="img/shop-tow-float-studio-480.jpg" srcset="img/shop-tow-float-studio-480.jpg 480w, img/shop-tow-float-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Orange tow float with a HAAR print" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-tow-float-480.jpg" srcset="img/shop-tow-float-480.jpg 480w, img/shop-tow-float-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Swim</span>
+        <button class="quick add" type="button" data-name="Tow float" data-price="24" aria-label="Add Tow float to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Tow float</h3><span class="price">£24</span></div>
+      <p>Keeps you seen. Keeps your keys dry.</p>
+    </article><article class="prod" data-cat="swim" data-rv style="--d:140ms">
+      <div class="pic">
+        <img class="a" src="img/shop-goggles-studio-480.jpg" srcset="img/shop-goggles-studio-480.jpg 480w, img/shop-goggles-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Blue swim goggles with a split strap" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-goggles-480.jpg" srcset="img/shop-goggles-480.jpg 480w, img/shop-goggles-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Swim</span>
+        <button class="quick add" type="button" data-name="Anti-fog goggles" data-price="18" aria-label="Add Anti-fog goggles to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Anti-fog goggles</h3><span class="price">£18</span></div>
+      <p>Wide lenses, so you can still spot the buoy.</p>
+    </article><article class="prod" data-cat="swim" data-rv style="--d:210ms">
+      <div class="pic">
+        <img class="a" src="img/shop-towel-studio-480.jpg" srcset="img/shop-towel-studio-480.jpg 480w, img/shop-towel-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Blue and white striped towel on a flat rock by the sea" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-towel-480.jpg" srcset="img/shop-towel-480.jpg 480w, img/shop-towel-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Swim</span>
+        <button class="quick add" type="button" data-name="Stripe beach towel" data-price="38" aria-label="Add Stripe beach towel to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Stripe beach towel</h3><span class="price">£38</span></div>
+      <p>Thin, dries fast, shakes off the sand.</p>
+    </article><article class="prod" data-cat="layers" data-rv style="--d:0ms">
+      <div class="pic">
+        <img class="a" src="img/shop-beanie-studio-480.jpg" srcset="img/shop-beanie-studio-480.jpg 480w, img/shop-beanie-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Navy ribbed beanie with a HAAR label, on wet rock" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-beanie-480.jpg" srcset="img/shop-beanie-480.jpg 480w, img/shop-beanie-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Layers</span>
+        <button class="quick add" type="button" data-name="Lined beanie" data-price="22" aria-label="Add Lined beanie to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Lined beanie</h3><span class="price">£22</span></div>
+      <p>For straight after. Every time.</p>
+    </article><article class="prod" data-cat="layers" data-rv style="--d:70ms">
+      <div class="pic">
+        <img class="a" src="img/shop-flask-studio-480.jpg" srcset="img/shop-flask-studio-480.jpg 480w, img/shop-flask-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Black flask, a cup of tea and a snack tin on a snowy rock" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-flask-480.jpg" srcset="img/shop-flask-480.jpg 480w, img/shop-flask-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Layers</span>
+        <button class="quick add" type="button" data-name="Insulated flask, 500ml" data-price="28" aria-label="Add Insulated flask, 500ml to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Insulated flask, 500ml</h3><span class="price">£28</span></div>
+      <p>Tea stays hot till you get back out.</p>
+    </article><article class="prod" data-cat="layers" data-rv style="--d:140ms">
+      <div class="pic">
+        <img class="a" src="img/shop-socks-studio-480.jpg" srcset="img/shop-socks-studio-480.jpg 480w, img/shop-socks-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Three pairs of folded wool socks in red, pale blue and navy" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-socks-480.jpg" srcset="img/shop-socks-480.jpg 480w, img/shop-socks-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Layers</span>
+        <button class="quick add" type="button" data-name="Wool socks, three pairs" data-price="24" aria-label="Add Wool socks, three pairs to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Wool socks, three pairs</h3><span class="price">£24</span></div>
+      <p>Warm toes for the drive home.</p>
+    </article><article class="prod" data-cat="layers" data-rv style="--d:210ms">
+      <div class="pic">
+        <img class="a" src="img/shop-blanket-studio-480.jpg" srcset="img/shop-blanket-studio-480.jpg 480w, img/shop-blanket-studio-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="Person wrapped in a striped woven blanket on a foggy clifftop" loading="lazy" decoding="async">
+        <img class="b" src="img/shop-blanket-480.jpg" srcset="img/shop-blanket-480.jpg 480w, img/shop-blanket-800.jpg 800w" sizes="(min-width:1100px) 25vw, (min-width:620px) 45vw, 92vw" width="800" height="1000" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="tag">Layers</span>
+        <button class="quick add" type="button" data-name="Woven blanket" data-price="68" aria-label="Add Woven blanket to your bag"><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="pmeta"><h3>Woven blanket</h3><span class="price">£68</span></div>
+      <p>Wrap up for the walk back to the car.</p>
+    </article></div>
+    <p class="note" style="margin-top:56px">Demo photos from Unsplash, cut out onto one background with the HAAR labels mocked up. On a real shop I&rsquo;d shoot your actual stock the same way, so the whole range sits together.</p>
   </div>
 </section>
 <section class="band sea tight" aria-labelledby="h-fit">
@@ -101,6 +150,14 @@
   </div>
 </section>
 </main>
+<section class="ll-end" aria-labelledby="ll-end-h">
+  <div class="ll-wrap">
+    <p class="ll-by"><svg class="ll-mark" viewBox="0 0 220 220" aria-hidden="true" focusable="false"><g fill="#FF4B1F" transform="translate(10 10)"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="#F3ECDF" stroke="#141414" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"/><path d="M138 60A34 34 0 0 1 138 108"/><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"/></g></svg><span>A demo by Little Loud Studio</span></p>
+    <h2 id="ll-end-h">HAAR is made up.<br>Your business isn&rsquo;t.</h2>
+    <p class="ll-say">I made this one up to show what a proper website can do for a shop... a proper online shop, lesson bookings, the lot. Want one like it for yours? Fixed prices, and you see everything before it goes live.</p>
+    <div class="ll-acts"><a class="ll-btn" href="/?need=website#contact">Start a project <span aria-hidden="true">&rarr;</span></a><a class="ll-link" href="/websites-and-online-shops">See websites and prices</a></div>
+  </div>
+</section>
 <footer class="foot">
   <div class="row">
     <form class="signup" data-demo="This is a demo site, so nothing was sent and nobody's emailing you. HAAR isn't real... yet.">
@@ -114,7 +171,7 @@
       <div><a href="visit.html">Visit us</a><br><a href="visit.html#jobs">Jobs</a><br><a href="/work/haar">The concept</a></div>
     </nav>
   </div>
-  <p class="giant" aria-hidden="true">HAAR</p>
+  <div class="signoff"><p class="big">Five degrees.<br>Still going in.</p><p class="lockup"><b>HAAR</b><span>Cold water goods. Tynemouth.</span></p></div>
   <p class="credit">HAAR is a made-up brand, designed and built by <a href="/">Little Loud Studio</a> to show what a website like this could do for a real business. Not a real shop... nothing here is for sale. Photos from Unsplash, colour graded by Little Loud, with HAAR labels mocked up on a couple of them. <a href="/websites-and-online-shops">Want one like it?</a></p>
 </footer>
 <div class="scrim" id="scrim" hidden></div>
