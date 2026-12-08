@@ -245,10 +245,8 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 </style>
 <style>
 /* ===== v9: calmer movement ===== */
-#arcs path{animation:none!important}
-@keyframes llbob9{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(calc(var(--bx,0px) * .5),calc(var(--by,-14px) * .5)) rotate(calc(var(--br,2deg) * .5))}}
-.scene .bob{animation-name:llbob9!important;animation-duration:calc(var(--bt,6s) * 2.8)!important}
-.badge text,.look.wide .art img,.hero h1.big,.hero .est,.tier .flag.shake,.js-rv .steps.go b{animation:none!important}
+/* 8 Dec, later: Stevie wants the hero waves, the bobbing cards and the shaking orange flag back */
+.badge text,.look.wide .art img,.hero h1.big,.hero .est,.js-rv .steps.go b{animation:none!important}
 .js-rv .steps b,.js-rv .steps span{opacity:1!important;translate:none!important;transition:none!important}
 .js-rv .rv{translate:0 8px}
 @keyframes llfade9{from{opacity:0}to{opacity:1}}
@@ -267,7 +265,6 @@ dialog.pop[open]{animation:llfade9 .25s ease-out}
 .steps li:last-child b{background:var(--green);color:#F3ECDF}
 .tier.hot{box-shadow:none}
 .tier.hot h3,.tier.hot .price b{color:#F3ECDF}
-.tier .flag{background:#F3ECDF;color:#141414}
 .pop-hit span,.pop-x{background:#F3ECDF}
 dialog.pop{box-shadow:none}
 .tick{box-shadow:none}.tick .amt{color:#F3ECDF}.tick .tag{background:transparent;color:#F3ECDF}
@@ -370,7 +367,7 @@ dialog.pop{box-shadow:none}
       <svg viewBox="0 0 220 220" aria-hidden="true"><g fill="#FF4B1F" transform="translate(10 10)"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="#141414" stroke="#F3ECDF" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="none" stroke="#F3ECDF" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"/><path d="M138 60A34 34 0 0 1 138 108"/><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"/></g></svg>
       <span class="l1">little</span><span class="l2">LOUD</span><span class="l3">STUDIO</span>
     </a>
-      <p class="fline">Logos, websites, shops and socials for independents. Made in Gateshead, working all over the UK.</p>
+      <p class="fline">Logos, websites, shops and socials for independents. Made in the North East, working all over the UK.</p>
     </div>
     <nav class="fcols" aria-label="Footer">
       <div><p class="fh">What I make</p><a href="./logos-and-branding.html">Logos &amp; branding</a><a href="./websites-and-online-shops.html">Websites &amp; shops</a><a href="./social-media.html">Social media</a><a href="./#prices">Prices</a></div>
@@ -424,7 +421,7 @@ dialog.pop{box-shadow:none}
     var so=new IntersectionObserver(function(es){var q=quick();es.forEach(function(e){if(e.isIntersecting){if(q)e.target.classList.add('fast');e.target.classList.add('go');so.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px',threshold:.2});
     d.querySelectorAll('.steps').forEach(function(s){so.observe(s)});
     // the Saves badge shakes once when the prices come into view
-    var fo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('shake');fo.unobserve(e.target)}})},{threshold:1});
+    var fo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('shake');fo.unobserve(e.target)}})},{threshold:.9});
     d.querySelectorAll('.tier .flag').forEach(function(f){fo.observe(f)});
   }
   // progress line under the menu
