@@ -754,7 +754,16 @@ dialog.pop{box-shadow:none}
 .reach.lite a{all:unset;cursor:pointer;font-weight:700;color:#F3ECDF;text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--loud);text-underline-offset:4px}
 .reach.lite a:focus-visible{outline:3px solid #F3ECDF;outline-offset:3px}
 </style>
-<style id="founding">.tier .fp{margin:-6px 0 14px;font:500 11px/1.4 "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;opacity:.75}</style>
+<style id="founding">.tier .fp{margin:-6px 0 14px;font:500 11px/1.4 "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.fdeal{display:inline-flex;align-items:stretch;margin:0 0 18px;border:3px solid #141414;border-radius:999px;overflow:hidden;box-shadow:4px 4px 0 #141414;font-family:"DM Mono",monospace;font-weight:500;font-size:14px;letter-spacing:.1em;text-transform:uppercase;line-height:1.2;rotate:-2deg;transform-origin:18% 60%;animation:llfdeal 5s ease-in-out infinite}
+.fdeal{width:max-content!important;max-width:none!important}.fdeal span{display:flex;align-items:center;flex:none;padding:8px 14px;white-space:nowrap}
+.fdeal .a{background:#FF4B1F;color:#141414;border-right:3px solid #141414}
+.fdeal .b{background:#FBF7EF;color:#141414}
+@keyframes llfdeal{0%,80%,100%{rotate:-2deg}84%{rotate:3deg}88%{rotate:-5deg}92%{rotate:2deg}96%{rotate:-3deg}}
+.tier .fp{opacity:1}.tier .fp span.t{opacity:.75}.prices .fp b{display:inline-block;margin-bottom:6px;padding:4px 11px;border:2px solid #141414;border-radius:999px;background:#FF4B1F;color:#141414;font-weight:500;font-size:12px;letter-spacing:.1em;white-space:nowrap;box-shadow:2px 2px 0 #141414}
+@media (max-width:560px){.fdeal{font-size:11px;letter-spacing:.04em}.fdeal span{padding:7px 9px}}
+@media (prefers-reduced-motion:reduce){.fdeal{animation:none}}
+</style>
 </head>
 <body>
 
@@ -917,14 +926,14 @@ dialog.pop{box-shadow:none}
 <section class="band svc prices mk" id="services" aria-labelledby="h-svc">
   <div class="wrap">
     <div class="intro">
-      <div><p class="tag">Founding prices</p><h2 id="h-svc" class="h2">What I make</h2></div>
-      <p>Start with one thing or go for the lot. Everything's designed from scratch for your business... no templates, no clip art. My first 10 businesses get these founding prices.</p>
+      <div><p class="fdeal"><span class="a">Founding prices</span><span class="b">For my first 10 only</span></p><h2 id="h-svc" class="h2">What I make</h2></div>
+      <p>Start with one thing or go for the lot. Everything's designed from scratch for your business... no templates, no clip art. These are founding prices, only for my first 10 businesses... once they're gone, prices go up.</p>
     </div>
     <div class="tiers rail" id="prices">
       <article class="tier">
         <p class="kind">So people remember you</p>
         <h3>Logo Kit</h3>
-        <p class="price"><b>£149</b></p> <p class="fp">Founding price, first 10<br>Then £249</p>
+        <p class="price"><b>£149</b></p> <p class="fp"><b>First 10 only</b><br><span class="t">Then £249</span></p>
         <ul><li>A logo made from scratch, in every size and colour you'll need</li><li>Your colours and fonts, plus a one-page guide</li><li>Two rounds of changes</li></ul>
         <p class="time">Express available</p>
         <a class="more" href="logos-and-branding.html">All about logos <span aria-hidden="true">&rarr;</span></a>
@@ -932,7 +941,7 @@ dialog.pop{box-shadow:none}
       <article class="tier">
         <p class="kind">So people can find you and buy</p>
         <h3>Websites</h3>
-        <p class="price"><small>from</small><b>£395</b></p> <p class="fp">Founding price, first 10<br>Then from £595</p>
+        <p class="price"><small>from</small><b>£395</b></p> <p class="fp"><b>First 10 only</b><br><span class="t">Then from £595</span></p>
         <ul><li>One page for £395, or up to 5 pages for £595</li><li>Made for phones, with a contact form, map and opening times</li><li>Set up so Google can find you</li></ul>
         <p class="time">Express available</p>
         <a class="more" href="websites-and-online-shops.html">All about websites <span aria-hidden="true">&rarr;</span></a>
@@ -941,7 +950,7 @@ dialog.pop{box-shadow:none}
         <p class="flag">Saves £148</p>
         <p class="kind">Brand, website and socials</p>
         <h3>The Full Works</h3>
-        <p class="price"><b>£695</b></p> <p class="fp">Founding price, first 10<br>Then £1,195</p>
+        <p class="price"><b>£695</b></p> <p class="fp"><b>First 10 only</b><br><span class="t">Then £1,195</span></p>
         <ul><li>The Logo Kit and a website with up to 5 pages</li><li>Your first month of Stay Loud</li><li>Everything goes live on the same day</li></ul>
         <p class="time">Express available</p>
         <a class="more" href="#contact">Start a project <span aria-hidden="true">&rarr;</span></a>
@@ -949,7 +958,7 @@ dialog.pop{box-shadow:none}
       <article class="tier">
         <p class="kind">So people keep seeing you</p>
         <h3>Stay Loud</h3>
-        <p class="price"><b>£99</b><span>a month</span></p> <p class="fp">Founding price, first 10<br>Then £149 a month</p>
+        <p class="price"><b>£99</b><span>a month</span></p> <p class="fp"><b>First 10 only</b><br><span class="t">Then £149 a month</span></p>
         <ul><li>12 posts a month on Facebook and Instagram</li><li>Written to sound like you, from your photos</li><li>Nothing goes out till you've said yes</li></ul>
         <p class="time">Month to month, start when you like</p>
         <a class="more" href="social-media.html">All about social media <span aria-hidden="true">&rarr;</span></a>
