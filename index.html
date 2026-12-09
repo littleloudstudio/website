@@ -781,6 +781,14 @@ dialog.pop{box-shadow:none}
 .xtras .fine{max-width:78ch}
 @media(max-width:1000px){.xtras .xmenu{grid-template-columns:repeat(2,minmax(0,1fr))}.xtras .xmenu .xi:nth-child(n){border-top:0;border-left:0}.xtras .xmenu .xi:nth-child(n+3){border-top:2px dashed rgba(20,20,20,.28)}.xtras .xmenu .xi:nth-child(2n){border-left:2px dashed rgba(20,20,20,.28)}.xtras .xmenu .xi:last-child:nth-child(odd){grid-column:1/-1}}
 @media(max-width:640px){.xtras .xmenu{grid-template-columns:minmax(0,1fr)}.xtras .xmenu .xi:nth-child(n){border-left:0;border-top:2px dashed rgba(20,20,20,.28)}.xtras .xmenu .xi:first-child{border-top:0}.xtras .xmenu .xi:nth-child(n){padding:13px 16px 14px}.xtras .xmenu .xt{margin-bottom:4px}.xtras .xmenu .xd{font-size:14.5px}.xtras .xmenu .xp{font-size:25px}}
+.xtras .xmore{display:none}
+@media(max-width:640px){
+.xtras.fold .xmenu .xi:nth-child(n+4){display:none}
+.xtras .xmore:not([hidden]){display:inline-flex;align-items:center;gap:8px;margin:18px 0 0;min-height:46px;padding:0 18px;border:3px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:700 16px "DM Sans",sans-serif;box-shadow:4px 4px 0 var(--line);cursor:pointer}
+.xtras .xmore::after{content:"";width:8px;height:8px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.xtras .xmore[aria-expanded="true"]::after{transform:translateY(2px) rotate(-135deg)}
+.xtras .xmore:focus-visible{outline:3px solid var(--loud);outline-offset:3px}
+}
 </style>
 </head>
 <body>
@@ -985,17 +993,18 @@ dialog.pop{box-shadow:none}
     <p class="swipe" aria-hidden="true">Swipe for more &rarr;</p>
     <div class="xtras">
       <p class="xh">Extras <span>Add any of these on</span></p>
-      <ul class="xmenu" role="list">
+      <ul class="xmenu" id="xmenu" role="list">
         <li class="xi"><p class="xt"><b>Photo Day</b><span class="xp">£129</span></p><p class="xd">A couple of hours at your place and 30+ edited photos. £199 after my first 10.</p></li>
         <li class="xi"><p class="xt"><b>Online shop</b><span class="xp"><small>add</small>£195</span></p><p class="xd">Shopify or Square, with up to 20 products added for you.</p></li>
+        <li class="xi"><p class="xt"><b>Care plan</b><span class="xp">£25<small class="per">/month</small></span></p><p class="xd">Hosting, your web address, a hello@ email and up to 30 minutes of changes a month. 12-month minimum, or £250 a year upfront.</p></li>
         <li class="xi"><p class="xt"><b>AI helper</b><span class="xp"><small>add</small>£99</span></p><p class="xd">Answers the usual questions on your website, day and night.</p></li>
         <li class="xi"><p class="xt"><b>Bookings and admin</b><span class="xp"><small>from</small>£149</span></p><p class="xd">Online bookings, reminders that send themselves and review requests.</p></li>
         <li class="xi"><p class="xt"><b>Google profile</b><span class="xp">£49</span></p><p class="xd">So you show up on Google Maps and in "near me" searches.</p></li>
         <li class="xi"><p class="xt"><b>Print bits</b><span class="xp"><small>from</small>£39</span></p><p class="xd">Menus, cards, flyers and window signs, ready for your printer.</p></li>
         <li class="xi"><p class="xt"><b>Instagram glow-up</b><span class="xp">£79</span></p><p class="xd">Your bio, highlight covers and post templates in your colours.</p></li>
         <li class="xi"><p class="xt"><b>Express</b><span class="xp"><small>add</small>50%</span></p><p class="xd">Front of the queue, with a finish date in writing.</p></li>
-        <li class="xi"><p class="xt"><b>Care plan</b><span class="xp">£25<small class="per">/month</small></span></p><p class="xd">Hosting, your web address, a hello@ email and up to 30 minutes of changes a month. 12-month minimum, or £250 a year upfront.</p></li>
       </ul>
+      <button class="xmore" type="button" aria-controls="xmenu" aria-expanded="false" hidden>See 6 more extras</button>
       <p class="fine">Founding prices are for my first 10 businesses. Every price is fixed and agreed in writing before I start, with no VAT to add. Photo Day travel is free within 20 miles of Gateshead, then added on. Shops, AI tools, Squarespace and email inboxes have their own running costs, paid direct and in your name, and I'll tell you exactly what they are first.</p>
     </div>
     <div class="go"><a class="btn loud" href="#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
@@ -1348,5 +1357,10 @@ dialog.pop{box-shadow:none}
     });
   }).catch(function(){});
 })();
+</script><script>
+/* extras fold-out on phones: first 3 show, the rest open on tap */
+(function(){var w=document.querySelector('.xtras'),b=w&&w.querySelector('.xmore');if(!w||!b)return;
+w.classList.add('fold');b.hidden=false;
+b.addEventListener('click',function(){var open=w.classList.toggle('fold')===false;b.setAttribute('aria-expanded',open?'true':'false');b.textContent=open?'Show fewer':'See 6 more extras';});})();
 </script></body>
 </html>
