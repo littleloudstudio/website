@@ -183,5 +183,6 @@
   <div class="demo-box"><b>This is where checkout would go.</b> HAAR is a made-up brand, so there's nothing to buy and no card details are ever asked for. Want a shop like this for your business? <a href="/websites-and-online-shops">See websites &amp; online shops</a></div>
 </aside>
 <script src="haar.js"></script>
+<script>/* menu links like shop.html#swim open the shop on that filter */(function(){function go(){var h=location.hash.slice(1);if(!h)return;var b=document.querySelector('.filters [data-f="'+h+'"]');if(b&&b.getAttribute("aria-pressed")!=="true")b.click();}window.addEventListener("hashchange",go);window.addEventListener("load",go);})();</script>
 </body>
 </html>
