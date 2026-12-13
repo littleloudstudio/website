@@ -1045,15 +1045,46 @@ dialog.pop{box-shadow:none}
       <p><strong>Logo and website designer in Gateshead and Newcastle.</strong> I work with cafés, barbers, salons, gyms, shops and makers across Tyneside and the North East, face to face when it helps... and with independents all over the UK on a video call.</p>
     </div>
   </div>
-  <div class="wrap igfeed" data-feed="">
+  <div class="wrap igfeed" data-feed="kWzYqo0PvtL2XUcP13rm">
     <div class="igfh">
-      <p class="kicker">Home turf <span>on Instagram</span></p>
+      <p class="kicker">The latest <span>on Instagram</span></p>
       <a class="ig" href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener" aria-label="Follow Little Loud on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span>Follow @littleloud.studio&nbsp;&rarr;</span></a>
     </div>
     <ul class="igrow" role="list" aria-label="Latest posts on Instagram">
       <li><a href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener"><img src="img/ig-coffee.jpg" width="480" height="600" loading="lazy" decoding="async" alt="A glass of black coffee on a windowsill"><span class="igo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span></a></li><li><a href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener"><img src="img/ig-ouseburn.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Brick warehouses by the river"><span class="igo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span></a></li><li><a href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener"><img src="img/ig-cards.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Little Loud business cards and a round sticker"><span class="igo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span></a></li><li><a href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener"><img src="img/ig-sketch.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Drawing a logo in a sketchbook"><span class="igo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span></a></li><li><a href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener"><img src="img/ig-station.jpg" width="480" height="600" loading="lazy" decoding="async" alt="The Newcastle sign at the station"><span class="igo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span></a></li>
     </ul>
   </div>
+  <script>
+  /* Live Instagram row. Reads the latest posts from the Behold feed named in data-feed.
+     If the feed is empty, slow or broken, the saved pictures above stay as they are. */
+  (function(){
+    var box=document.querySelector('.igfeed[data-feed]'); if(!box||!window.fetch) return;
+    var id=box.getAttribute('data-feed'); if(!id) return;
+    var row=box.querySelector('.igrow'); if(!row) return;
+    var icon=row.querySelector('.igo'); icon=icon?icon.outerHTML:'';
+    function pic(p){var z=p.sizes||{};var m=z.medium||z.large||z.full||z.small||{};
+      return m.mediaUrl||p.thumbnailUrl||(p.mediaType==='VIDEO'?'':p.mediaUrl)||'';}
+    function words(p){var c=((p.prunedCaption||p.caption||'').split(/\n/)[0]||'').replace(/\s+/g,' ').trim();
+      if(c.length>110)c=c.slice(0,107).replace(/\s+\S*$/,'')+'...';
+      return c?('Instagram post: '+c):'A Little Loud Studio post on Instagram';}
+    function load(src){return new Promise(function(ok,no){var i=new Image();i.onload=function(){ok(src)};i.onerror=no;i.src=src;});}
+    var ctl=window.AbortController?new AbortController():null; var t=setTimeout(function(){if(ctl)ctl.abort()},6000);
+    fetch('https://feeds.behold.so/'+id,ctl?{signal:ctl.signal}:undefined).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+      clearTimeout(t);
+      var posts=(Array.isArray(d)?d:(d.posts||d.media||[])).filter(function(p){return p&&p.permalink&&pic(p)}).slice(0,5);
+      if(posts.length<5) return;
+      return Promise.all(posts.map(function(p){return load(pic(p))})).then(function(){
+        row.innerHTML=posts.map(function(p){
+          var concept=/brand concept/i.test(p.caption||p.prunedCaption||'');
+          var a=document.createElement('a'); a.href=p.permalink; a.target='_blank'; a.rel='noopener'; if(concept)a.className='ll-cl';
+          var im=document.createElement('img'); im.src=pic(p); im.width=480; im.height=600; im.decoding='async'; im.alt=words(p);
+          a.appendChild(im); var li=document.createElement('li'); li.appendChild(a); a.insertAdjacentHTML('beforeend',icon); return li.outerHTML;
+        }).join('');
+        box.setAttribute('data-live','1');
+      });
+    }).catch(function(){});
+  })();
+  </script>
 </section>
 
 <section class="band faq" id="faq" aria-labelledby="h-faq">
