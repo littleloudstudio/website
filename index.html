@@ -686,6 +686,15 @@ dialog.pop{box-shadow:none}
 .ftxt .quote footer span{display:inline;margin-left:6px}
 .ftxt .more{display:inline-block;margin-top:18px;font-weight:700;text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--loud);text-underline-offset:6px;padding-block:6px}
 @media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.feat.flip .fimg{order:0}.fimg{aspect-ratio:16/11}}
+/* real work as two cards side by side (14 Dec) */
+.feats2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3.4vw,48px);margin-top:36px;align-items:start}
+.feats2 .feat{grid-template-columns:minmax(0,1fr);gap:22px;margin:0;align-items:start}
+.feats2 .feat.flip .fimg{order:0}
+.feats2 .ftxt h3{font-size:clamp(36px,3.3vw,50px);margin:6px 0 10px}
+.feats2 .ftxt>p{max-width:52ch}
+.feats2 .ftxt .quote{margin-top:16px}
+.feats2 .ftxt .more{margin-top:12px}
+@media(max-width:860px){.feats2{grid-template-columns:minmax(0,1fr);gap:48px}.feats2 .fimg{aspect-ratio:16/10}}
 /* made-up brands: one tight strip */
 .range .intro{align-items:end}
 .rnav{display:flex;gap:10px;margin-top:18px}
@@ -1307,14 +1316,14 @@ html.lenis,html.lenis body{height:auto}
 <section class="band work" id="work" aria-labelledby="h-work">
   <div class="wrap">
     <h2 id="h-work" class="h2">Real work, real people</h2>
+    <div class="feats2">
     <article class="feat">
       <a class="fimg gg" href="work/gather-and-give.html" style="background:#1E4632 url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cg fill='%23E0B054' fill-opacity='.28'%3E%3Cpath d='M26 14l2.2 6.8 6.8 2.2-6.8 2.2L26 32l-2.2-6.8-6.8-2.2 6.8-2.2z'/%3E%3Cpath d='M104 58l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5z'/%3E%3Cpath d='M54 108l1.8 5.4 5.4 1.8-5.4 1.8L54 122.4l-1.8-5.4-5.4-1.8 5.4-1.8z'/%3E%3Ccircle cx='128' cy='126' r='1.8'/%3E%3Ccircle cx='76' cy='34' r='1.4'/%3E%3Ccircle cx='12' cy='84' r='1.2'/%3E%3C/g%3E%3C/svg%3E&quot;) 0 0/170px 170px" tabindex="-1" aria-hidden="true"><span class="stage"><img class="p1" src="work/img/gg-no-profit.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt=""><img class="lap" src="work/img/gg-site-desktop-sm.jpg" srcset="work/img/gg-site-desktop-sm.jpg 1000w, work/img/gg-site-desktop.jpg 2880w" sizes="(max-width:860px) 80vw, 420px" width="1000" height="625" loading="lazy" decoding="async" alt="The Gather and Give website on a laptop"><img class="ph" src="work/img/gg-site-phone.jpg" width="600" height="1298" loading="lazy" decoding="async" alt=""><img class="p2" src="work/img/gg-little-sprout.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt=""></span></a>
       <div class="ftxt">
         <ul class="ftags"><li>Branding</li><li>Website</li><li>Socials</li></ul>
         <p class="fk">Christmas community group · Tyne and Wear</p>
         <h3>Gather &amp; Give</h3>
-        <p>Making sure local people who are struggling still get a proper Christmas dinner. I designed the brand, the posts, the website and the system that matches donors with households... and sends every email on its own.</p>
-        <p class="win">By December, more people had signed up to give than households asking for help.</p>
+        <p>A proper Christmas dinner for local people who are struggling. I designed the brand, the posts, the website and the system that matches donors with households.</p>
         <blockquote class="quote short"><p>&ldquo;It looks warm and local, exactly how I wanted it.&rdquo;</p><footer>Juliet<span>Founder, Gather &amp; Give</span></footer></blockquote>
         <a class="more" href="work/gather-and-give.html">Read the full story <span aria-hidden="true">&rarr;</span><span class="vh"> about Gather &amp; Give</span></a>
       </div>
@@ -1325,11 +1334,12 @@ html.lenis,html.lenis body{height:auto}
         <ul class="ftags"><li>Website</li><li>Socials</li></ul>
         <p class="fk">Personal training gym · Newcastle</p>
         <h3>Clear Fitness</h3>
-        <p>A gym that's been going since 2015, run by one coach. A new website that explains how the sessions work, and weekly posts created from real photos of real people training... nothing staged, nothing cheesy, and nothing for Jordan to think about.</p>
+        <p>A gym run by one coach since 2015. A new website and weekly posts from real photos of real people training... nothing staged, nothing cheesy.</p>
         <blockquote class="quote short"><p>&ldquo;I don't have to think about any of it, so I can get on with coaching.&rdquo;</p><footer>Jordan<span>Owner and coach, Clear Fitness</span></footer></blockquote>
         <a class="more" href="work/clear-fitness.html">Read the full story <span aria-hidden="true">&rarr;</span><span class="vh"> about Clear Fitness</span></a>
       </div>
     </article>
+    </div>
   </div>
 </section>
 <section class="band abt-t" aria-labelledby="h-abt">
