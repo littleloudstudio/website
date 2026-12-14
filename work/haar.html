@@ -421,6 +421,101 @@ dialog.pop{box-shadow:none}
 .mnav .soon{padding:9px 0;font-weight:700;font-size:18px;color:var(--soft)}
 @media (prefers-reduced-motion:reduce){.mm:not([hidden]){animation:none}.links .mm-t::after,.mm-feat,.mnav .mg>summary::after{transition:none}}
 </style>
+<style id="pg-css">
+/* ===== v10 phase 1: page heads for the new pages, and the homepage front door (14 Dec) ===== */
+.pghead{padding-block:clamp(40px,6.5vw,84px) clamp(22px,3vw,36px)}
+.pghead .crumb{margin:0 0 18px;font:500 13px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.pghead .crumb a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--loud);text-decoration-thickness:2px;text-underline-offset:4px}
+.pghead h1{margin:0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(64px,11vw,148px);line-height:.88;letter-spacing:-.005em}
+.pghead .lede{margin:22px 0 0;max-width:60ch;font-size:clamp(18px,1.6vw,22px);line-height:1.5}
+.pghead.slim{padding-block:clamp(22px,3vw,32px) 0}
+.pghead.slim .crumb{margin:0}
+.svc-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:8px}
+.svc-g a{display:grid;gap:6px;align-content:start;padding:24px 22px 22px;border:3px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:6px 6px 0 var(--line);transition:translate .12s,box-shadow .12s}
+.svc-g a:hover{translate:-2px -2px;box-shadow:8px 8px 0 var(--line)}
+.svc-g a:focus-visible{outline:3px solid var(--loud);outline-offset:4px}
+.svc-g .k{font-size:14px;line-height:1.4;color:var(--soft)}
+.svc-g h3{margin:2px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,2.5vw,34px);line-height:.95}
+.svc-g .p{margin:12px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:40px;line-height:1}
+.svc-g .p small{display:block;margin-top:5px;font:500 13px/1.35 "DM Sans",system-ui,sans-serif;color:var(--soft)}
+.svc-g .st2{margin:10px 0 0;font-size:15px;line-height:1.45}
+.svc-g .go{margin-top:12px;font-weight:700}
+@media(max-width:1000px){.svc-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc-g{grid-template-columns:minmax(0,1fr)}}
+.svc-t .fw{margin-top:34px}
+.svc-more{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;margin:28px 0 0;font-size:16px;color:var(--soft)}
+.svc-more a{font-weight:700;color:var(--ink)}
+.abt-t{background:var(--card);border-block:3px solid var(--line)}
+.abt-t .g{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center}
+.abt-t img{display:block;width:100%;height:auto;max-width:400px;border:3px solid var(--line);border-radius:18px;box-shadow:8px 8px 0 var(--line);rotate:-2deg}
+.abt-t p{margin:0 0 16px;font-size:18px;line-height:1.6;max-width:56ch}
+.abt-go{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:22px}
+.abt-go a{font-weight:700;color:var(--ink)}
+@media(max-width:760px){.abt-t .g{grid-template-columns:minmax(0,1fr)}.abt-t img{max-width:300px}}
+.cta-t .wrap{display:grid;gap:18px;justify-items:start}
+.cta-t p{margin:0;max-width:56ch;font-size:clamp(18px,1.6vw,21px);line-height:1.55}
+.cta-t .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.cta-t .small{font-size:15px;opacity:.85}
+.cta-t .small a{color:inherit;font-weight:700}
+.how-g{margin-top:8px}
+.how-g a .st2 b{font-weight:700}
+.svc-lede{margin:12px 0 30px;max-width:62ch;font-size:clamp(17px,1.4vw,19px);line-height:1.55;color:var(--soft)}
+.abt-t .h2{margin-bottom:16px}
+@media(max-width:560px){
+  .svc-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .svc-g a{padding:16px 14px 15px;border-radius:14px;box-shadow:4px 4px 0 var(--line)}
+  .svc-g .k{font-size:12.5px;line-height:1.3}
+  .svc-g h3{font-size:21px}
+  .svc-g .p{font-size:30px;margin-top:8px}
+  .svc-g .p small{font-size:11.5px}
+  .svc-g .go{font-size:14px;margin-top:8px}
+  .abt-t img{max-width:210px}
+  .svc-t .fw{margin-top:24px}
+}
+@media (prefers-reduced-motion:reduce){.svc-g a{transition:none}}
+</style>
+<style id="web-v10">
+/* ===== v10 service template: problems, named stages, ways to buy (preview, 14 Dec) ===== */
+.pp-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.pp-g article{border:3px solid var(--line);border-radius:18px;background:var(--card);padding:26px 24px 24px;display:grid;gap:16px;align-content:start}
+.pp-g .st{justify-self:start;display:inline-block;padding:10px 16px;border:3px solid var(--line);border-radius:999px;font-weight:700;font-size:16px;line-height:1.2;box-shadow:4px 4px 0 var(--line);background:var(--bg);transform:rotate(var(--r))}
+.pp-g p{margin:0;font-size:17px;line-height:1.55}
+@media(max-width:860px){.pp-g{grid-template-columns:minmax(0,1fr)}}
+
+.stg{list-style:none;margin:44px 0 0;padding:0 0 0 64px;position:relative;display:grid;gap:22px;counter-reset:s}
+.stg::before,.stg .fill{content:"";position:absolute;left:20px;top:26px;bottom:26px;width:4px;border-radius:2px}
+.stg::before{background:var(--line);opacity:.16}
+.stg .fill{background:var(--loud);transform-origin:50% 0;transform:scaleY(var(--p,0))}
+.stg>li{position:relative;counter-increment:s;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px 32px;align-items:start;border:3px solid var(--line);border-radius:18px;background:var(--card);box-shadow:6px 6px 0 var(--line);padding:22px 26px}
+.stg>li::before{content:counter(s);position:absolute;left:-64px;top:18px;width:44px;height:44px;display:grid;place-items:center;border:3px solid var(--line);border-radius:50%;background:var(--bg);font:900 22px/1 "Big Shoulders",Impact,sans-serif;transition:background .25s,scale .3s cubic-bezier(.34,1.56,.64,1)}
+.stg>li.on::before{background:var(--loud);scale:1.08}
+.stg h3{margin:0 0 6px;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,3.4vw,40px);line-height:1}
+.stg .w p{margin:0;font-size:17px;line-height:1.55}
+.stg dl{margin:0;display:grid;gap:10px;padding-left:22px;border-left:3px solid var(--line)}
+.stg dt{font:500 11px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.stg dd{margin:2px 0 0;font-weight:700;font-size:16px;line-height:1.4}
+@media(max-width:760px){.stg{padding-left:54px}.stg::before,.stg .fill{left:17px}.stg>li{grid-template-columns:minmax(0,1fr);padding:20px}.stg>li::before{left:-54px;width:38px;height:38px;font-size:19px}.stg dl{padding-left:0;border-left:0;padding-top:14px;border-top:3px solid var(--line)}}
+
+.fw{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:20px 36px;align-items:center;margin-top:44px;padding:30px 32px;border:3px solid var(--line);border-radius:20px;background:var(--loud);color:#141414;box-shadow:8px 8px 0 var(--line);text-decoration:none;transition:translate .12s,box-shadow .12s}
+.fw:hover{translate:-2px -2px;box-shadow:10px 10px 0 var(--line)}
+.fw:focus-visible{outline:3px solid var(--line);outline-offset:4px}
+.fw .flag{position:absolute;top:-16px;right:26px;padding:6px 12px;border:3px solid var(--line);border-radius:999px;background:var(--bg);font-weight:700;font-size:14px;transform:rotate(3deg)}
+.fw .k{margin:0 0 4px;font:500 11px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}
+.fw h3{margin:0 0 8px;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(38px,4.4vw,54px);line-height:.95}
+.fw-a p:last-child{margin:0;font-size:17px;line-height:1.5}
+.fw ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:500}
+.fw li{padding-left:24px;position:relative;line-height:1.4}
+.fw li::before{content:"";position:absolute;left:0;top:.45em;width:11px;height:11px;border-radius:50%;background:#141414}
+.fw-p{display:grid;gap:4px;justify-items:start}
+.fw-p .amt{margin:0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:60px;line-height:.9}
+.fw-p .sm{margin:0;font-size:14px;font-weight:500}
+.fw-p .go{margin-top:8px;font-weight:700}
+@media(max-width:900px){.fw{grid-template-columns:minmax(0,1fr);padding:28px 22px}}
+.adds-h{margin:48px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,3vw,36px);line-height:1}
+#buy .adds{margin-top:18px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media (prefers-reduced-motion:reduce){.stg .fill{transform:none}.stg>li::before{transition:none}.fw{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -434,9 +529,9 @@ dialog.pop{box-shadow:none}
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-design">What I design</button>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-work">Work</button>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-studio">Studio</button>
-      <a href="/#prices">Prices</a>
+      <a href="/prices.html">Prices</a>
       <p class="clock" id="clock" hidden><i aria-hidden="true"></i><span>Gateshead <b id="clock-t">--:--</b></span></p>
-      <a class="btn loud" href="/#contact">Start a project</a>
+      <a class="btn loud" href="/contact.html">Start a project</a>
       <button class="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
     </nav>
   </div>
@@ -460,11 +555,11 @@ dialog.pop{box-shadow:none}
         </ul>
         <p class="mm-h" style="margin-top:22px">Extras</p>
         <ul class="mm-l">
-          <li><a href="/#xmenu"><b>Design check · £50</b><small>Your logo, website, Instagram and Google profile, reviewed</small></a></li>
-          <li><a href="/#prices"><b>All prices</b><small>Every price, fixed and on show</small></a></li>
+          <li><a href="/prices.html#xmenu"><b>Design check · £50</b><small>Your logo, website, Instagram and Google profile, reviewed</small></a></li>
+          <li><a href="/prices.html"><b>All prices</b><small>Every price, fixed and on show</small></a></li>
         </ul>
       </div>
-      <a class="mm-feat" href="/#prices">
+      <a class="mm-feat" href="/prices.html">
         <span class="t">The Full Works</span>
         <p>Brand, website, socials and photos... all going live on the same day.</p>
         <p class="p">£695 · first 10 only · then £1,195</p>
@@ -489,15 +584,15 @@ dialog.pop{box-shadow:none}
         <ul class="mm-l two">
           <li><a href="/work/haar.html"><b>HAAR</b></a></li>
           <li><a href="/demo/low-tide/"><b>Low Tide</b></a></li>
-          <li><a href="/#concept"><b>Ground Floor</b></a></li>
-          <li><a href="/#concept"><b>Still</b></a></li>
-          <li><a href="/#concept"><b>Rerun</b></a></li>
-          <li><a href="/#concept"><b>Night Shift</b></a></li>
-          <li><a href="/#concept"><b>Side B</b></a></li>
+          <li><a href="/work.html#concept"><b>Ground Floor</b></a></li>
+          <li><a href="/work.html#concept"><b>Still</b></a></li>
+          <li><a href="/work.html#concept"><b>Rerun</b></a></li>
+          <li><a href="/work.html#concept"><b>Night Shift</b></a></li>
+          <li><a href="/work.html#concept"><b>Side B</b></a></li>
         </ul>
         <ul class="mm-l" style="margin-top:10px">
-          <li><a href="/#work"><b>All the work <span aria-hidden="true">&rarr;</span></b></a></li>
-          <li><a href="/#contact"><b>Your brand next? <span aria-hidden="true">&rarr;</span></b></a></li>
+          <li><a href="/work.html"><b>All the work <span aria-hidden="true">&rarr;</span></b></a></li>
+          <li><a href="/contact.html"><b>Your brand next? <span aria-hidden="true">&rarr;</span></b></a></li>
         </ul>
       </div>
       <p class="mm-foot"><b>You'll talk to Stevie.</b><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></p>
@@ -509,15 +604,15 @@ dialog.pop{box-shadow:none}
       <div>
         <p class="mm-h">The studio</p>
         <ul class="mm-l">
-          <li><a href="/#about"><b>About Stevie</b><small>Who you'll be talking to</small></a></li>
-          <li><a href="/websites-and-online-shops.html#stages"><b>How I work</b><small>Six stages, from first chat to launch</small></a></li>
+          <li><a href="/about.html"><b>About Stevie</b><small>Who you'll be talking to</small></a></li>
+          <li><a href="/how-i-work.html"><b>How I work</b><small>Six stages, from first chat to launch</small></a></li>
         </ul>
       </div>
       <div>
         <p class="mm-h">Before you start</p>
         <ul class="mm-l">
-          <li><a href="/#faq"><b>Questions</b><small>The ones everyone asks</small></a></li>
-          <li><a href="/#contact"><b>Contact</b><small>Email, a free chat or the 30 second form</small></a></li>
+          <li><a href="/questions.html"><b>Questions</b><small>The ones everyone asks</small></a></li>
+          <li><a href="/contact.html"><b>Contact</b><small>Email, a free chat or the 30 second form</small></a></li>
         </ul>
       </div>
       <div class="mm-note">
@@ -531,24 +626,24 @@ dialog.pop{box-shadow:none}
   <div class="mnav" id="mnav" hidden>
     <nav class="mlinks" aria-label="Menu">
       <details class="mg"><summary>What I design</summary><div class="msub">
-        <a href="/logos-and-branding.html">Logos &amp; branding</a><a href="/websites-and-online-shops.html">Websites &amp; online shops</a><a href="/social-media.html">Social media</a><a href="/photo-days.html">Photo days</a><a href="/#prices">The Full Works</a><a href="/social-media.html">Stay Loud</a><a href="/websites-and-online-shops.html#buy">Care plan</a><a href="/#xmenu">Design check</a>
+        <a href="/logos-and-branding.html">Logos &amp; branding</a><a href="/websites-and-online-shops.html">Websites &amp; online shops</a><a href="/social-media.html">Social media</a><a href="/photo-days.html">Photo days</a><a href="/prices.html">The Full Works</a><a href="/social-media.html">Stay Loud</a><a href="/websites-and-online-shops.html#buy">Care plan</a><a href="/prices.html#xmenu">Design check</a>
       </div></details>
       <details class="mg"><summary>Work</summary><div class="msub">
-        <a href="/work/gather-and-give.html">Gather &amp; Give</a><a href="/work/clear-fitness.html">Clear Fitness</a><a href="/work/haar.html">HAAR, a concept</a><a href="/demo/low-tide/">Low Tide, a concept</a><a href="/#concept">All the concepts</a>
+        <a href="/work/gather-and-give.html">Gather &amp; Give</a><a href="/work/clear-fitness.html">Clear Fitness</a><a href="/work/haar.html">HAAR, a concept</a><a href="/demo/low-tide/">Low Tide, a concept</a><a href="/work.html#concept">All the concepts</a>
       </div></details>
       <details class="mg"><summary>Studio</summary><div class="msub">
-        <a href="/#about">About Stevie</a><a href="/websites-and-online-shops.html#stages">How I work</a><a href="/#faq">Questions</a><a href="/#contact">Contact</a>
+        <a href="/about.html">About Stevie</a><a href="/how-i-work.html">How I work</a><a href="/questions.html">Questions</a><a href="/contact.html">Contact</a>
       </div></details>
-      <a href="/#prices">Prices</a>
+      <a href="/prices.html">Prices</a>
     </nav>
-    <div class="mcta"><a class="btn loud" href="/#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+    <div class="mcta"><a class="btn loud" href="/contact.html">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
     <p class="mfoot">You'll talk to Stevie · <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a> · <a href="https://www.instagram.com/littleloud.studio/">Instagram</a> · <a href="https://www.facebook.com/littleloudstudio">Facebook</a></p>
   </div>
 </header>
 <main id="main">
 <section class="band cs-hero" aria-labelledby="h-cs">
   <div class="wrap">
-    <p class="crumb"><a href="../#concept">Concepts</a> / Brand concept</p>
+    <p class="crumb"><a href="/work.html#concept">Concepts</a> / Brand concept</p>
     <h1 id="h-cs" class="big">HAAR</h1>
     <p class="lede">A Little Loud brand concept for a cold-water surf and swim shop on the North East coast. One big moody photo, a few plain words... and loads of room to breathe.</p>
     <dl class="facts">
@@ -603,7 +698,7 @@ dialog.pop{box-shadow:none}
       <h2 id="h-next">Fancy a look like this?</h2>
       <p>Tell me about your business and I'll come back with some ideas and a proper price.</p>
     </div>
-    <div class="acts"><a class="btn dark" href="../#contact">Start a project</a><a class="btn" href="gather-and-give.html">Next: Gather &amp; Give</a></div>
+    <div class="acts"><a class="btn dark" href="/contact.html">Start a project</a><a class="btn" href="gather-and-give.html">Next: Gather &amp; Give</a></div>
   </div>
 </section>
 </main>
@@ -617,7 +712,7 @@ dialog.pop{box-shadow:none}
       <p class="fline">Logos, websites, socials and photo days for independents. Designed in the North East, working all over the UK.</p>
     </div>
     <nav class="fcols" aria-label="Footer">
-      <div><p class="fh">What I design</p><a href="../logos-and-branding.html">Logos &amp; branding</a><a href="../websites-and-online-shops.html">Websites &amp; shops</a><a href="../social-media.html">Social media</a><a href="../photo-days.html">Photo days</a><a href="../#prices">Prices</a></div>
+      <div><p class="fh">What I design</p><a href="../logos-and-branding.html">Logos &amp; branding</a><a href="../websites-and-online-shops.html">Websites &amp; shops</a><a href="../social-media.html">Social media</a><a href="../photo-days.html">Photo days</a><a href="/prices.html">Prices</a></div>
       <div><p class="fh">Work</p><a href="../work/gather-and-give.html">Gather &amp; Give</a><a href="../work/clear-fitness.html">Clear Fitness</a><a href="../work/haar.html">HAAR <small>concept</small></a><a href="../demo/low-tide/">Low Tide <small>concept</small></a></div>
       <div><p class="fh">Say hello</p><a href="mailto:hello@littleloud.studio">Email</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a><a href="https://www.instagram.com/littleloud.studio/">Instagram</a><a href="https://www.facebook.com/littleloudstudio">Facebook</a></div>
     </nav>
