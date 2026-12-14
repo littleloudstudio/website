@@ -517,6 +517,35 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.stg .fill{transform:none}.stg>li::before{transition:none}.fw{transition:none}}
 </style>
+<style id="lfam-css">
+/* logo family example (PROVE), 14 Dec */
+.lf-g{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-areas:"main mark" "wide wide" "cols cols";gap:22px;margin-top:34px}
+.lf{margin:0;display:grid;grid-template-rows:1fr auto;border:3px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg)}
+.lf.main{grid-area:main}.lf.mark{grid-area:mark}.lf.wide{grid-area:wide}.lf.cols{grid-area:cols;background:var(--card)}
+.lf .st{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(28px,5vw,64px) clamp(22px,4vw,56px)}
+.lf figcaption{padding:14px 18px 16px;background:var(--card);border-top:3px solid var(--line);font-size:15px;line-height:1.45;color:var(--soft)}
+.lf figcaption b{display:block;margin-bottom:2px;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:22px;line-height:1;color:var(--ink);letter-spacing:.01em}
+.lg{display:block;width:100%;background:var(--fg);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.lf.main .lg{max-width:430px;aspect-ratio:1000/636}
+.lf.wide .lg{max-width:640px;aspect-ratio:1500/372}
+.lf.mark .st{gap:22px}
+.lf.mark .big{max-width:170px;aspect-ratio:1}
+.lf .sizes{display:flex;align-items:flex-end;gap:16px;margin:0;padding:0;list-style:none}
+.lf .sizes li{display:grid;justify-items:center;gap:7px;font:500 11px/1 "DM Mono",ui-monospace,monospace;letter-spacing:.06em;color:var(--fg)}
+.lf .sizes i{display:grid;place-items:center;border-radius:50%;background:var(--fg)}
+.lf .sizes i .lg{background:var(--bg);width:66%;aspect-ratio:1}
+.lf .sizes li:nth-child(1) i{width:68px;height:68px}.lf .sizes li:nth-child(2) i{width:40px;height:40px}.lf .sizes li:nth-child(3) i{width:22px;height:22px}
+.lf .sw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.lf .sw>span{display:flex;align-items:center;justify-content:center;padding:clamp(22px,3vw,36px) clamp(14px,2.4vw,30px);background:var(--b)}
+.lf .sw>span+span{border-left:3px solid var(--line)}
+.lf .sw .lg{max-width:200px;aspect-ratio:1000/636;background:var(--f)}
+@media(max-width:760px){
+  .lf-g{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "mark" "wide" "cols";gap:18px}
+  .lf .sw{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lf .sw>span:nth-child(3){border-left:0}
+  .lf .sw>span:nth-child(n+3){border-top:3px solid var(--line)}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -655,7 +684,7 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
     <dl class="facts">
       <div><dt>Who</dt><dd>HAAR, a brand concept</dd></div>
       <div><dt>Where</dt><dd>Tynemouth, in my head</dd></div>
-      <div><dt>What</dt><dd>Brand, website, posters, socials</dd></div>
+      <div><dt>What</dt><dd>Logo family, website, posters, socials</dd></div>
       <div><dt>When</dt><dd>December 2026</dd></div>
     </dl>
   </div>
@@ -671,7 +700,7 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
     </div>
   </div>
 </section>
-<section class="band cs-band" aria-labelledby="h-site">
+<section class="band cs-band" aria-labelledby="h-fam"> <div class="wrap"> <div class="cs-two"><h2 id="h-fam" class="h2">The logo family</h2><div class="copy"><p>Plain on purpose... the name, spaced out like a horizon, with the line underneath for signs and labels, one long line for headers and the top of a jacket, and a single H for anywhere tiny. This is what comes in every Logo Kit.</p><p><a href="/logos-and-branding.html">All about logos <span aria-hidden="true">&rarr;</span></a></p></div></div> <div class="lf-g"> <figure class="lf main" style="--bg:#F4F2EE;--fg:#0E1417"><div class="st"><span class="lg" style="--m:url(img/haar-logo-main.png);aspect-ratio:897/357" role="img" aria-label="The HAAR main logo: HAAR in wide-spaced capitals with Cold water goods. Tynemouth. underneath"></span></div><figcaption><b>Main logo</b>The full version. Your sign, your menus, the top of your website.</figcaption></figure> <figure class="lf mark" style="--bg:#0E1417;--fg:#F4F2EE"><div class="st"><span class="lg big" style="--m:url(img/haar-logo-mark.png);aspect-ratio:1" role="img" aria-label="The HAAR small mark: a single H"></span><ul class="sizes" aria-label="The small mark at three sizes"><li><i><span class="lg" style="--m:url(img/haar-logo-mark.png)"></span></i>Profile</li><li><i><span class="lg" style="--m:url(img/haar-logo-mark.png)"></span></i>Sticker</li><li><i><span class="lg" style="--m:url(img/haar-logo-mark.png)"></span></i>Tab</li></ul></div><figcaption><b>Small mark</b>For tiny spaces. Your Instagram picture, the website tab, stamps and stickers.</figcaption></figure> <figure class="lf wide" style="--bg:#E9E7E2;--fg:#0E1417"><div class="st"><span class="lg" style="--m:url(img/haar-logo-wide.png);aspect-ratio:1501/217" role="img" aria-label="The HAAR wide logo: HAAR and Cold water goods. Tynemouth. on one line"></span></div><figcaption><b>Wide version</b>For long spaces. Shop signs, website headers, the side of a van and your email signature.</figcaption></figure> <figure class="lf cols"><div class="sw" role="img" aria-label="The HAAR main logo in four colourways: sea black on foam, foam on sea black, sea black on shore grey and black on white"><span style="--b:#F4F2EE;--f:#0E1417"><span class="lg" style="--m:url(img/haar-logo-main.png);aspect-ratio:897/357"></span></span><span style="--b:#0E1417;--f:#F4F2EE"><span class="lg" style="--m:url(img/haar-logo-main.png);aspect-ratio:897/357"></span></span><span style="--b:#8C9599;--f:#0E1417"><span class="lg" style="--m:url(img/haar-logo-main.png);aspect-ratio:897/357"></span></span><span style="--b:#FFFFFF;--f:#000000"><span class="lg" style="--m:url(img/haar-logo-main.png);aspect-ratio:897/357"></span></span></div><figcaption><b>Every colour</b>Each one in your colours, plus black and white, so it works on anything from a sign to a receipt.</figcaption></figure> </div> </div> </section> <section class="band cs-band" aria-labelledby="h-site">
   <div class="wrap">
     <h2 id="h-site" class="h2">The website</h2>
     <div class="cs-site ll-cl ll-cl-s">
