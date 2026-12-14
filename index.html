@@ -1008,6 +1008,12 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.stg .fill{transform:none}.stg>li::before{transition:none}.fw{transition:none}}
 </style>
+<style id="tflip-css">
+/* hero tiles: the logo, turning over to the logo out in the world (14 Dec) */
+.scene .tlogo{animation:tflip 16s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes tflip{0%,40%{opacity:1}49%,68%{opacity:0}77%,100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.scene .tlogo{animation:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to the content</a>
@@ -1152,7 +1158,7 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
       </div>
     </div>
   </div>
-  <svg class="scene" viewBox="0 0 1200 440" preserveAspectRatio="xMinYMax slice" role="img" aria-label="A small shopfront sending big sound waves across the page, carrying four brands out in the world: a wine bar poster, a bakery coffee cup, an upholsterer's shop window and a listening bar poster">
+  <svg class="scene" viewBox="0 0 1200 440" preserveAspectRatio="xMinYMax slice" role="img" aria-label="A small shopfront sending big sound waves across the page, carrying four brand logos that turn over to show each one out in the world: a wine bar, a bakery, an upholsterer and a tattoo studio">
     <defs>
       <g id="arcs" fill="none" stroke-width="11" stroke-linecap="round">
         <path d="M439 254A90 90 0 0 1 439 346"/><path d="M493 197A160 160 0 0 1 493 403"/><path d="M546 152A230 230 0 0 1 546 448"/><path d="M600 107A300 300 0 0 1 600 493"/><path d="M654 62A370 370 0 0 1 654 538"/><path d="M707 17A440 440 0 0 1 707 583"/><path d="M768 -34A520 520 0 0 1 768 634"/><path d="M830 -85A600 600 0 0 1 830 685"/>
@@ -1175,10 +1181,10 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
     <g fill="var(--line)"><circle cx="120" cy="183" r="7"/><circle cx="142" cy="183" r="7" fill="var(--loud)"/><rect x="164" y="176" width="190" height="14" rx="7" fill="var(--card)"/></g>
     <path d="M0 402H1200" stroke="var(--line)" stroke-width="5"/>
     <g stroke="var(--line)" stroke-width="5" stroke-linejoin="round">
-      <g class="bob" style="--bt:6.2s;--by:-16px;--br:-2.5deg"><g transform="translate(528 78) rotate(-7)"><clipPath id="tc-lt"><rect width="118" height="148" rx="12"/></clipPath><rect x="9" y="9" width="118" height="148" rx="12" fill="var(--line)"/><image href="work/img/tile-lowtide.jpg" width="118" height="148" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-lt)"/><rect width="118" height="148" rx="12" fill="none"/></g></g>
-      <g class="bob" style="--bt:5.4s;--bd:-2s;--by:-12px;--bx:5px;--br:3deg"><g transform="translate(706 246) rotate(6)"><clipPath id="tc-pv"><rect width="126" height="126" rx="12"/></clipPath><rect x="9" y="9" width="126" height="126" rx="12" fill="var(--line)"/><image href="work/img/tile-prove-cup.jpg" width="126" height="126" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-pv)"/><rect width="126" height="126" rx="12" fill="none"/></g></g>
-      <g class="bob" style="--bt:7s;--bd:-4s;--by:-18px;--br:2deg"><g transform="translate(868 62) rotate(-4)"><clipPath id="tc-ss"><rect width="130" height="130" rx="12"/></clipPath><rect x="9" y="9" width="130" height="130" rx="12" fill="var(--line)"/><image href="work/img/tile-ss-window.jpg" width="130" height="130" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-ss)"/><rect width="130" height="130" rx="12" fill="none"/></g></g>
-      <g class="bob" style="--bt:5.8s;--bd:-1s;--by:-13px;--bx:-4px;--br:-3deg"><g transform="translate(1030 226) rotate(9)"><clipPath id="tc-sb"><rect width="122" height="122" rx="12"/></clipPath><rect x="9" y="9" width="122" height="122" rx="12" fill="var(--line)"/><image href="work/img/tile-sideb.jpg" width="122" height="122" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-sb)"/><rect width="122" height="122" rx="12" fill="none"/></g></g>
+      <g class="bob" style="--bt:6.2s;--by:-16px;--br:-2.5deg"><g transform="translate(528 78) rotate(-7)"><clipPath id="tc-lt"><rect width="118" height="148" rx="12"/></clipPath><rect x="9" y="9" width="118" height="148" rx="12" fill="var(--line)"/><image href="work/img/tile-lowtide.jpg" width="118" height="148" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-lt)"/><image class="tlogo" href="work/img/tile-logo-lowtide.jpg" width="118" height="148" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-lt)" style="--d:0s"/><rect width="118" height="148" rx="12" fill="none"/></g></g>
+      <g class="bob" style="--bt:5.4s;--bd:-2s;--by:-12px;--bx:5px;--br:3deg"><g transform="translate(706 246) rotate(6)"><clipPath id="tc-pv"><rect width="126" height="126" rx="12"/></clipPath><rect x="9" y="9" width="126" height="126" rx="12" fill="var(--line)"/><image href="work/img/tile-prove-cup.jpg" width="126" height="126" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-pv)"/><image class="tlogo" href="work/img/tile-logo-prove.jpg" width="126" height="126" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-pv)" style="--d:-8s"/><rect width="126" height="126" rx="12" fill="none"/></g></g>
+      <g class="bob" style="--bt:7s;--bd:-4s;--by:-18px;--br:2deg"><g transform="translate(868 62) rotate(-4)"><clipPath id="tc-ss"><rect width="130" height="130" rx="12"/></clipPath><rect x="9" y="9" width="130" height="130" rx="12" fill="var(--line)"/><image href="work/img/tile-ss-window.jpg" width="130" height="130" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-ss)"/><image class="tlogo" href="work/img/tile-logo-ss.jpg" width="130" height="130" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-ss)" style="--d:-4s"/><rect width="130" height="130" rx="12" fill="none"/></g></g>
+      <g class="bob" style="--bt:5.8s;--bd:-1s;--by:-13px;--bx:-4px;--br:-3deg"><g transform="translate(1030 226) rotate(9)"><clipPath id="tc-sb"><rect width="122" height="122" rx="12"/></clipPath><rect x="9" y="9" width="122" height="122" rx="12" fill="var(--line)"/><image href="work/img/tile-nightshift.jpg" width="122" height="122" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-sb)"/><image class="tlogo" href="work/img/tile-logo-nightshift.jpg" width="122" height="122" preserveAspectRatio="xMidYMid slice" clip-path="url(#tc-sb)" style="--d:-12s"/><rect width="122" height="122" rx="12" fill="none"/></g></g>
     </g>
   </svg>
 </section>
