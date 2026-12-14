@@ -493,6 +493,48 @@ dialog.pop{box-shadow:none}
 .mnav .soon{padding:9px 0;font-weight:700;font-size:18px;color:var(--soft)}
 @media (prefers-reduced-motion:reduce){.mm:not([hidden]){animation:none}.links .mm-t::after,.mm-feat,.mnav .mg>summary::after{transition:none}}
 </style>
+<style id="web-v10">
+/* ===== v10 service template: problems, named stages, ways to buy (preview, 14 Dec) ===== */
+.pp-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.pp-g article{border:3px solid var(--line);border-radius:18px;background:var(--card);padding:26px 24px 24px;display:grid;gap:16px;align-content:start}
+.pp-g .st{justify-self:start;display:inline-block;padding:10px 16px;border:3px solid var(--line);border-radius:999px;font-weight:700;font-size:16px;line-height:1.2;box-shadow:4px 4px 0 var(--line);background:var(--bg);transform:rotate(var(--r))}
+.pp-g p{margin:0;font-size:17px;line-height:1.55}
+@media(max-width:860px){.pp-g{grid-template-columns:minmax(0,1fr)}}
+
+.stg{list-style:none;margin:44px 0 0;padding:0 0 0 64px;position:relative;display:grid;gap:22px;counter-reset:s}
+.stg::before,.stg .fill{content:"";position:absolute;left:20px;top:26px;bottom:26px;width:4px;border-radius:2px}
+.stg::before{background:var(--line);opacity:.16}
+.stg .fill{background:var(--loud);transform-origin:50% 0;transform:scaleY(var(--p,0))}
+.stg>li{position:relative;counter-increment:s;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px 32px;align-items:start;border:3px solid var(--line);border-radius:18px;background:var(--card);box-shadow:6px 6px 0 var(--line);padding:22px 26px}
+.stg>li::before{content:counter(s);position:absolute;left:-64px;top:18px;width:44px;height:44px;display:grid;place-items:center;border:3px solid var(--line);border-radius:50%;background:var(--bg);font:900 22px/1 "Big Shoulders",Impact,sans-serif;transition:background .25s,scale .3s cubic-bezier(.34,1.56,.64,1)}
+.stg>li.on::before{background:var(--loud);scale:1.08}
+.stg h3{margin:0 0 6px;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,3.4vw,40px);line-height:1}
+.stg .w p{margin:0;font-size:17px;line-height:1.55}
+.stg dl{margin:0;display:grid;gap:10px;padding-left:22px;border-left:3px solid var(--line)}
+.stg dt{font:500 11px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.stg dd{margin:2px 0 0;font-weight:700;font-size:16px;line-height:1.4}
+@media(max-width:760px){.stg{padding-left:54px}.stg::before,.stg .fill{left:17px}.stg>li{grid-template-columns:minmax(0,1fr);padding:20px}.stg>li::before{left:-54px;width:38px;height:38px;font-size:19px}.stg dl{padding-left:0;border-left:0;padding-top:14px;border-top:3px solid var(--line)}}
+
+.fw{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:20px 36px;align-items:center;margin-top:44px;padding:30px 32px;border:3px solid var(--line);border-radius:20px;background:var(--loud);color:#141414;box-shadow:8px 8px 0 var(--line);text-decoration:none;transition:translate .12s,box-shadow .12s}
+.fw:hover{translate:-2px -2px;box-shadow:10px 10px 0 var(--line)}
+.fw:focus-visible{outline:3px solid var(--line);outline-offset:4px}
+.fw .flag{position:absolute;top:-16px;right:26px;padding:6px 12px;border:3px solid var(--line);border-radius:999px;background:var(--bg);font-weight:700;font-size:14px;transform:rotate(3deg)}
+.fw .k{margin:0 0 4px;font:500 11px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}
+.fw h3{margin:0 0 8px;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(38px,4.4vw,54px);line-height:.95}
+.fw-a p:last-child{margin:0;font-size:17px;line-height:1.5}
+.fw ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:500}
+.fw li{padding-left:24px;position:relative;line-height:1.4}
+.fw li::before{content:"";position:absolute;left:0;top:.45em;width:11px;height:11px;border-radius:50%;background:#141414}
+.fw-p{display:grid;gap:4px;justify-items:start}
+.fw-p .amt{margin:0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:60px;line-height:.9}
+.fw-p .sm{margin:0;font-size:14px;font-weight:500}
+.fw-p .go{margin-top:8px;font-weight:700}
+@media(max-width:900px){.fw{grid-template-columns:minmax(0,1fr);padding:28px 22px}}
+.adds-h{margin:48px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,3vw,36px);line-height:1}
+#buy .adds{margin-top:18px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media (prefers-reduced-motion:reduce){.stg .fill{transform:none}.stg>li::before{transition:none}.fw{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -613,22 +655,31 @@ dialog.pop{box-shadow:none}
       </div></details>
       <a href="/#prices">Prices</a>
     </nav>
-    <div class="mcta"><a class="btn loud" href="/#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+    <div class="mcta"><a class="btn loud" href="/#contact">Start a project</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
     <p class="mfoot">You'll talk to Stevie · <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a> · <a href="https://www.instagram.com/littleloud.studio/">Instagram</a> · <a href="https://www.facebook.com/littleloudstudio">Facebook</a></p>
   </div>
 </header>
 <main id="main">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Logos & branding", "serviceType": "Logo design and branding", "url": "https://littleloud.studio/logos-and-branding", "description": "Logos and branding for independent businesses, designed from scratch in Gateshead. Logo, colours, fonts and a guide. £149 for my first 10 businesses.", "provider": {"@type": "ProfessionalService", "name": "Little Loud Studio", "url": "https://littleloud.studio/"}, "areaServed": {"@type": "Country", "name": "United Kingdom"}, "offers": {"@type": "Offer", "price": "149", "priceCurrency": "GBP", "description": "Logo Kit, founding price for the first 10 businesses"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://littleloud.studio/"}, {"@type": "ListItem", "position": 2, "name": "Logos & branding", "item": "https://littleloud.studio/logos-and-branding"}]}]}</script>
 <section class="band cs-hero" aria-labelledby="h-cs">
   <div class="wrap svc-top">
     <div class="txt">
       <p class="crumb"><a href="./#services">What I design</a> / Logos &amp; branding</p>
       <h1 id="h-cs" class="big">Logos &amp;<br>branding</h1>
       <p class="lede">A logo people remember, designed from scratch for your business... not picked off a template. Plus the colours, fonts and bits you need so it looks right everywhere, from the sign to the coffee cups.</p>
-      <div class="acts"><a class="btn loud" href="./?need=logo#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+      <div class="acts"><a class="btn loud" href="./?need=logo#contact">Start a project</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
     </div>
     <figure class="hero-vis hv-logo ll-cl ll-cl-s"><img class="i1" src="work/img/groundfloor-bag-sm.jpg" width="1000" height="666" decoding="async" alt="The Ground Floor Roasters label on a kraft coffee bag"><img class="i2" src="work/img/nightshift-window-sm.jpg" width="1000" height="667" decoding="async" alt="The Night Shift moth cut in cream vinyl on a black shop window"><img class="i3" src="work/img/still-pass-sm.jpg" width="1000" height="667" decoding="async" alt="The round Still sign on the wall of a reformer pilates studio"></figure>
     <dl class="facts"><div><dt>Founding price</dt><dd>£149</dd></div><div><dt>In a rush?</dt><dd>Express available</dd></div><div><dt>Changes</dt><dd>Two rounds</dd></div><div><dt>Yours to keep</dt><dd>Every file</dd></div></dl>
+  </div>
+</section>
+<section class="band cs-band pp" aria-labelledby="h-pp">
+  <div class="wrap">
+    <h2 id="h-pp" class="h2">Sound familiar?</h2>
+    <div class="pp-g">
+      <article><span class="st" style="--r:-3deg">Logo made in a hurry</span><p>Someone knocked it up in an evening. Now it's on the sign, the cups and the van... and it doesn't really look like you.</p></article>
+      <article><span class="st" style="--r:2deg">A blob when it's small</span><p>Fine above the door, but a blurry smudge on Instagram or a loyalty card.</p></article>
+      <article><span class="st" style="--r:-2deg">Different every time</span><p>One colour on the menu, another on the website, because nobody's got the proper files.</p></article>
+    </div>
   </div>
 </section>
 <section class="band cs-band" aria-labelledby="h-get">
@@ -683,40 +734,77 @@ dialog.pop{box-shadow:none}
     <p class="credit">Ground Floor Roasters is a Little Loud brand concept.</p>
   </div>
 </section>
-<section class="band cs-band" aria-labelledby="h-steps">
+<section class="band cs-band stg-band" id="stages" aria-labelledby="h-stg">
   <div class="wrap">
-    <h2 id="h-steps" class="h2 soft">How it goes</h2>
-    <div class="cs-cards"><article class="cs-card"><h3>A free chat</h3><p>Fifteen minutes on a video call or the phone... brew optional. You tell me about the business, who it's for and what you like the look of.</p></article><article class="cs-card"><h3>A clear plan</h3><p>I write it up on one page: what I'm designing and the fixed price. No surprises.</p></article><article class="cs-card"><h3>First ideas</h3><p>I show you a couple of directions on real things, like your sign and a coffee cup, so you can picture it straight away.</p></article><article class="cs-card"><h3>Changes and files</h3><p>Two rounds of changes, then every file you'll need and your one-page guide. Then it goes on everything.</p></article></div>
+    <div class="cs-two"><h2 id="h-stg" class="h2">How I work</h2><div class="copy"><p>Five stages, start to finish. At each one you see exactly what you're getting and say yes before anything moves on... and you see it on real things before anything's final.</p><p>No account managers and no hand-offs. You deal with me from the first chat to the final files.</p></div></div>
+    <ol class="stg">
+      <li><div class="w"><h3>Brief</h3><p>A free chat, fifteen minutes on the phone or a video call. You tell me about the business, who it's for and what you like the look of.</p></div><dl><div><dt>You get</dt><dd>A one-page plan... what I'm designing and the fixed price</dd></div><div><dt>You say yes to</dt><dd>The plan, and half to book you in</dd></div></dl></li>
+      <li><div class="w"><h3>Concept</h3><p>A couple of directions, shown on real things like your sign and a coffee cup, so you can picture it straight away.</p></div><dl><div><dt>You get</dt><dd>A couple of directions on real things</dd></div><div><dt>You say yes to</dt><dd>The one you love</dd></div></dl></li>
+      <li><div class="w"><h3>Design</h3><p>We make the one you love right, with two rounds of changes.</p></div><dl><div><dt>You get</dt><dd>Your logo, finished</dd></div><div><dt>You say yes to</dt><dd>The final logo</dd></div></dl></li>
+      <li><div class="w"><h3>Files</h3><p>Every size and colour you'll need, your colours and fonts, and a one-page guide so whoever prints your menus gets it right.</p></div><dl><div><dt>You get</dt><dd>Every file, plus your one-page guide</dd></div><div><dt>Then</dt><dd>The second half, before the files come over</dd></div></dl></li>
+      <li><div class="w"><h3>Launch</h3><p>It goes on everything... the sign, the menus, the cups and your socials.</p></div><dl><div><dt>You get</dt><dd>All the files, yours to keep</dd></div><div><dt>If you want</dt><dd>Signs, menus and cards designed too</dd></div></dl></li>
+    </ol>
   </div>
 </section>
-<section class="band cs-band" aria-labelledby="h-price">
+<section class="band cs-band" id="buy" aria-labelledby="h-price">
   <div class="wrap">
     <div class="svc-price">
-      <div class="copy"><h2 id="h-price" class="h2">What it costs</h2><p>The Logo Kit is £149 for my first 10 businesses, then £249. Same work, same care, just a lot easier on the wallet. The price is fixed and agreed in writing before I start.</p><p>Want the lot? <a href="./#prices">The Full Works</a> is your logo, a website and your first month of social media for £695... which saves you £148.</p></div>
+      <div class="copy"><h2 id="h-price" class="h2">What it costs</h2><p>The Logo Kit is £149 for my first 10 businesses, then £249. Same work, same care, just a lot easier on the wallet. The price is fixed and agreed in writing before I start.</p><p>Want the lot? <a href="./#prices">The Full Works</a> is your logo, a website with up to 5 pages, a Photo Day and your first month of Stay Loud for £695... which saves you £277.</p></div>
       <div class="tick">
         <span class="tag">Founding price</span>
         <div class="duo"><p class="amt">£149<small>Logo Kit</small></p></div>
         <ul><li>A logo designed from scratch</li><li>Every size and colour you'll need</li><li>Your colours and fonts, plus a one-page guide</li><li>Two rounds of changes</li></ul>
         <p class="time">Express available<small>Need it fast? Add 50% and jump the queue</small></p>
-        <a class="btn" href="./?need=logo#contact">Start a project</a>
+        <a class="btn sb" href="./?need=logo#contact">Start a project</a>
       </div>
     </div>
-    <div class="adds"><div class="add"><h3>Put it on things<span>From £39</span></h3><p>Signs, menus, cards, stickers, cups, bags... I'll design them and get the files right for your printer. Priced in your quote before I start.</p></div><div class="add"><h3>Photo Day<span>£129</span></h3><p>A couple of hours at your place and 30+ edited photos, so the new look has something to go on. £199 after my first 10.</p></div><div class="add"><h3>The Full Works<span>£695</span></h3><p>Your logo, a website with up to 5 pages and your first month of Stay Loud, all launched together. Saves £148.</p></div></div>
+    <a class="fw" href="/#prices">
+      <span class="flag">Saves £277</span>
+      <div class="fw-a"><p class="k">Or have the lot</p><h3>The Full Works</h3><p>Brand, website, socials and photos... all designed together and going live on the same day.</p></div>
+      <ul><li>The Logo Kit and a website with up to 5 pages</li><li>A Photo Day at your place</li><li>Your first month of Stay Loud</li><li>Everything goes live on the same day</li></ul>
+      <div class="fw-p"><p class="amt">£695</p><p class="sm">First 10 only... then £1,195</p><span class="go">What's in it <span aria-hidden="true">&rarr;</span></span></div>
+    </a>
+    <h3 class="adds-h">Goes well with it</h3>
+    <div class="adds"><div class="add"><h3>Put it on things<span>From £39</span></h3><p>Signs, menus, cards, stickers, cups, bags... I'll design them and get the files right for your printer. Priced in your quote before I start.</p></div><div class="add"><h3>Photo Day<span>£129</span></h3><p>A couple of hours at your place and 30+ edited photos, so the new look has something to go on. £199 after my first 10.</p></div><div class="add"><h3>Instagram glow-up<span>£79</span></h3><p>Your bio, highlight covers and post templates in your new colours, so your Instagram matches from day one.</p></div></div>
   </div>
 </section>
-<section class="band cs-band" aria-labelledby="h-faq">
+<section class="band cs-band" id="faq" aria-labelledby="h-faq">
   <div class="wrap svc-faq">
     <h2 id="h-faq" class="h2 soft">Good questions</h2>
-    <div><details><summary>How many logo ideas will I see?</summary><p>A couple of directions to start. Then we pick the one you love and make it right, with two rounds of changes included.</p></details><details><summary>Can you refresh the logo I've already got?</summary><p>Yes. Sometimes it just needs tidying up, better colours or a version that works small. I'll tell you honestly whether it needs a refresh or a fresh start.</p></details><details><summary>What files do I get?</summary><p>Every size and colour you'll need for print, signs, your website and socials, plus your colours and fonts on a one-page guide. They're all yours once it's paid for.</p></details><details><summary>Can you do my signs, menus and cards too?</summary><p>Yep. I'll design them and sort the files for your printer, or point you to a good one. It's all priced in your quote before I start.</p></details><details><summary>Can I trade mark my logo?</summary><p>You can, and it's worth thinking about once you're up and running. I draw everything from scratch, but trade marks are a legal thing... the UK Intellectual Property Office website explains how to apply.</p></details></div>
+    <div><details><summary>Who actually designs it?</summary><p>I do. Every logo's drawn from scratch by me, start to finish... no handing it to someone else. You deal with me from the first chat to the final files.</p></details><details><summary>How many logo ideas will I see?</summary><p>A couple of directions to start. Then we pick the one you love and make it right, with two rounds of changes included.</p></details><details><summary>Can you refresh the logo I've already got?</summary><p>Yes. Sometimes it just needs tidying up, better colours or a version that works small. I'll tell you honestly whether it needs a refresh or a fresh start.</p></details><details><summary>What files do I get?</summary><p>Every size and colour you'll need for print, signs, your website and socials, plus your colours and fonts on a one-page guide. They're all yours once it's paid for.</p></details><details><summary>Can you do my signs, menus and cards too?</summary><p>Yep. I'll design them and sort the files for your printer, or point you to a good one. It's all priced in your quote before I start.</p></details><details><summary>Can I trade mark my logo?</summary><p>You can, and it's worth thinking about once you're up and running. I draw everything from scratch, but trade marks are a legal thing... the UK Intellectual Property Office website explains how to apply.</p></details></div>
+  </div>
+</section>
+<section class="band quick" aria-labelledby="h-quick">
+  <div class="wrap">
+    <div class="qbox">
+      <h2 id="h-quick" class="h2">The 30 second version</h2>
+      <p class="qnote">Fill in the gaps... that's all I need to get back to you.</p>
+      <form class="qf" action="https://docs.google.com/forms/d/e/1FAIpQLSdK2N4W6QnDfvGuUyK9uJHED1NI1tUB6j272tFsdwVsqzuV2w/formResponse" method="post" target="_blank">
+        <p class="qlib">Hi, I'm
+          <input class="blank" name="entry.42158495" size="10" placeholder="your name" autocomplete="name" aria-label="Your name" required>from
+          <input class="blank" name="entry.1390155603" size="13" placeholder="your business" autocomplete="organization" aria-label="Your business name">. I'm after
+          <select name="entry.442905946" aria-label="What you are after">
+            <option>A website</option><option selected>Logo and branding</option><option>An online shop</option><option>Social media</option><option>A photo day</option><option>Not sure yet</option>
+          </select>and I'd like to get going
+          <select name="entry.745507750" aria-label="When you want to start">
+            <option>As soon as possible</option><option>In the next month or two</option><option>Just planning ahead</option>
+          </select>. Give us a shout on
+          <input class="blank" name="entry.569820088" type="email" size="15" placeholder="you@yours.co.uk" autocomplete="email" inputmode="email" aria-label="Your email" required>.</p>
+        <div class="hp" aria-hidden="true"><label for="q-web">Leave this empty</label><input id="q-web" name="website" tabindex="-1" autocomplete="off"></div>
+        <div class="qfoot">
+          <button class="btn loud" type="submit">Send it</button>
+          <p class="qsmall">It comes straight to me and I'll answer it myself. Got more to say? <a href="#contact">There's a longer form just below</a>.</p>
+        </div>
+      </form>
+    </div>
   </div>
 </section>
 <section class="band cs-next" aria-labelledby="h-next">
   <div class="wrap">
-    <div><h2 id="h-next">Let's design<br>your logo.</h2><p>Tell me what you're opening, or what needs a fresh start... and when you need it by.</p><div class="svc-more"><a class="btn" href="websites-and-online-shops.html">Websites &amp; online shops <span aria-hidden="true">&rarr;</span></a><a class="btn" href="social-media.html">Social media <span aria-hidden="true">&rarr;</span></a><a class="btn" href="photo-days.html">Photo days <span aria-hidden="true">&rarr;</span></a><a class="btn" href="./#prices">All prices <span aria-hidden="true">&rarr;</span></a></div></div>
-    <div class="acts"><a class="btn dark" href="./?need=logo#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+    <div><h2 id="h-next">Let's design<br>your logo.</h2><p>Tell me what you're opening, or what needs a fresh start... and when you need it by.</p><div class="svc-more"><a class="btn sb" href="websites-and-online-shops.html">Websites &amp; online shops <span aria-hidden="true">&rarr;</span></a><a class="btn sb" href="social-media.html">Social media <span aria-hidden="true">&rarr;</span></a><a class="btn sb" href="photo-days.html">Photo days <span aria-hidden="true">&rarr;</span></a><a class="btn sb" href="./#prices">All prices <span aria-hidden="true">&rarr;</span></a></div></div>
+    <div class="acts"><a class="btn dark" href="./?need=logo#contact">Start a project</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
   </div>
 </section>
-
 </main>
 <footer class="band foot v8">
   <div class="wrap">
@@ -922,6 +1010,25 @@ dialog.pop{box-shadow:none}
   nav.addEventListener('click',function(e){ if(cur && e.target.closest('.mm a')) shut(false); });
   nav.addEventListener('focusout',function(e){ if(cur && e.relatedTarget && !nav.contains(e.relatedTarget)) shut(false); });
   addEventListener('resize',function(){ if(innerWidth<=900) shut(false); });
+})();
+</script>
+<script id="web-v10-js">
+/* --- How I work: the line fills orange as you scroll, and each stage lights up as it's reached --- */
+(function(){
+  var ol=document.querySelector('.stg'); if(!ol) return;
+  var fill=document.createElement('span'); fill.className='fill'; fill.setAttribute('aria-hidden','true'); ol.insertBefore(fill,ol.firstChild);
+  var items=[].slice.call(ol.children).filter(function(n){return n.tagName==='LI'});
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){ ol.style.setProperty('--p',1); items.forEach(function(li){li.classList.add('on')}); return; }
+  var ticking=false;
+  function draw(){
+    ticking=false;
+    var r=ol.getBoundingClientRect(), mark=innerHeight*0.62;
+    var p=Math.max(0,Math.min(1,(mark-r.top-26)/Math.max(1,r.height-52)));
+    ol.style.setProperty('--p',p.toFixed(4));
+    items.forEach(function(li){ li.classList.toggle('on', li.getBoundingClientRect().top+30 < mark); });
+  }
+  function ask(){ if(!ticking){ ticking=true; requestAnimationFrame(draw); } }
+  addEventListener('scroll',ask,{passive:true}); addEventListener('resize',ask); draw();
 })();
 </script>
 </body>
