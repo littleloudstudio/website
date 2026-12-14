@@ -965,6 +965,11 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
   .svc-t .fw{margin-top:24px}
 }
 @media (prefers-reduced-motion:reduce){.svc-g a{transition:none}}
+.cta-t .ctaq{width:100%;padding:0;margin-top:6px;color:var(--ink)}
+.cta-t .ctaq .qbox{padding:clamp(20px,3vw,32px)}
+.cta-t .ctaq .qlib{color:var(--ink);font-size:17px;line-height:1.55;max-width:none}
+.cta-t .ctaq .qsmall{max-width:none}
+.qf button{font-family:inherit}
 </style>
 <style id="web-v10">
 /* ===== v10 service template: problems, named stages, ways to buy (preview, 14 Dec) ===== */
@@ -1378,11 +1383,12 @@ html.lenis,html.lenis body{height:auto}
   })();
   </script>
 </section>
-<section class="band quick" aria-labelledby="h-quick">
+<section class="band cta cta-t" aria-labelledby="h-cta">
   <div class="wrap">
-    <div class="qbox">
-      <h2 id="h-quick" class="h2">The 30 second version</h2>
-      <p class="qnote">Fill in the gaps... that's all I need to get back to you.</p>
+    <h2 id="h-cta" class="h2">Let's get you heard</h2>
+    <p>Fill in the gaps... I'll get back to you within one working day with a few ideas and a proper price.</p>
+    <p>I'm off from 24 December to 1 January... anything sent then gets a reply on Monday 4 January.</p>
+    <div class="quick ctaq"><div class="qbox">
       <form class="qf" action="https://docs.google.com/forms/d/e/1FAIpQLSdK2N4W6QnDfvGuUyK9uJHED1NI1tUB6j272tFsdwVsqzuV2w/formResponse" method="post" target="_blank">
         <p class="qlib">Hi, I'm
           <input class="blank" name="entry.42158495" size="10" placeholder="your name" autocomplete="name" aria-label="Your name" required>from
@@ -1400,16 +1406,8 @@ html.lenis,html.lenis body{height:auto}
           <p class="qsmall">It comes straight to me and I'll answer it myself. Got more to say? <a href="/contact.html">There's a longer form here</a>.</p>
         </div>
       </form>
-    </div>
-  </div>
-</section>
-<section class="band cta cta-t" aria-labelledby="h-cta">
-  <div class="wrap">
-    <h2 id="h-cta" class="h2">Let's get you heard</h2>
-    <p>Tell me a bit about your business and what you need. Logo, website, socials, a photo day or the lot... I'll get back to you within one working day with a few ideas and a proper price.</p>
-    <p>I'm off from 24 December to 1 January... anything sent then gets a reply on Monday 4 January.</p>
-    <div class="ctas"><a class="btn loud" href="/contact.html">Start a project</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
-    <p class="small">Or email <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a></p>
+    </div></div>
+    <p class="small">Rather talk first? <a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a> or email <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a></p>
   </div>
 </section>
 </main>
