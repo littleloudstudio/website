@@ -89,4 +89,16 @@
     if(lenis)lenis.on('scroll',update);
     addEventListener('load',function(){if(on){measure();update()}});
   })();
+  /* 4. links to a place on the same page glide there and stop clear of the sticky top bar */
+  document.addEventListener('click',function(e){
+    if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||a.classList.contains('skip'))return;
+    var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id)return;
+    var t=document.getElementById(id);if(!t)return;
+    var nav=document.querySelector('.nav'),off=(nav?nav.offsetHeight:0)+16;
+    e.preventDefault();
+    if(lenis)lenis.scrollTo(t,{offset:-off});
+    else scrollTo({top:t.getBoundingClientRect().top+scrollY-off,behavior:RM?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'','#'+id);
+  });
 })();
