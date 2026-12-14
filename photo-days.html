@@ -533,6 +533,59 @@ dialog.pop{box-shadow:none}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.stg .fill{transform:none}.stg>li::before{transition:none}.fw{transition:none}}
 </style>
+<style id="pg-css">
+/* ===== v10 phase 1: page heads for the new pages, and the homepage front door (14 Dec) ===== */
+.pghead{padding-block:clamp(40px,6.5vw,84px) clamp(22px,3vw,36px)}
+.pghead .crumb{margin:0 0 18px;font:500 13px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.pghead .crumb a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--loud);text-decoration-thickness:2px;text-underline-offset:4px}
+.pghead h1{margin:0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(64px,11vw,148px);line-height:.88;letter-spacing:-.005em}
+.pghead .lede{margin:22px 0 0;max-width:60ch;font-size:clamp(18px,1.6vw,22px);line-height:1.5}
+.pghead.slim{padding-block:clamp(22px,3vw,32px) 0}
+.pghead.slim .crumb{margin:0}
+.svc-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:8px}
+.svc-g a{display:grid;gap:6px;align-content:start;padding:24px 22px 22px;border:3px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:6px 6px 0 var(--line);transition:translate .12s,box-shadow .12s}
+.svc-g a:hover{translate:-2px -2px;box-shadow:8px 8px 0 var(--line)}
+.svc-g a:focus-visible{outline:3px solid var(--loud);outline-offset:4px}
+.svc-g .k{font-size:14px;line-height:1.4;color:var(--soft)}
+.svc-g h3{margin:2px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,2.5vw,34px);line-height:.95}
+.svc-g .p{margin:12px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:40px;line-height:1}
+.svc-g .p small{display:block;margin-top:5px;font:500 13px/1.35 "DM Sans",system-ui,sans-serif;color:var(--soft)}
+.svc-g .st2{margin:10px 0 0;font-size:15px;line-height:1.45}
+.svc-g .go{margin-top:12px;font-weight:700}
+@media(max-width:1000px){.svc-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc-g{grid-template-columns:minmax(0,1fr)}}
+.svc-t .fw{margin-top:34px}
+.svc-more{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;margin:28px 0 0;font-size:16px;color:var(--soft)}
+.svc-more a{font-weight:700;color:var(--ink)}
+.abt-t{background:var(--card);border-block:3px solid var(--line)}
+.abt-t .g{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center}
+.abt-t img{display:block;width:100%;height:auto;max-width:400px;border:3px solid var(--line);border-radius:18px;box-shadow:8px 8px 0 var(--line);rotate:-2deg}
+.abt-t p{margin:0 0 16px;font-size:18px;line-height:1.6;max-width:56ch}
+.abt-go{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:22px}
+.abt-go a{font-weight:700;color:var(--ink)}
+@media(max-width:760px){.abt-t .g{grid-template-columns:minmax(0,1fr)}.abt-t img{max-width:300px}}
+.cta-t .wrap{display:grid;gap:18px;justify-items:start}
+.cta-t p{margin:0;max-width:56ch;font-size:clamp(18px,1.6vw,21px);line-height:1.55}
+.cta-t .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.cta-t .small{font-size:15px;opacity:.85}
+.cta-t .small a{color:inherit;font-weight:700}
+.how-g{margin-top:8px}
+.how-g a .st2 b{font-weight:700}
+.svc-lede{margin:12px 0 30px;max-width:62ch;font-size:clamp(17px,1.4vw,19px);line-height:1.55;color:var(--soft)}
+.abt-t .h2{margin-bottom:16px}
+@media(max-width:560px){
+  .svc-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .svc-g a{padding:16px 14px 15px;border-radius:14px;box-shadow:4px 4px 0 var(--line)}
+  .svc-g .k{font-size:12.5px;line-height:1.3}
+  .svc-g h3{font-size:21px}
+  .svc-g .p{font-size:30px;margin-top:8px}
+  .svc-g .p small{font-size:11.5px}
+  .svc-g .go{font-size:14px;margin-top:8px}
+  .abt-t img{max-width:210px}
+  .svc-t .fw{margin-top:24px}
+}
+@media (prefers-reduced-motion:reduce){.svc-g a{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -546,9 +599,9 @@ dialog.pop{box-shadow:none}
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-design">What I design</button>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-work">Work</button>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-studio">Studio</button>
-      <a href="/#prices">Prices</a>
+      <a href="/prices.html">Prices</a>
       <p class="clock" id="clock" hidden><i aria-hidden="true"></i><span>Gateshead <b id="clock-t">--:--</b></span></p>
-      <a class="btn loud" href="/#contact">Start a project</a>
+      <a class="btn loud" href="/contact.html">Start a project</a>
       <button class="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
     </nav>
   </div>
@@ -572,11 +625,11 @@ dialog.pop{box-shadow:none}
         </ul>
         <p class="mm-h" style="margin-top:22px">Extras</p>
         <ul class="mm-l">
-          <li><a href="/#xmenu"><b>Design check · £50</b><small>Your logo, website, Instagram and Google profile, reviewed</small></a></li>
-          <li><a href="/#prices"><b>All prices</b><small>Every price, fixed and on show</small></a></li>
+          <li><a href="/prices.html#xmenu"><b>Design check · £50</b><small>Your logo, website, Instagram and Google profile, reviewed</small></a></li>
+          <li><a href="/prices.html"><b>All prices</b><small>Every price, fixed and on show</small></a></li>
         </ul>
       </div>
-      <a class="mm-feat" href="/#prices">
+      <a class="mm-feat" href="/prices.html">
         <span class="t">The Full Works</span>
         <p>Brand, website, socials and photos... all going live on the same day.</p>
         <p class="p">£695 · first 10 only · then £1,195</p>
@@ -601,15 +654,15 @@ dialog.pop{box-shadow:none}
         <ul class="mm-l two">
           <li><a href="/work/haar.html"><b>HAAR</b></a></li>
           <li><a href="/demo/low-tide/"><b>Low Tide</b></a></li>
-          <li><a href="/#concept"><b>Ground Floor</b></a></li>
-          <li><a href="/#concept"><b>Still</b></a></li>
-          <li><a href="/#concept"><b>Rerun</b></a></li>
-          <li><a href="/#concept"><b>Night Shift</b></a></li>
-          <li><a href="/#concept"><b>Side B</b></a></li>
+          <li><a href="/work.html#concept"><b>Ground Floor</b></a></li>
+          <li><a href="/work.html#concept"><b>Still</b></a></li>
+          <li><a href="/work.html#concept"><b>Rerun</b></a></li>
+          <li><a href="/work.html#concept"><b>Night Shift</b></a></li>
+          <li><a href="/work.html#concept"><b>Side B</b></a></li>
         </ul>
         <ul class="mm-l" style="margin-top:10px">
-          <li><a href="/#work"><b>All the work <span aria-hidden="true">&rarr;</span></b></a></li>
-          <li><a href="/#contact"><b>Your brand next? <span aria-hidden="true">&rarr;</span></b></a></li>
+          <li><a href="/work.html"><b>All the work <span aria-hidden="true">&rarr;</span></b></a></li>
+          <li><a href="/contact.html"><b>Your brand next? <span aria-hidden="true">&rarr;</span></b></a></li>
         </ul>
       </div>
       <p class="mm-foot"><b>You'll talk to Stevie.</b><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></p>
@@ -621,15 +674,15 @@ dialog.pop{box-shadow:none}
       <div>
         <p class="mm-h">The studio</p>
         <ul class="mm-l">
-          <li><a href="/#about"><b>About Stevie</b><small>Who you'll be talking to</small></a></li>
-          <li><a href="/websites-and-online-shops.html#stages"><b>How I work</b><small>Six stages, from first chat to launch</small></a></li>
+          <li><a href="/about.html"><b>About Stevie</b><small>Who you'll be talking to</small></a></li>
+          <li><a href="/how-i-work.html"><b>How I work</b><small>Six stages, from first chat to launch</small></a></li>
         </ul>
       </div>
       <div>
         <p class="mm-h">Before you start</p>
         <ul class="mm-l">
-          <li><a href="/#faq"><b>Questions</b><small>The ones everyone asks</small></a></li>
-          <li><a href="/#contact"><b>Contact</b><small>Email, a free chat or the 30 second form</small></a></li>
+          <li><a href="/questions.html"><b>Questions</b><small>The ones everyone asks</small></a></li>
+          <li><a href="/contact.html"><b>Contact</b><small>Email, a free chat or the 30 second form</small></a></li>
         </ul>
       </div>
       <div class="mm-note">
@@ -643,17 +696,17 @@ dialog.pop{box-shadow:none}
   <div class="mnav" id="mnav" hidden>
     <nav class="mlinks" aria-label="Menu">
       <details class="mg"><summary>What I design</summary><div class="msub">
-        <a href="/logos-and-branding.html">Logos &amp; branding</a><a href="/websites-and-online-shops.html">Websites &amp; online shops</a><a href="/social-media.html">Social media</a><a href="/photo-days.html">Photo days</a><a href="/#prices">The Full Works</a><a href="/social-media.html">Stay Loud</a><a href="/websites-and-online-shops.html#buy">Care plan</a><a href="/#xmenu">Design check</a>
+        <a href="/logos-and-branding.html">Logos &amp; branding</a><a href="/websites-and-online-shops.html">Websites &amp; online shops</a><a href="/social-media.html">Social media</a><a href="/photo-days.html">Photo days</a><a href="/prices.html">The Full Works</a><a href="/social-media.html">Stay Loud</a><a href="/websites-and-online-shops.html#buy">Care plan</a><a href="/prices.html#xmenu">Design check</a>
       </div></details>
       <details class="mg"><summary>Work</summary><div class="msub">
-        <a href="/work/gather-and-give.html">Gather &amp; Give</a><a href="/work/clear-fitness.html">Clear Fitness</a><a href="/work/haar.html">HAAR, a concept</a><a href="/demo/low-tide/">Low Tide, a concept</a><a href="/#concept">All the concepts</a>
+        <a href="/work/gather-and-give.html">Gather &amp; Give</a><a href="/work/clear-fitness.html">Clear Fitness</a><a href="/work/haar.html">HAAR, a concept</a><a href="/demo/low-tide/">Low Tide, a concept</a><a href="/work.html#concept">All the concepts</a>
       </div></details>
       <details class="mg"><summary>Studio</summary><div class="msub">
-        <a href="/#about">About Stevie</a><a href="/websites-and-online-shops.html#stages">How I work</a><a href="/#faq">Questions</a><a href="/#contact">Contact</a>
+        <a href="/about.html">About Stevie</a><a href="/how-i-work.html">How I work</a><a href="/questions.html">Questions</a><a href="/contact.html">Contact</a>
       </div></details>
-      <a href="/#prices">Prices</a>
+      <a href="/prices.html">Prices</a>
     </nav>
-    <div class="mcta"><a class="btn loud" href="/#contact">Start a project</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+    <div class="mcta"><a class="btn loud" href="/contact.html">Start a project</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
     <p class="mfoot">You'll talk to Stevie · <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a> · <a href="https://www.instagram.com/littleloud.studio/">Instagram</a> · <a href="https://www.facebook.com/littleloudstudio">Facebook</a></p>
   </div>
 </header>
@@ -664,7 +717,7 @@ dialog.pop{box-shadow:none}
       <p class="crumb"><a href="./#services">What I design</a> / Photo days</p>
       <h1 id="h-cs" class="big">Photo<br>days</h1>
       <p class="lede">I come to your place for a couple of hours and photograph it properly... your space, your people and what you make. Art-directed, natural and ready for your website, your socials and your Google profile.</p>
-      <div class="acts"><a class="btn loud" href="./?need=photos#contact">Book a photo day</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+      <div class="acts"><a class="btn loud" href="/contact.html?need=photos">Book a photo day</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
     </div>
     <figure class="hero-vis hv-soc"><svg viewBox="0 0 520 430" role="img" aria-label="A camera drawn in black outline with an orange shadow" style="position:absolute;inset:0;width:100%;height:100%"><g transform="translate(40 40)"><g transform="translate(22 22)" fill="#FF4B1F"><path d="M150 0h130l34 56h-198z"/><rect y="50" width="440" height="290" rx="52"/></g><path d="M150 0h130l34 56h-198z" fill="#141414"/><path d="M168 26h94l16 28h-126z" fill="#FBF7EF"/><rect y="50" width="440" height="290" rx="52" fill="#141414"/><rect x="28" y="78" width="384" height="234" rx="30" fill="#FBF7EF"/><circle cx="220" cy="195" r="106" fill="#141414"/><circle cx="220" cy="195" r="78" fill="#FBF7EF"/><circle cx="220" cy="195" r="52" fill="#141414"/><circle cx="220" cy="195" r="29" fill="#FBF7EF"/><circle cx="360" cy="120" r="17" fill="#141414"/></g></svg></figure>
     <dl class="facts"><div><dt>Founding price</dt><dd>£129</dd></div><div><dt>You get</dt><dd>30+ edited photos</dd></div><div><dt>Where</dt><dd>Your place</dd></div><div><dt>Yours to use</dt><dd>Anywhere</dd></div></dl>
@@ -700,16 +753,16 @@ dialog.pop{box-shadow:none}
 <section class="band cs-band" id="buy" aria-labelledby="h-price">
   <div class="wrap">
     <div class="svc-price">
-      <div class="copy"><h2 id="h-price" class="h2">What it costs</h2><p>A Photo Day is £129 for my first 10 businesses, then £199. It's paid in full to book the date, and you can move the date for free with 48 hours' notice.</p><p>Starting from scratch? <a href="./#prices">Have a look at all the prices</a>... a new logo and website give the photos somewhere to live.</p></div>
+      <div class="copy"><h2 id="h-price" class="h2">What it costs</h2><p>A Photo Day is £129 for my first 10 businesses, then £199. It's paid in full to book the date, and you can move the date for free with 48 hours' notice.</p><p>Starting from scratch? <a href="/prices.html">Have a look at all the prices</a>... a new logo and website give the photos somewhere to live.</p></div>
       <div class="tick">
         <span class="tag">Founding price</span>
         <div class="duo"><p class="amt">£129</p></div>
         <ul><li>A couple of hours at your place</li><li>30+ edited photos, art-directed and ready to use</li><li>Your place, your people and what you make</li><li>Yours to use anywhere for your business</li></ul>
         <p class="time">Free travel within 10 miles of Gateshead<small>Added on beyond that</small></p>
-        <a class="btn sb" href="./?need=photos#contact">Book a photo day</a>
+        <a class="btn sb" href="/contact.html?need=photos">Book a photo day</a>
       </div>
     </div>
-    <a class="fw" href="/#prices">
+    <a class="fw" href="/prices.html">
       <span class="flag">Saves £277</span>
       <div class="fw-a"><p class="k">Or have the lot</p><h3>The Full Works</h3><p>Brand, website, socials and photos... all designed together and going live on the same day.</p></div>
       <ul><li>The Logo Kit and a website with up to 5 pages</li><li>A Photo Day at your place</li><li>Your first month of Stay Loud</li><li>Everything goes live on the same day</li></ul>
@@ -744,7 +797,7 @@ dialog.pop{box-shadow:none}
         <div class="hp" aria-hidden="true"><label for="q-web">Leave this empty</label><input id="q-web" name="website" tabindex="-1" autocomplete="off"></div>
         <div class="qfoot">
           <button class="btn loud" type="submit">Send it</button>
-          <p class="qsmall">It comes straight to me and I'll answer it myself. Got more to say? <a href="#contact">There's a longer form just below</a>.</p>
+          <p class="qsmall">It comes straight to me and I'll answer it myself. Got more to say? <a href="/contact.html">There's a longer form here</a>.</p>
         </div>
       </form>
     </div>
@@ -752,8 +805,8 @@ dialog.pop{box-shadow:none}
 </section>
 <section class="band cs-next" aria-labelledby="h-next">
   <div class="wrap">
-    <div><h2 id="h-next">Let's get you<br>seen.</h2><p>Tell me what the photos are for... and when your place looks its best.</p><div class="svc-more"><a class="btn sb" href="logos-and-branding.html">Logos &amp; branding <span aria-hidden="true">&rarr;</span></a><a class="btn sb" href="websites-and-online-shops.html">Websites &amp; online shops <span aria-hidden="true">&rarr;</span></a><a class="btn sb" href="social-media.html">Social media <span aria-hidden="true">&rarr;</span></a><a class="btn sb" href="./#prices">All prices <span aria-hidden="true">&rarr;</span></a></div></div>
-    <div class="acts"><a class="btn dark" href="./?need=photos#contact">Book a photo day</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+    <div><h2 id="h-next">Let's get you<br>seen.</h2><p>Tell me what the photos are for... and when your place looks its best.</p><div class="svc-more"><a class="btn sb" href="logos-and-branding.html">Logos &amp; branding <span aria-hidden="true">&rarr;</span></a><a class="btn sb" href="websites-and-online-shops.html">Websites &amp; online shops <span aria-hidden="true">&rarr;</span></a><a class="btn sb" href="social-media.html">Social media <span aria-hidden="true">&rarr;</span></a><a class="btn sb" href="/prices.html">All prices <span aria-hidden="true">&rarr;</span></a></div></div>
+    <div class="acts"><a class="btn dark" href="/contact.html?need=photos">Book a photo day</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
   </div>
 </section>
 </main>
@@ -767,7 +820,7 @@ dialog.pop{box-shadow:none}
       <p class="fline">Logos, websites, socials and photo days for independents. Designed in the North East, working all over the UK.</p>
     </div>
     <nav class="fcols" aria-label="Footer">
-      <div><p class="fh">What I design</p><a href="./logos-and-branding.html">Logos &amp; branding</a><a href="./websites-and-online-shops.html">Websites &amp; shops</a><a href="./social-media.html">Social media</a><a href="./photo-days.html">Photo days</a><a href="./#prices">Prices</a></div>
+      <div><p class="fh">What I design</p><a href="./logos-and-branding.html">Logos &amp; branding</a><a href="./websites-and-online-shops.html">Websites &amp; shops</a><a href="./social-media.html">Social media</a><a href="./photo-days.html">Photo days</a><a href="/prices.html">Prices</a></div>
       <div><p class="fh">Work</p><a href="./work/gather-and-give.html">Gather &amp; Give</a><a href="./work/clear-fitness.html">Clear Fitness</a><a href="./work/haar.html">HAAR <small>concept</small></a><a href="./demo/low-tide/">Low Tide <small>concept</small></a></div>
       <div><p class="fh">Say hello</p><a href="mailto:hello@littleloud.studio">Email</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a><a href="https://www.instagram.com/littleloud.studio/">Instagram</a><a href="https://www.facebook.com/littleloudstudio">Facebook</a></div>
     </nav>

@@ -2,6 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<script>/* old homepage sections now have their own pages: forward old links */(function(){var m={prices:'/prices.html',xmenu:'/prices.html#xmenu',about:'/about.html',faq:'/questions.html',how:'/how-i-work.html',contact:'/contact.html'},h=location.hash.slice(1);if(m[h])location.replace(m[h]+(h==='contact'?location.search:''));})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Logos, websites, socials &amp; photo days | Little Loud Studio, Gateshead</title>
 <meta name="description" content="A design studio in Gateshead creating logos, websites, socials and photo days for independent businesses across the UK. No templates.">
@@ -911,6 +912,101 @@ dialog.pop{box-shadow:none}
 .mnav .soon{padding:9px 0;font-weight:700;font-size:18px;color:var(--soft)}
 @media (prefers-reduced-motion:reduce){.mm:not([hidden]){animation:none}.links .mm-t::after,.mm-feat,.mnav .mg>summary::after{transition:none}}
 </style>
+<style id="pg-css">
+/* ===== v10 phase 1: page heads for the new pages, and the homepage front door (14 Dec) ===== */
+.pghead{padding-block:clamp(40px,6.5vw,84px) clamp(22px,3vw,36px)}
+.pghead .crumb{margin:0 0 18px;font:500 13px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.pghead .crumb a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--loud);text-decoration-thickness:2px;text-underline-offset:4px}
+.pghead h1{margin:0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(64px,11vw,148px);line-height:.88;letter-spacing:-.005em}
+.pghead .lede{margin:22px 0 0;max-width:60ch;font-size:clamp(18px,1.6vw,22px);line-height:1.5}
+.pghead.slim{padding-block:clamp(22px,3vw,32px) 0}
+.pghead.slim .crumb{margin:0}
+.svc-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:8px}
+.svc-g a{display:grid;gap:6px;align-content:start;padding:24px 22px 22px;border:3px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:6px 6px 0 var(--line);transition:translate .12s,box-shadow .12s}
+.svc-g a:hover{translate:-2px -2px;box-shadow:8px 8px 0 var(--line)}
+.svc-g a:focus-visible{outline:3px solid var(--loud);outline-offset:4px}
+.svc-g .k{font-size:14px;line-height:1.4;color:var(--soft)}
+.svc-g h3{margin:2px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,2.5vw,34px);line-height:.95}
+.svc-g .p{margin:12px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:40px;line-height:1}
+.svc-g .p small{display:block;margin-top:5px;font:500 13px/1.35 "DM Sans",system-ui,sans-serif;color:var(--soft)}
+.svc-g .st2{margin:10px 0 0;font-size:15px;line-height:1.45}
+.svc-g .go{margin-top:12px;font-weight:700}
+@media(max-width:1000px){.svc-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc-g{grid-template-columns:minmax(0,1fr)}}
+.svc-t .fw{margin-top:34px}
+.svc-more{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;margin:28px 0 0;font-size:16px;color:var(--soft)}
+.svc-more a{font-weight:700;color:var(--ink)}
+.abt-t{background:var(--card);border-block:3px solid var(--line)}
+.abt-t .g{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center}
+.abt-t img{display:block;width:100%;height:auto;max-width:400px;border:3px solid var(--line);border-radius:18px;box-shadow:8px 8px 0 var(--line);rotate:-2deg}
+.abt-t p{margin:0 0 16px;font-size:18px;line-height:1.6;max-width:56ch}
+.abt-go{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:22px}
+.abt-go a{font-weight:700;color:var(--ink)}
+@media(max-width:760px){.abt-t .g{grid-template-columns:minmax(0,1fr)}.abt-t img{max-width:300px}}
+.cta-t .wrap{display:grid;gap:18px;justify-items:start}
+.cta-t p{margin:0;max-width:56ch;font-size:clamp(18px,1.6vw,21px);line-height:1.55}
+.cta-t .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.cta-t .small{font-size:15px;opacity:.85}
+.cta-t .small a{color:inherit;font-weight:700}
+.how-g{margin-top:8px}
+.how-g a .st2 b{font-weight:700}
+.svc-lede{margin:12px 0 30px;max-width:62ch;font-size:clamp(17px,1.4vw,19px);line-height:1.55;color:var(--soft)}
+.abt-t .h2{margin-bottom:16px}
+@media(max-width:560px){
+  .svc-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .svc-g a{padding:16px 14px 15px;border-radius:14px;box-shadow:4px 4px 0 var(--line)}
+  .svc-g .k{font-size:12.5px;line-height:1.3}
+  .svc-g h3{font-size:21px}
+  .svc-g .p{font-size:30px;margin-top:8px}
+  .svc-g .p small{font-size:11.5px}
+  .svc-g .go{font-size:14px;margin-top:8px}
+  .abt-t img{max-width:210px}
+  .svc-t .fw{margin-top:24px}
+}
+@media (prefers-reduced-motion:reduce){.svc-g a{transition:none}}
+</style>
+<style id="web-v10">
+/* ===== v10 service template: problems, named stages, ways to buy (preview, 14 Dec) ===== */
+.pp-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.pp-g article{border:3px solid var(--line);border-radius:18px;background:var(--card);padding:26px 24px 24px;display:grid;gap:16px;align-content:start}
+.pp-g .st{justify-self:start;display:inline-block;padding:10px 16px;border:3px solid var(--line);border-radius:999px;font-weight:700;font-size:16px;line-height:1.2;box-shadow:4px 4px 0 var(--line);background:var(--bg);transform:rotate(var(--r))}
+.pp-g p{margin:0;font-size:17px;line-height:1.55}
+@media(max-width:860px){.pp-g{grid-template-columns:minmax(0,1fr)}}
+
+.stg{list-style:none;margin:44px 0 0;padding:0 0 0 64px;position:relative;display:grid;gap:22px;counter-reset:s}
+.stg::before,.stg .fill{content:"";position:absolute;left:20px;top:26px;bottom:26px;width:4px;border-radius:2px}
+.stg::before{background:var(--line);opacity:.16}
+.stg .fill{background:var(--loud);transform-origin:50% 0;transform:scaleY(var(--p,0))}
+.stg>li{position:relative;counter-increment:s;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px 32px;align-items:start;border:3px solid var(--line);border-radius:18px;background:var(--card);box-shadow:6px 6px 0 var(--line);padding:22px 26px}
+.stg>li::before{content:counter(s);position:absolute;left:-64px;top:18px;width:44px;height:44px;display:grid;place-items:center;border:3px solid var(--line);border-radius:50%;background:var(--bg);font:900 22px/1 "Big Shoulders",Impact,sans-serif;transition:background .25s,scale .3s cubic-bezier(.34,1.56,.64,1)}
+.stg>li.on::before{background:var(--loud);scale:1.08}
+.stg h3{margin:0 0 6px;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,3.4vw,40px);line-height:1}
+.stg .w p{margin:0;font-size:17px;line-height:1.55}
+.stg dl{margin:0;display:grid;gap:10px;padding-left:22px;border-left:3px solid var(--line)}
+.stg dt{font:500 11px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.stg dd{margin:2px 0 0;font-weight:700;font-size:16px;line-height:1.4}
+@media(max-width:760px){.stg{padding-left:54px}.stg::before,.stg .fill{left:17px}.stg>li{grid-template-columns:minmax(0,1fr);padding:20px}.stg>li::before{left:-54px;width:38px;height:38px;font-size:19px}.stg dl{padding-left:0;border-left:0;padding-top:14px;border-top:3px solid var(--line)}}
+
+.fw{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:20px 36px;align-items:center;margin-top:44px;padding:30px 32px;border:3px solid var(--line);border-radius:20px;background:var(--loud);color:#141414;box-shadow:8px 8px 0 var(--line);text-decoration:none;transition:translate .12s,box-shadow .12s}
+.fw:hover{translate:-2px -2px;box-shadow:10px 10px 0 var(--line)}
+.fw:focus-visible{outline:3px solid var(--line);outline-offset:4px}
+.fw .flag{position:absolute;top:-16px;right:26px;padding:6px 12px;border:3px solid var(--line);border-radius:999px;background:var(--bg);font-weight:700;font-size:14px;transform:rotate(3deg)}
+.fw .k{margin:0 0 4px;font:500 11px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}
+.fw h3{margin:0 0 8px;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(38px,4.4vw,54px);line-height:.95}
+.fw-a p:last-child{margin:0;font-size:17px;line-height:1.5}
+.fw ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:500}
+.fw li{padding-left:24px;position:relative;line-height:1.4}
+.fw li::before{content:"";position:absolute;left:0;top:.45em;width:11px;height:11px;border-radius:50%;background:#141414}
+.fw-p{display:grid;gap:4px;justify-items:start}
+.fw-p .amt{margin:0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:60px;line-height:.9}
+.fw-p .sm{margin:0;font-size:14px;font-weight:500}
+.fw-p .go{margin-top:8px;font-weight:700}
+@media(max-width:900px){.fw{grid-template-columns:minmax(0,1fr);padding:28px 22px}}
+.adds-h{margin:48px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,3vw,36px);line-height:1}
+#buy .adds{margin-top:18px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media (prefers-reduced-motion:reduce){.stg .fill{transform:none}.stg>li::before{transition:none}.fw{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to the content</a>
@@ -925,9 +1021,9 @@ dialog.pop{box-shadow:none}
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-design">What I design</button>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-work">Work</button>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-studio">Studio</button>
-      <a href="/#prices">Prices</a>
+      <a href="/prices.html">Prices</a>
       <p class="clock" id="clock" hidden><i aria-hidden="true"></i><span>Gateshead <b id="clock-t">--:--</b></span></p>
-      <a class="btn loud" href="/#contact">Start a project</a>
+      <a class="btn loud" href="/contact.html">Start a project</a>
       <button class="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
     </nav>
   </div>
@@ -951,11 +1047,11 @@ dialog.pop{box-shadow:none}
         </ul>
         <p class="mm-h" style="margin-top:22px">Extras</p>
         <ul class="mm-l">
-          <li><a href="/#xmenu"><b>Design check · £50</b><small>Your logo, website, Instagram and Google profile, reviewed</small></a></li>
-          <li><a href="/#prices"><b>All prices</b><small>Every price, fixed and on show</small></a></li>
+          <li><a href="/prices.html#xmenu"><b>Design check · £50</b><small>Your logo, website, Instagram and Google profile, reviewed</small></a></li>
+          <li><a href="/prices.html"><b>All prices</b><small>Every price, fixed and on show</small></a></li>
         </ul>
       </div>
-      <a class="mm-feat" href="/#prices">
+      <a class="mm-feat" href="/prices.html">
         <span class="t">The Full Works</span>
         <p>Brand, website, socials and photos... all going live on the same day.</p>
         <p class="p">£695 · first 10 only · then £1,195</p>
@@ -980,15 +1076,15 @@ dialog.pop{box-shadow:none}
         <ul class="mm-l two">
           <li><a href="/work/haar.html"><b>HAAR</b></a></li>
           <li><a href="/demo/low-tide/"><b>Low Tide</b></a></li>
-          <li><a href="/#concept"><b>Ground Floor</b></a></li>
-          <li><a href="/#concept"><b>Still</b></a></li>
-          <li><a href="/#concept"><b>Rerun</b></a></li>
-          <li><a href="/#concept"><b>Night Shift</b></a></li>
-          <li><a href="/#concept"><b>Side B</b></a></li>
+          <li><a href="/work.html#concept"><b>Ground Floor</b></a></li>
+          <li><a href="/work.html#concept"><b>Still</b></a></li>
+          <li><a href="/work.html#concept"><b>Rerun</b></a></li>
+          <li><a href="/work.html#concept"><b>Night Shift</b></a></li>
+          <li><a href="/work.html#concept"><b>Side B</b></a></li>
         </ul>
         <ul class="mm-l" style="margin-top:10px">
-          <li><a href="/#work"><b>All the work <span aria-hidden="true">&rarr;</span></b></a></li>
-          <li><a href="/#contact"><b>Your brand next? <span aria-hidden="true">&rarr;</span></b></a></li>
+          <li><a href="/work.html"><b>All the work <span aria-hidden="true">&rarr;</span></b></a></li>
+          <li><a href="/contact.html"><b>Your brand next? <span aria-hidden="true">&rarr;</span></b></a></li>
         </ul>
       </div>
       <p class="mm-foot"><b>You'll talk to Stevie.</b><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></p>
@@ -1000,15 +1096,15 @@ dialog.pop{box-shadow:none}
       <div>
         <p class="mm-h">The studio</p>
         <ul class="mm-l">
-          <li><a href="/#about"><b>About Stevie</b><small>Who you'll be talking to</small></a></li>
-          <li><a href="/websites-and-online-shops.html#stages"><b>How I work</b><small>Six stages, from first chat to launch</small></a></li>
+          <li><a href="/about.html"><b>About Stevie</b><small>Who you'll be talking to</small></a></li>
+          <li><a href="/how-i-work.html"><b>How I work</b><small>Six stages, from first chat to launch</small></a></li>
         </ul>
       </div>
       <div>
         <p class="mm-h">Before you start</p>
         <ul class="mm-l">
-          <li><a href="/#faq"><b>Questions</b><small>The ones everyone asks</small></a></li>
-          <li><a href="/#contact"><b>Contact</b><small>Email, a free chat or the 30 second form</small></a></li>
+          <li><a href="/questions.html"><b>Questions</b><small>The ones everyone asks</small></a></li>
+          <li><a href="/contact.html"><b>Contact</b><small>Email, a free chat or the 30 second form</small></a></li>
         </ul>
       </div>
       <div class="mm-note">
@@ -1022,17 +1118,17 @@ dialog.pop{box-shadow:none}
   <div class="mnav" id="mnav" hidden>
     <nav class="mlinks" aria-label="Menu">
       <details class="mg"><summary>What I design</summary><div class="msub">
-        <a href="/logos-and-branding.html">Logos &amp; branding</a><a href="/websites-and-online-shops.html">Websites &amp; online shops</a><a href="/social-media.html">Social media</a><a href="/photo-days.html">Photo days</a><a href="/#prices">The Full Works</a><a href="/social-media.html">Stay Loud</a><a href="/websites-and-online-shops.html#buy">Care plan</a><a href="/#xmenu">Design check</a>
+        <a href="/logos-and-branding.html">Logos &amp; branding</a><a href="/websites-and-online-shops.html">Websites &amp; online shops</a><a href="/social-media.html">Social media</a><a href="/photo-days.html">Photo days</a><a href="/prices.html">The Full Works</a><a href="/social-media.html">Stay Loud</a><a href="/websites-and-online-shops.html#buy">Care plan</a><a href="/prices.html#xmenu">Design check</a>
       </div></details>
       <details class="mg"><summary>Work</summary><div class="msub">
-        <a href="/work/gather-and-give.html">Gather &amp; Give</a><a href="/work/clear-fitness.html">Clear Fitness</a><a href="/work/haar.html">HAAR, a concept</a><a href="/demo/low-tide/">Low Tide, a concept</a><a href="/#concept">All the concepts</a>
+        <a href="/work/gather-and-give.html">Gather &amp; Give</a><a href="/work/clear-fitness.html">Clear Fitness</a><a href="/work/haar.html">HAAR, a concept</a><a href="/demo/low-tide/">Low Tide, a concept</a><a href="/work.html#concept">All the concepts</a>
       </div></details>
       <details class="mg"><summary>Studio</summary><div class="msub">
-        <a href="/#about">About Stevie</a><a href="/websites-and-online-shops.html#stages">How I work</a><a href="/#faq">Questions</a><a href="/#contact">Contact</a>
+        <a href="/about.html">About Stevie</a><a href="/how-i-work.html">How I work</a><a href="/questions.html">Questions</a><a href="/contact.html">Contact</a>
       </div></details>
-      <a href="/#prices">Prices</a>
+      <a href="/prices.html">Prices</a>
     </nav>
-    <div class="mcta"><a class="btn loud" href="/#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+    <div class="mcta"><a class="btn loud" href="/contact.html">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
     <p class="mfoot">You'll talk to Stevie · <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a> · <a href="https://www.instagram.com/littleloud.studio/">Instagram</a> · <a href="https://www.facebook.com/littleloudstudio">Facebook</a></p>
   </div>
 </header>
@@ -1045,7 +1141,7 @@ dialog.pop{box-shadow:none}
       <h1 id="h-hero" class="big">Small business.<br>Big noise.</h1></div>
       <div>
         <p class="lede">I'm Stevie. Logos, websites, socials and photo days for independents... so the outside finally looks as good as what you do inside. One person, start to finish.</p>
-        <div class="ctas"><a class="btn loud" href="#contact">Start a project</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+        <div class="ctas"><a class="btn loud" href="/contact.html">Start a project</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
         <p class="closer"><a href="#concept">Look closer... seven brands I designed from scratch<span aria-hidden="true">&darr;</span></a></p>
       </div>
     </div>
@@ -1080,7 +1176,6 @@ dialog.pop{box-shadow:none}
     </g>
   </svg>
 </section>
-
 <section class="band pains" aria-labelledby="h-wall">
   <div class="wrap">
     <h2 id="h-wall" class="pains-h">Sound familiar?</h2>
@@ -1095,8 +1190,6 @@ dialog.pop{box-shadow:none}
     </div>
   </div>
 </section>
-
-
 <section class="band work" id="work" aria-labelledby="h-work">
   <div class="wrap">
     <h2 id="h-work" class="h2">Real work, real people</h2>
@@ -1125,7 +1218,6 @@ dialog.pop{box-shadow:none}
     </article>
   </div>
 </section>
-
 <section class="band range" id="concept" aria-labelledby="h-range">
   <div class="wrap">
     <div class="intro">
@@ -1168,7 +1260,7 @@ dialog.pop{box-shadow:none}
               <svg viewBox="0 0 220 220" aria-hidden="true" focusable="false"><g fill="none" stroke="var(--line)" stroke-width="13" stroke-linecap="round"><path d="M86 71.3A18 18 0 0 1 86 96.7"/><path d="M110 56A40 40 0 0 1 110 112"/><path d="M134 41A62 62 0 0 1 134 127"/><path d="M158 26A84 84 0 0 1 158 142"/></g><circle cx="52" cy="84" r="13" fill="var(--loud)"/></svg>
               <p class="bn-q">Your brand next?</p>
               <p class="bn-p">These are concepts. Yours would be designed for you.</p>
-              <a class="bn-go sb" href="#contact">Start a project</a>
+              <a class="bn-go sb" href="/contact.html">Start a project</a>
             </div>
           </div>
           <figcaption class="cap"><span><b>Yours</b> · whatever you do</span><small>Logo · website · socials · photo day</small></figcaption>
@@ -1176,162 +1268,36 @@ dialog.pop{box-shadow:none}
     </div>
   </div>
 </section>
-
-
-
-<section class="band svc prices mk" id="services" aria-labelledby="h-svc">
+<section class="band svc-t" id="services" aria-labelledby="h-svc">
   <div class="wrap">
-    <div class="intro">
-      <div><p class="fdeal"><span class="a">Founding prices</span><span class="b">For my first 10 only</span></p><h2 id="h-svc" class="h2">What I design</h2></div>
-      <p>Start with one thing or go for the lot. Everything's designed from scratch for your business... no templates, no clip art. These are founding prices, only for my first 10 businesses... 10 places left, and once they're gone, prices go up.</p>
+    <h2 id="h-svc" class="h2">What I design</h2>
+    <p class="svc-lede">Start with one thing or go for the lot. Everything's designed from scratch for your business... no templates, no clip art.</p>
+    <div class="svc-g">
+      <a href="/logos-and-branding.html"><span class="k">So people remember you</span><h3>Logos &amp; branding</h3><p class="p">£149<small>The Logo Kit · founding price</small></p><span class="go">All about logos&nbsp;<span aria-hidden="true">&rarr;</span></span></a>
+      <a href="/websites-and-online-shops.html"><span class="k">So people can find you and buy</span><h3>Websites &amp; online shops</h3><p class="p">from £395<small>Designed and built by me · founding price</small></p><span class="go">All about websites&nbsp;<span aria-hidden="true">&rarr;</span></span></a>
+      <a href="/social-media.html"><span class="k">So people keep seeing you</span><h3>Social media</h3><p class="p">£99<small>a month · founding price</small></p><span class="go">All about socials&nbsp;<span aria-hidden="true">&rarr;</span></span></a>
+      <a href="/photo-days.html"><span class="k">So people see the real you</span><h3>Photo days</h3><p class="p">£129<small>founding price</small></p><span class="go">All about photo&nbsp;days&nbsp;<span aria-hidden="true">&rarr;</span></span></a>
     </div>
-    <div class="tiers rail" id="prices">
-      <article class="tier">
-        <p class="kind">So people remember you</p>
-        <h3>Logo Kit</h3>
-        <p class="price"><b>£149</b></p> <p class="fp"><b>First 10 only</b><br><span class="t">Then £249</span></p>
-        <ul><li>A logo designed from scratch, in every size and colour you'll need</li><li>Your colours and fonts, plus a one-page guide</li><li>Two rounds of changes</li></ul>
-        <p class="time">Express available</p>
-        <a class="more" href="logos-and-branding.html">All about logos <span aria-hidden="true">&rarr;</span></a>
-      </article>
-      <article class="tier">
-        <p class="kind">So people can find you and buy</p>
-        <h3>Websites</h3>
-        <p class="price"><small>from</small><b>£395</b></p> <p class="fp"><b>First 10 only</b><br><span class="t">Then from £595</span></p>
-        <ul><li>One page for £395, or up to 5 pages for £595</li><li>Designed for phones, with a contact form, map and opening times</li><li>Set up so Google can find you</li></ul>
-        <p class="time">Express available</p>
-        <a class="more" href="websites-and-online-shops.html">All about websites <span aria-hidden="true">&rarr;</span></a>
-      </article>
-      <article class="tier hot">
-        <p class="flag">Saves £277</p>
-        <p class="kind">Brand, website, socials and photos</p>
-        <h3>The Full Works</h3>
-        <p class="price"><b>£695</b></p> <p class="fp"><b>First 10 only</b><br><span class="t">Then £1,195</span></p>
-        <ul><li>The Logo Kit and a website with up to 5 pages</li><li>A Photo Day at your place</li><li>Your first month of Stay Loud</li><li>Everything goes live on the same day</li></ul>
-        <p class="time">Express available</p>
-        <a class="more" href="#contact">Start a project <span aria-hidden="true">&rarr;</span></a>
-      </article>
-      <article class="tier">
-        <p class="kind">So people keep seeing you</p>
-        <h3>Stay Loud</h3>
-        <p class="price"><b>£99</b><span>a month</span></p> <p class="fp"><b>First 10 only</b><br><span class="t">Then £149 a month</span></p>
-        <ul><li>12 posts a month on Facebook and Instagram</li><li>Written to sound like you, from your photos</li><li>Nothing goes out till you've said yes</li></ul>
-        <p class="time">Month to month, start when you like</p>
-        <a class="more" href="social-media.html">All about socials <span aria-hidden="true">&rarr;</span></a>
-      </article>
-      <article class="tier photo">
-        <p class="kind">So people see the real you</p>
-        <h3>Photo Day</h3>
-        <p class="price"><b>£129</b></p> <p class="fp"><b>First 10 only</b><br><span class="t">Then £199</span></p>
-        <ul><li>A couple of hours at your place</li><li>30+ edited photos, art-directed and ready to use</li><li>Your place, your people and what you make</li></ul>
-        <p class="time">Free travel within 10 miles of Gateshead</p>
-        <a class="more" href="photo-days.html">All about photo days <span aria-hidden="true">&rarr;</span></a>
-      </article>
-    </div>
-    <p class="swipe" aria-hidden="true">Swipe for more &rarr;</p>
-    <div class="xtras">
-      <p class="xh">Extras <span>Add any of these on</span></p>
-      <ul class="xmenu" id="xmenu" role="list">
-        <li class="xi"><p class="xt"><b>Online shop</b><span class="xp"><small>add</small>£195</span></p><p class="xd">Shopify or Square, with up to 20 products added for you.</p></li>
-        <li class="xi"><p class="xt"><b>Care plan</b><span class="xp">£25<small class="per">/month</small></span></p><p class="xd">Hosting, your web address, a hello@ address that forwards to your inbox and up to 30 minutes of changes a month. 12-month minimum, or £250 a year upfront.</p></li>
-        <li class="xi"><p class="xt"><b>AI helper</b><span class="xp"><small>add</small>£99</span></p><p class="xd">Answers the usual questions on your website, day and night.</p></li>
-        <li class="xi"><p class="xt"><b>Bookings and admin</b><span class="xp"><small>from</small>£149</span></p><p class="xd">Online bookings, reminders that send themselves and review requests.</p></li>
-        <li class="xi"><p class="xt"><b>Google profile</b><span class="xp">£49</span></p><p class="xd">So you show up on Google Maps and in "near me" searches.</p></li>
-        <li class="xi"><p class="xt"><b>Print bits</b><span class="xp"><small>from</small>£39</span></p><p class="xd">Menus, cards, flyers and window signs, ready for your printer.</p></li>
-        <li class="xi"><p class="xt"><b>Instagram glow-up</b><span class="xp">£79</span></p><p class="xd">Your bio, highlight covers and post templates in your colours.</p></li>
-        <li class="xi"><p class="xt"><b>Express</b><span class="xp"><small>add</small>50%</span></p><p class="xd">Front of the queue, with a finish date in writing.</p></li>
-        <li class="xi"><p class="xt"><b>Design check</b><span class="xp">£50</span></p><p class="xd">A designer's review of how your business looks online: your logo, website, Instagram and Google profile. I look at the design, the layout and how easy it is for a customer to find, book or buy, then send you one page with the 5 changes that'd make the biggest difference. Book a website or The Full Works within 30 days and I'll take the £50 off.</p></li>
-      </ul>
-      <button class="xmore" type="button" aria-controls="xmenu" aria-expanded="false" hidden>See 6 more extras</button>
-      <p class="fine">Founding prices are for my first 10 businesses, or until 31 March 2027 if that comes first. A founding monthly price is yours for 12 months. Every price is fixed and agreed in writing before I start, with no VAT to add. Logos and websites are half to book you in and half when they're finished, by bank transfer. Photo Day travel is free within 10 miles of Gateshead, then added on. Shops, AI tools, Squarespace and email inboxes have their own running costs, paid direct and in your name, and I'll tell you exactly what they are first.</p>
-    </div>
-    <div class="go"><a class="btn loud" href="#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+<a class="fw" href="/prices.html">
+      <span class="flag">Saves £277</span>
+      <div class="fw-a"><p class="k">Or have the lot</p><h3>The Full Works</h3><p>Brand, website, socials and photos... all designed together and going live on the same day.</p></div>
+      <ul><li>The Logo Kit and a website with up to 5 pages</li><li>A Photo Day at your place</li><li>Your first month of Stay Loud</li><li>Everything goes live on the same day</li></ul>
+      <div class="fw-p"><p class="amt">£695</p><p class="sm">First 10 only... then £1,195</p><span class="go">What's in it <span aria-hidden="true">&rarr;</span></span></div>
+    </a>
+    <p class="svc-more">Founding prices are for my first 10 businesses. <a href="/prices.html">Every price and extra <span aria-hidden="true">&rarr;</span></a></p>
   </div>
 </section>
-
-<section class="band about" id="about" aria-labelledby="h-about">
-  <div class="wrap grid">
-    <div class="me"><img src="img/stevie-bw.jpg" width="665" height="887" loading="lazy" decoding="async" alt="Black and white close-up of Stevie grinning at the camera"><svg class="badge" viewBox="0 0 300 300" role="img" aria-label="Round Little Loud Studio sticker">
-      <defs><path id="ring" d="M150,150 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"/></defs>
-      <circle cx="158" cy="158" r="140" fill="var(--loud)"/>
-      <circle cx="150" cy="150" r="140" fill="var(--bg)" stroke="var(--line)" stroke-width="5"/>
-      <circle cx="150" cy="150" r="92" fill="none" stroke="var(--line)" stroke-width="3"/>
-      <text fill="var(--ink)" style="font:500 17px 'DM Mono',monospace;letter-spacing:3px"><textPath href="#ring" textLength="690">SMALL BUSINESS · BIG NOISE · LITTLE LOUD STUDIO ·</textPath></text>
-      <g transform="translate(78 74) scale(.66)"><g fill="var(--loud)" transform="translate(8 8)"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="var(--card)" stroke="var(--line)" stroke-width="7" stroke-linejoin="round"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="none" stroke="var(--line)" stroke-width="9" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"/><path d="M138 60A34 34 0 0 1 138 108"/><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"/></g></g>
-    </svg></div>
+<section class="band abt-t" aria-labelledby="h-abt">
+  <div class="wrap g">
+    <img src="img/stevie-bw.jpg" width="665" height="887" loading="lazy" decoding="async" alt="Black and white close-up of Stevie grinning at the camera">
     <div>
-      <h2 id="h-about" class="h2 soft">Hi, I'm Stevie</h2>
-      <p class="say">I spent 6 years in Manchester helping get brands up and running... now I'm back home in the North East doing the same for independents, on my doorstep and well beyond it.</p>
-      <p>Little Loud is small on purpose. You deal with me from the first scribble of your logo to the day your website goes live... no account managers, no being passed around. I only take on as many businesses as I can look after properly, because yours deserves more than a template and a quick invoice.</p>
-      <p><strong>Logo and website designer in Gateshead and Newcastle.</strong> I work with cafés, barbers, salons, gyms, shops and makers across Tyneside and the North East, face to face when it helps... and with independents all over the UK on a video call.</p>
-    </div>
-  </div>
-  <div class="wrap igfeed" data-feed="kWzYqo0PvtL2XUcP13rm">
-    <div class="igfh">
-      <p class="kicker">The latest <span>on Instagram</span></p>
-      <a class="ig" href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener" aria-label="Follow Little Loud on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span>Follow @littleloud.studio&nbsp;&rarr;</span></a>
-    </div>
-    <ul class="igrow" role="list" aria-label="Latest posts on Instagram">
-      <li><a href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener"><img src="img/ig-coffee.jpg" width="480" height="600" loading="lazy" decoding="async" alt="A glass of black coffee on a windowsill"><span class="igo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span></a></li><li><a href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener"><img src="img/ig-ouseburn.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Brick warehouses by the river"><span class="igo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span></a></li><li><a href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener"><img src="img/ig-cards.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Little Loud business cards and a round sticker"><span class="igo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span></a></li><li><a href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener"><img src="img/ig-sketch.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Drawing a logo in a sketchbook"><span class="igo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span></a></li><li><a href="https://www.instagram.com/littleloud.studio/" target="_blank" rel="noopener"><img src="img/ig-station.jpg" width="480" height="600" loading="lazy" decoding="async" alt="The Newcastle sign at the station"><span class="igo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span></a></li>
-    </ul>
-  </div>
-  <script>
-  /* Live Instagram row. Reads the latest posts from the Behold feed named in data-feed.
-     If the feed is empty, slow or broken, the saved pictures above stay as they are. */
-  (function(){
-    var box=document.querySelector('.igfeed[data-feed]'); if(!box||!window.fetch) return;
-    var id=box.getAttribute('data-feed'); if(!id) return;
-    var row=box.querySelector('.igrow'); if(!row) return;
-    var icon=row.querySelector('.igo'); icon=icon?icon.outerHTML:'';
-    function pic(p){var z=p.sizes||{};var m=z.medium||z.large||z.full||z.small||{};
-      return m.mediaUrl||p.thumbnailUrl||(p.mediaType==='VIDEO'?'':p.mediaUrl)||'';}
-    function words(p){var c=((p.prunedCaption||p.caption||'').split(/\n/)[0]||'').replace(/\s+/g,' ').trim();
-      if(c.length>110)c=c.slice(0,107).replace(/\s+\S*$/,'')+'...';
-      return c?('Instagram post: '+c):'A Little Loud Studio post on Instagram';}
-    function load(src){return new Promise(function(ok,no){var i=new Image();i.onload=function(){ok(src)};i.onerror=no;i.src=src;});}
-    var ctl=window.AbortController?new AbortController():null; var t=setTimeout(function(){if(ctl)ctl.abort()},6000);
-    fetch('https://feeds.behold.so/'+id,ctl?{signal:ctl.signal}:undefined).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
-      clearTimeout(t);
-      var posts=(Array.isArray(d)?d:(d.posts||d.media||[])).filter(function(p){return p&&p.permalink&&pic(p)}).slice(0,5);
-      if(posts.length<5) return;
-      return Promise.all(posts.map(function(p){return load(pic(p))})).then(function(){
-        row.innerHTML=posts.map(function(p){
-          var concept=/brand concept/i.test(p.caption||p.prunedCaption||'');
-          var a=document.createElement('a'); a.href=p.permalink; a.target='_blank'; a.rel='noopener'; if(concept)a.className='ll-cl';
-          var im=document.createElement('img'); im.src=pic(p); im.width=480; im.height=600; im.decoding='async'; im.alt=words(p);
-          a.appendChild(im); var li=document.createElement('li'); li.appendChild(a); a.insertAdjacentHTML('beforeend',icon); return li.outerHTML;
-        }).join('');
-        box.setAttribute('data-live','1');
-      });
-    }).catch(function(){});
-  })();
-  </script>
-</section>
-
-<section class="band faq" id="faq" aria-labelledby="h-faq">
-  <div class="wrap strip" id="how">
-    <h2 id="h-how" class="h2 soft">How it works</h2>
-    <ol class="steps">
-      <li><b aria-hidden="true">1</b><span><strong>A free chat</strong>Fifteen minutes on a video call or the phone... brew optional.</span></li>
-      <li><b aria-hidden="true">2</b><span><strong>A clear plan</strong>In writing... what you're getting and how much. No surprises.</span></li>
-      <li><b aria-hidden="true">3</b><span><strong>I design it</strong>You see it as I go. Nothing's final till you love it.</span></li>
-      <li><b aria-hidden="true">4</b><span><strong>It goes live</strong>Everywhere at once. Then I can keep it ticking over.</span></li>
-    </ol>
-  </div>
-  <div class="wrap grid">
-    <h2 id="h-faq" class="h2 soft">Good questions</h2>
-    <div>
-      <details open><summary>Can I just get a logo, or do I need everything?</summary><p>Just a logo is fine. Loads of people start with one thing and add the rest later. If you want the lot, The Full Works saves you £277 on buying the same bits one at a time.</p></details>
-      <details><summary>Will I own my logo and website?</summary><p>Yes. Once it's paid for, your logo files, website and accounts are all yours. I don't hold anything back.</p></details>
-      <details><summary>What's the catch with founding prices?</summary><p>There isn't one. I'm new, and I'd rather get brilliant businesses on the books now than wait. You get exactly the same work... the only difference is the price. I'll just ask if I can show it off once we're done.</p></details>
-      <details><summary>How do I pay?</summary><p>Logos and websites are half to book you in and half when they're finished, before the files are handed over or the site goes live. Photo Days are paid in full to book the date. Stay Loud and the care plan are monthly, in advance. It's all by bank transfer, with a proper invoice.</p></details>
-      <details><summary>How long does it take?</summary><p>I start as soon as I've got your words, photos and logo, and you see it as it comes along. If there's a date you need it by, Express puts you at the front of the queue with a finish date in writing.</p></details>
-      <details><summary>What do you need from me?</summary><p>Your words (I'll help you shape them), your best photos, any logo files you've got... and your answers to some questions about the business, so it looks and sounds like you. No decent photos? That's what a Photo Day's for.</p></details>
-      <details><summary>Where do you work?</summary><p>I'm based in Gateshead and work with independents in Newcastle, Sunderland, Durham and across the North East... and all over the UK. Brands, websites and socials happen over video calls and email... Photo Days are in person... travel's included within 10 miles of Gateshead and added beyond that.</p></details>
+      <h2 id="h-abt" class="h2">Hi, I'm Stevie</h2>
+      <p>I spent 6 years in Manchester helping get brands up and running... now I'm back home in the North East doing the same for independents, on my doorstep and well beyond it.</p>
+      <p>Little Loud is small on purpose. You deal with me from the first scribble of your logo to the day your website goes live... no account managers, no being passed around.</p>
+      <div class="abt-go"><a href="/about.html">More about me <span aria-hidden="true">&rarr;</span></a><a href="/how-i-work.html">How I work <span aria-hidden="true">&rarr;</span></a><a href="/questions.html">Questions <span aria-hidden="true">&rarr;</span></a></div>
     </div>
   </div>
 </section>
-
 <section class="band quick" aria-labelledby="h-quick">
   <div class="wrap">
     <div class="qbox">
@@ -1351,60 +1317,18 @@ dialog.pop{box-shadow:none}
         <div class="hp" aria-hidden="true"><label for="q-web">Leave this empty</label><input id="q-web" name="website" tabindex="-1" autocomplete="off"></div>
         <div class="qfoot">
           <button class="btn loud" type="submit">Send it</button>
-          <p class="qsmall">It comes straight to me and I'll answer it myself. Got more to say? <a href="#contact">There's a longer form just below</a>.</p>
+          <p class="qsmall">It comes straight to me and I'll answer it myself. Got more to say? <a href="/contact.html">There's a longer form here</a>.</p>
         </div>
       </form>
     </div>
   </div>
 </section>
-
-<section class="band cta" id="contact" aria-labelledby="h-cta">
-  <div class="wrap grid">
-    <div class="head">
-      <h2 id="h-cta">Let's get you heard</h2>
-      <p>Tell me a bit about your business and what you need. Logo, website, socials, a photo day or the lot... I'll get back to you within one working day with a few ideas and a proper price.</p>
-      <p>I'm off from 24 December to 1 January... anything sent then gets a reply on Monday 4 January.</p>
-    </div>
-    <form class="enq" id="enq" action="https://docs.google.com/forms/d/e/1FAIpQLSdK2N4W6QnDfvGuUyK9uJHED1NI1tUB6j272tFsdwVsqzuV2w/formResponse" method="post" target="_blank" aria-labelledby="enq-h">
-      <h3 id="enq-h">Tell me what you're after</h3>
-      <p class="sub">Takes a minute. Only your name and email are needed.</p>
-      <div class="row2">
-        <div class="field"><label for="f-name">Your name <i>*</i></label><input id="f-name" name="entry.42158495" autocomplete="name" required></div>
-        <div class="field"><label for="f-biz">Business name</label><input id="f-biz" name="entry.1390155603" autocomplete="organization"></div>
-      </div>
-      <div class="row2">
-        <div class="field"><label for="f-email">Email <i>*</i></label><input id="f-email" name="entry.569820088" type="email" autocomplete="email" inputmode="email" required></div>
-        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="entry.1252710894" type="tel" autocomplete="tel" inputmode="tel"></div>
-      </div>
-      <fieldset>
-        <legend>What do you need? <small>Pick as many as you like</small></legend>
-        <div class="chips">
-          <label class="chip" for="entry-442905946-logo-and-branding"><input type="checkbox" id="entry-442905946-logo-and-branding" name="entry.442905946" value="Logo and branding"><span>Logo and branding</span></label>
-          <label class="chip" for="entry-442905946-a-website"><input type="checkbox" id="entry-442905946-a-website" name="entry.442905946" value="A website"><span>A website</span></label>
-          <label class="chip" for="entry-442905946-an-online-shop"><input type="checkbox" id="entry-442905946-an-online-shop" name="entry.442905946" value="An online shop"><span>An online shop</span></label>
-          <label class="chip" for="entry-442905946-social-media"><input type="checkbox" id="entry-442905946-social-media" name="entry.442905946" value="Social media"><span>Social media</span></label>
-          <label class="chip" for="entry-442905946-a-photo-day"><input type="checkbox" id="entry-442905946-a-photo-day" name="entry.442905946" value="A photo day"><span>A photo day</span></label>
-          <label class="chip" for="entry-442905946-ai-helper-and-automations"><input type="checkbox" id="entry-442905946-ai-helper-and-automations" name="entry.442905946" value="AI helper and automations"><span>AI helper and automations</span></label>
-          <label class="chip" for="entry-442905946-hosting-email-and-tech"><input type="checkbox" id="entry-442905946-hosting-email-and-tech" name="entry.442905946" value="Hosting, email and tech"><span>Hosting, email and tech</span></label>
-          <label class="chip" for="entry-442905946-not-sure-yet"><input type="checkbox" id="entry-442905946-not-sure-yet" name="entry.442905946" value="Not sure yet"><span>Not sure yet</span></label>
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend>When do you need it?</legend>
-        <div class="chips">
-          <label class="chip" for="entry-745507750-as-soon-as-possible"><input type="radio" id="entry-745507750-as-soon-as-possible" name="entry.745507750" value="As soon as possible"><span>As soon as possible</span></label>
-          <label class="chip" for="entry-745507750-in-the-next-month-or-two"><input type="radio" id="entry-745507750-in-the-next-month-or-two" name="entry.745507750" value="In the next month or two"><span>In the next month or two</span></label>
-          <label class="chip" for="entry-745507750-just-planning-ahead"><input type="radio" id="entry-745507750-just-planning-ahead" name="entry.745507750" value="Just planning ahead"><span>Just planning ahead</span></label>
-        </div>
-      </fieldset>
-      <div class="field"><label for="f-about">Tell me a bit about your business</label><textarea id="f-about" name="entry.2062711445" rows="4" placeholder="What you do, where you are, what's bugging you..."></textarea></div>
-      <div class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
-      <div class="send"><button class="btn ink" type="submit">Send it over</button><small>I'll only use this to get back to you. <a href="privacy.html">Privacy</a></small></div>
-      <p class="status" role="status" aria-live="polite"></p>
-    </form>
-    <div class="reach lite">
-      <p><b>Rather talk?</b> <a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a>, email <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a> or find me on <a href="https://www.instagram.com/littleloud.studio/">Instagram</a> and <a href="https://www.facebook.com/littleloudstudio">Facebook</a>.</p>
-    </div>
+<section class="band cta cta-t" aria-labelledby="h-cta">
+  <div class="wrap">
+    <h2 id="h-cta" class="h2">Let's get you heard</h2>
+    <p>Tell me a bit about your business and what you need. Logo, website, socials, a photo day or the lot... I'll get back to you within one working day with a few ideas and a proper price.</p>
+    <div class="ctas"><a class="btn loud" href="/contact.html">Start a project</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+    <p class="small">Or email <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a></p>
   </div>
 </section>
 </main>
@@ -1419,7 +1343,7 @@ dialog.pop{box-shadow:none}
       <p class="fline">Logos, websites, socials and photo days for independents. Designed in the North East, working all over the UK.</p>
     </div>
     <nav class="fcols" aria-label="Footer">
-      <div><p class="fh">What I design</p><a href="logos-and-branding.html">Logos &amp; branding</a><a href="websites-and-online-shops.html">Websites &amp; shops</a><a href="social-media.html">Social media</a><a href="photo-days.html">Photo days</a><a href="#prices">Prices</a></div>
+      <div><p class="fh">What I design</p><a href="logos-and-branding.html">Logos &amp; branding</a><a href="websites-and-online-shops.html">Websites &amp; shops</a><a href="social-media.html">Social media</a><a href="photo-days.html">Photo days</a><a href="/prices.html">Prices</a></div>
       <div><p class="fh">Work</p><a href="work/gather-and-give.html">Gather &amp; Give</a><a href="work/clear-fitness.html">Clear Fitness</a><a href="work/haar.html">HAAR <small>concept</small></a><a href="demo/low-tide/">Low Tide <small>concept</small></a></div>
       <div><p class="fh">Say hello</p><a href="mailto:hello@littleloud.studio">Email</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a><a href="https://www.instagram.com/littleloud.studio/">Instagram</a><a href="https://www.facebook.com/littleloudstudio">Facebook</a></div>
     </nav>
