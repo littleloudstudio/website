@@ -146,7 +146,13 @@ a{color:inherit}
 
 .cs-cover.haar{padding:0;background:#0E1417}
 .cs-cover.haar img{width:100%;max-width:none;height:auto;display:block}
-.demo-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:36px}.demo-cta .btn{gap:8px}.demo-cta span{color:var(--soft);max-width:46ch}</style>
+.demo-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:36px}.demo-cta .btn{gap:8px}.demo-cta span{color:var(--soft);max-width:46ch}.reelbox{position:relative;justify-self:center;width:100%;max-width:360px}
+.reelbox video{max-width:none}
+.reelbox .snd{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:700 14px/1 "DM Sans",system-ui,sans-serif;box-shadow:3px 3px 0 var(--line);cursor:pointer}
+.reelbox .snd:focus-visible{outline:3px solid var(--loud);outline-offset:3px}
+.reelbox .snd svg{width:16px;height:16px}
+@media(max-width:860px){.reelbox{max-width:300px}}
+</style>
 <style>
 .js-rv .rv{opacity:0;translate:0 16px;transition:opacity .45s ease var(--d,0ms),translate .55s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
 .js-rv .rv.in{opacity:1;translate:none}
@@ -771,6 +777,17 @@ html.lenis,html.lenis body{height:auto}
     <div class="cx-one ll-cl ll-cl-s"><img src="img/ss-site.jpg" width="2160" height="2060" loading="lazy" decoding="async" alt="The Second Sitting homepage on a laptop and a phone: Old chairs, second sittings, with the chair logo"></div>
   </div>
 </section>
+<section class="band cs-band" aria-labelledby="h-reel">
+  <div class="wrap cx-film">
+    <div class="reelbox"><video src="img/second-sitting-reel.mp4" poster="img/second-sitting-reel-poster.jpg" width="720" height="1280" style="background:#5C1F1D" muted autoplay loop playsinline preload="metadata" aria-label="A 15 second Reel for Second Sitting: the railway arch shopfront, a chair being reupholstered, a swing tag on a velvet chair, the van, then the name dropping onto the chair in the logo"></video><button class="snd" type="button" aria-pressed="false">Sound on</button></div>
+    <div class="copy">
+      <h2 id="h-reel" class="h2 soft">The Reel</h2>
+      <p>A 15 second Reel for Second Sitting's Instagram. Every cut lands on the beat with a tack hammer, a job ticket runs along the top, and at the end the name drops onto the seat.</p>
+      <p>The sound's designed for it too... a warm, lazy groove and a soft thump when the name lands.</p>
+      <p class="note">It plays quietly while you read. Tap Sound on to hear it.</p>
+    </div>
+  </div>
+</section>
 <section class="band cs-band" aria-labelledby="h-shots">
   <div class="wrap">
     <h2 id="h-shots" class="h2">Out in the world</h2>
@@ -996,5 +1013,10 @@ html.lenis,html.lenis body{height:auto}
 </script>
 <script src="/lenis.min.js" defer></script>
 <script src="/motion.js" defer></script>
+<script id="reel-js">(function(){var ico={off:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l4 6M21 9l-4 6"/></svg>',on:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 8.5a5 5 0 0 1 0 7M19.5 6a8.5 8.5 0 0 1 0 12"/></svg>'};
+document.querySelectorAll('.reelbox').forEach(function(b){var v=b.querySelector('video'),s=b.querySelector('.snd');if(!v||!s)return;
+try{if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();v.setAttribute('controls','')}}catch(e){}
+function show(){s.innerHTML=(v.muted?ico.off:ico.on)+'<span>'+(v.muted?'Sound on':'Sound off')+'</span>';s.setAttribute('aria-pressed',v.muted?'false':'true')}
+s.addEventListener('click',function(){var wasMuted=v.muted;v.muted=!wasMuted;if(wasMuted){try{v.currentTime=0}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(){})}show()});show();});})();</script>
 </body>
 </html>
