@@ -1005,6 +1005,54 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
 @media (prefers-reduced-motion:reduce){.stg .fill{transform:none}.stg>li::before{transition:none}.fw{transition:none}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://littleloud.studio/"},{"@type":"ListItem","position":2,"name":"Work","item":"https://littleloud.studio/work"}]}</script>
+<style id="motion-css">
+/* ===== movement (14 Dec): smooth scrolling and the Work menu showreel ===== */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+#mm-work .wk{grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:24px 56px;align-items:start}
+.wk-lists{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 40px}
+.wk-l{list-style:none;margin:0 0 20px;padding:0}
+.wk-l a{position:relative;display:flex;align-items:baseline;gap:12px;padding:4px 0;color:var(--ink);text-decoration:none;transition:opacity .3s ease,padding .45s cubic-bezier(.2,.8,.2,1)}
+.wk-l a::before{content:"";position:absolute;left:0;top:50%;width:16px;height:4px;margin-top:-3px;background:var(--loud);transform:scaleX(0);transform-origin:0 50%;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.wk-l b{font:900 clamp(26px,2.2vw,32px)/1 "Big Shoulders",Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
+.wk-l small{font-size:13px;line-height:1.2;color:var(--soft);white-space:nowrap}
+.wk.dim .wk-l a{opacity:.32}
+.wk .wk-l a.on{opacity:1;padding-left:26px}
+.wk .wk-l a.on::before{transform:none}
+.wk-l a:focus-visible{outline:3px solid var(--loud);outline-offset:3px;border-radius:4px}
+.wk-go{margin-top:6px}
+.wk-stage{position:relative;display:block;width:100%;aspect-ratio:4/5;border:3px solid var(--line);border-radius:16px;overflow:hidden;background:#1E1C19;box-shadow:8px 8px 0 var(--line);isolation:isolate}
+.wk-frames{position:absolute;inset:-14px}
+.wk-frames img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);scale:1.24}
+.wk-frames img.in{clip-path:inset(0 0 0 0);scale:1;transition:clip-path .85s cubic-bezier(.77,0,.18,1),scale 1.4s cubic-bezier(.16,.84,.24,1)}
+.wk-frames img.now{transition:none}
+.wk-tag{position:absolute;left:12px;top:12px;z-index:60;padding:5px 8px 4px;background:#F3ECDF;color:#141414;border:1.5px solid #141414;border-radius:3px;font:500 10px/1.2 "DM Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
+.wk-cap{position:absolute;right:12px;bottom:12px;z-index:60}
+.wk-see{display:inline-block;padding:7px 11px 6px;background:#F3ECDF;color:#141414;border:1.5px solid #141414;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+.wk-see span{display:inline-block;transition:translate .3s}
+.wk-stage:hover .wk-see span{translate:4px 0}
+@media (prefers-reduced-motion:reduce){.wk-frames img.in{transition:none}}
+</style>
+<style id="strip-css">
+/* ===== the concept film strip (14 Dec): big screens hold the section while the brands glide past ===== */
+.brands .bcard .art{aspect-ratio:4/5}
+.brands .bcard .art img{object-position:50% 50%}
+.range.strip{padding:0!important}
+.range.strip>.wrap{position:sticky;top:0;height:100vh;height:100svh;max-width:none;padding:0;display:flex;align-items:center;overflow:hidden}
+.range.strip .brands{overflow:visible;scroll-snap-type:none;margin:0;padding:0 max(5vw,16px);gap:clamp(22px,2.4vw,36px);align-items:center;will-change:transform}
+.range.strip .bcard{flex:0 0 auto;width:calc(var(--ch) * .72)}
+.range.strip .bcard .art{position:relative;height:var(--ch);aspect-ratio:auto}
+.range.strip .bcard .art img{position:absolute;top:0;left:50%;width:auto;height:100%;max-width:none;object-fit:fill;translate:-50% 0}
+.range.strip .strip-intro{display:block;flex:0 0 auto;width:clamp(300px,28vw,440px);margin-right:clamp(10px,3vw,56px);align-self:center}
+.range.strip .strip-intro .h2{margin:0 0 22px;font-size:clamp(56px,5.6vw,88px);line-height:.9}
+.range.strip .strip-intro p{max-width:34ch;margin:0}
+.range.strip .strip-intro .rnav{display:none}
+.strip-bar{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:clamp(18px,4vh,40px);height:3px;background:rgba(243,236,223,.16);border-radius:2px;overflow:hidden}
+.strip-bar i{position:absolute;inset:0;background:var(--loud);transform-origin:0 50%;transform:scaleX(0)}
+.strip-hint{position:absolute;right:max(5vw,16px);bottom:calc(clamp(18px,4vh,40px) + 14px);margin:0;font:500 11px/1 "DM Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#B3AA9C;transition:opacity .3s}
+</style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to the content</a>
@@ -1060,36 +1108,26 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
   </div>
 
   <div class="mm" id="mm-work" hidden>
-    <div class="mm-in" style="--c:3">
-      <a class="mm-case" href="/work/second-sitting.html">
-        <img src="/work/img/ss-arch-sm.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="" style="object-position:50% 42%">
-        <b>Second Sitting</b><small>A brand concept for an upholsterer in a railway arch</small>
-      </a>
-      <a class="mm-case" href="/work/prove.html">
-        <img src="/work/img/prove-cup-out-sm.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="" style="object-position:50% 40%">
-        <b>PROVE</b><small>A brand concept for a Gateshead bakery, with its whole logo family</small>
-      </a>
-      <div>
-        <p class="mm-h">Brand concepts</p>
-        <ul class="mm-l two">
-          <li><a href="/work/haar.html"><b>HAAR</b></a></li>
-          <li><a href="/work/low-tide.html"><b>Low Tide</b></a></li>
-          <li><a href="/work/side-b.html"><b>Side B</b></a></li>
-          <li><a href="/work/night-shift.html"><b>Night Shift</b></a></li>
-          <li><a href="/work/rerun.html"><b>Rerun</b></a></li>
-          <li><a href="/work/still.html"><b>Still</b></a></li>
-          <li><a href="/work/ground-floor.html"><b>Ground Floor</b></a></li>
-        </ul>
-        <p class="mm-h" style="margin-top:16px">Real clients</p>
-        <ul class="mm-l two">
-          <li><a href="/work/gather-and-give.html"><b>Gather &amp; Give</b></a></li>
-          <li><a href="/work/clear-fitness.html"><b>Clear Fitness</b></a></li>
-        </ul>
-        <ul class="mm-l" style="margin-top:10px">
-          <li><a href="/work.html"><b>All the work <span aria-hidden="true">&rarr;</span></b></a></li>
-          <li><a href="/contact.html"><b>Your brand next? <span aria-hidden="true">&rarr;</span></b></a></li>
-        </ul>
+    <div class="mm-in wk">
+      <div class="wk-lists">
+        <div>
+          <p class="mm-h">Brand concepts</p>
+          <ul class="wk-l"><li><a href="/work/second-sitting.html" data-i="0" data-k="c"><b>Second Sitting</b><small>Upholsterer</small></a></li><li><a href="/work/prove.html" data-i="1" data-k="c"><b>PROVE</b><small>Bakery</small></a></li><li><a href="/work/haar.html" data-i="2" data-k="c"><b>HAAR</b><small>Cold-water surf shop</small></a></li><li><a href="/work/low-tide.html" data-i="3" data-k="c"><b>Low Tide</b><small>Natural wine bar</small></a></li><li><a href="/work/side-b.html" data-i="4" data-k="c"><b>Side B</b><small>Records and listening bar</small></a></li><li><a href="/work/night-shift.html" data-i="5" data-k="c"><b>Night Shift</b><small>Tattoo studio</small></a></li><li><a href="/work/rerun.html" data-i="6" data-k="c"><b>Rerun</b><small>Vintage and reworked</small></a></li><li><a href="/work/still.html" data-i="7" data-k="c"><b>Still</b><small>Pilates studio</small></a></li><li><a href="/work/ground-floor.html" data-i="8" data-k="c"><b>Ground Floor</b><small>Coffee roasters</small></a></li></ul>
+        </div>
+        <div>
+          <p class="mm-h">Real clients</p>
+          <ul class="wk-l"><li><a href="/work/gather-and-give.html" data-i="9" data-k="r"><b>Gather &amp; Give</b><small>Christmas community group</small></a></li><li><a href="/work/clear-fitness.html" data-i="10" data-k="r"><b>Clear Fitness</b><small>Personal training gym</small></a></li></ul>
+          <ul class="mm-l wk-go">
+            <li><a href="/work.html"><b>All the work <span aria-hidden="true">&rarr;</span></b></a></li>
+            <li><a href="/contact.html"><b>Your brand next? <span aria-hidden="true">&rarr;</span></b></a></li>
+          </ul>
+        </div>
       </div>
+      <a class="wk-stage" href="/work/second-sitting.html" tabindex="-1" aria-hidden="true">
+        <span class="wk-frames"><img src="/work/img/reel-second-sitting-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-prove-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-haar-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-low-tide-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-side-b-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-night-shift-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-rerun-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-still-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-ground-floor-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-gather-and-give-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-clear-fitness-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""></span>
+        <span class="wk-tag">A Little Loud brand concept</span>
+        <span class="wk-cap"><span class="wk-see">See the whole brand <span>&rarr;</span></span></span>
+      </a>
       <p class="mm-foot"><b>You'll talk to Stevie.</b><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></p>
     </div>
   </div>
@@ -1138,7 +1176,7 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
 
 <main id="top">
 <section class="band pghead" aria-labelledby="h-page"><div class="wrap"><p class="crumb"><a href="/">Home</a> / Work</p><h1 id="h-page">Work</h1><p class="lede">Nine brands I designed from scratch to show what I can do, each one labelled as a concept... and two real businesses I've designed for.</p></div></section>
-<section class="band range" id="concept" aria-labelledby="h-range">
+<section class="band range" id="concept" data-strip aria-labelledby="h-range">
   <div class="wrap">
     <div class="intro">
       <h2 id="h-range" class="h2">Your business, your look</h2>
@@ -1147,39 +1185,39 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
     </div>
     <div class="brands" tabindex="0" role="region" aria-label="Brand concepts. Scroll sideways for more.">
         <figure class="look bcard">
-          <div class="art has-pop"><img class="tall" src="work/img/ss-arch-sm.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="A red brick railway arch with the Second Sitting chair logo on the big arched window"><a class="pop-hit" href="work/second-sitting.html" tabindex="-1" aria-hidden="true"><span>See the whole brand</span></a></div>
+          <div class="art has-pop"><img src="work/img/reel-second-sitting-1000.jpg" srcset="work/img/reel-second-sitting-720.jpg 720w, work/img/reel-second-sitting-1000.jpg 1000w" sizes="(max-width:900px) 78vw, 420px" width="1000" height="1250" loading="lazy" decoding="async" alt="A red brick railway arch with the Second Sitting chair logo on the big arched window"><a class="pop-hit" href="work/second-sitting.html" tabindex="-1" aria-hidden="true"><span>See the whole brand</span></a></div>
           <figcaption class="cap"><span><b>Second Sitting</b> · upholsterer</span><small class="bc">A Little Loud brand concept</small><small>Logo family · signs · van · website</small><small class="lk"><a href="work/second-sitting.html">See the whole brand</a></small></figcaption>
         </figure>
         <figure class="look bcard">
-          <div class="art has-pop"><img class="tall" src="work/img/prove-cup-out-sm.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="A hand holding a small PROVE coffee cup on a wooden fence in front of a hedge"><a class="pop-hit" href="work/prove.html" tabindex="-1" aria-hidden="true"><span>See the whole brand</span></a></div>
+          <div class="art has-pop"><img src="work/img/reel-prove-1000.jpg" srcset="work/img/reel-prove-720.jpg 720w, work/img/reel-prove-1000.jpg 1000w" sizes="(max-width:900px) 78vw, 420px" width="1000" height="1250" loading="lazy" decoding="async" alt="A hand holding a small PROVE coffee cup on a wooden fence in front of a hedge"><a class="pop-hit" href="work/prove.html" tabindex="-1" aria-hidden="true"><span>See the whole brand</span></a></div>
           <figcaption class="cap"><span><b>PROVE</b> · bakery</span><small class="bc">A Little Loud brand concept</small><small>Logo family · bags · cups · film</small><small class="lk"><a href="work/prove.html">See the whole brand</a></small></figcaption>
         </figure>
         <figure class="look bcard">
-          <div class="art has-pop"><img class="left" src="work/img/haar-site-desktop-sm.jpg" width="1000" height="611" loading="lazy" decoding="async" alt="The HAAR website: a surfer walking out of grey water under the words Built for the cold."><a class="pop-hit" href="work/img/flat-haar.jpg" data-pop="pop-haar" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
+          <div class="art has-pop"><img src="work/img/reel-haar-1000.jpg" srcset="work/img/reel-haar-720.jpg 720w, work/img/reel-haar-1000.jpg 1000w" sizes="(max-width:900px) 78vw, 420px" width="1000" height="1250" loading="lazy" decoding="async" alt="The HAAR website: a surfer walking out of grey water under the words Built for the cold."><a class="pop-hit" href="work/img/flat-haar.jpg" data-pop="pop-haar" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
           <figcaption class="cap"><span><b>HAAR</b> · cold-water surf shop</span><small class="bc">A Little Loud brand concept</small><small>Logo family · website</small><small class="lk"><a href="work/haar.html">See the whole brand</a><a href="work/img/flat-haar.jpg" data-pop="pop-haar" aria-haspopup="dialog">See the design</a><a href="demo/haar/">Click round the website</a></small></figcaption>
         </figure>
         <figure class="look bcard">
-          <div class="art has-pop"><img class="tall" src="work/img/lowtide-wall-sm.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="The Low Tide poster in a black frame on a sunny white wall, with climbing vines above"><a class="pop-hit" href="work/img/flat-lowtide.jpg" data-pop="pop-lowtide" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
+          <div class="art has-pop"><img src="work/img/reel-low-tide-1000.jpg" srcset="work/img/reel-low-tide-720.jpg 720w, work/img/reel-low-tide-1000.jpg 1000w" sizes="(max-width:900px) 78vw, 420px" width="1000" height="1250" loading="lazy" decoding="async" alt="The Low Tide poster in a black frame on a sunny white wall, with climbing vines above"><a class="pop-hit" href="work/img/flat-lowtide.jpg" data-pop="pop-lowtide" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
           <figcaption class="cap"><span><b>Low Tide</b> · natural wine bar</span><small class="bc">A Little Loud brand concept</small><small>Logo · menus · website</small><small class="lk"><a href="work/low-tide.html">See the whole brand</a><a href="work/img/flat-lowtide.jpg" data-pop="pop-lowtide" aria-haspopup="dialog">See the design</a><a href="demo/low-tide/">Click round the website</a></small></figcaption>
         </figure>
         <figure class="look bcard">
-          <div class="art has-pop"><img src="work/img/sideb-poster-sm.jpg" width="1000" height="666" loading="lazy" decoding="async" alt="A man at a listening bar counter holding the olive Side B record sleeve next to the turntable"><a class="pop-hit" href="work/img/flat-sideb.jpg" data-pop="pop-sideb" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
+          <div class="art has-pop"><img src="work/img/reel-side-b-1000.jpg" srcset="work/img/reel-side-b-720.jpg 720w, work/img/reel-side-b-1000.jpg 1000w" sizes="(max-width:900px) 78vw, 420px" width="1000" height="1250" loading="lazy" decoding="async" alt="A man at a listening bar counter holding the olive Side B record sleeve next to the turntable"><a class="pop-hit" href="work/img/flat-sideb.jpg" data-pop="pop-sideb" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
           <figcaption class="cap"><span><b>Side B</b> · records and listening bar</span><small class="bc">A Little Loud brand concept</small><small>Logo · record sleeves · posters</small><small class="lk"><a href="work/side-b.html">See the whole brand</a><a href="work/img/flat-sideb.jpg" data-pop="pop-sideb" aria-haspopup="dialog">See the design</a></small></figcaption>
         </figure>
         <figure class="look bcard">
-          <div class="art has-pop"><img src="work/img/nightshift-window-sm.jpg" width="1000" height="666" loading="lazy" decoding="async" alt="A black painted shopfront with the Night Shift moth and name cut in cream vinyl on the window"><a class="pop-hit" href="work/img/flat-nightshift.jpg" data-pop="pop-nightshift" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
+          <div class="art has-pop"><img src="work/img/reel-night-shift-1000.jpg" srcset="work/img/reel-night-shift-720.jpg 720w, work/img/reel-night-shift-1000.jpg 1000w" sizes="(max-width:900px) 78vw, 420px" width="1000" height="1250" loading="lazy" decoding="async" alt="A black painted shopfront with the Night Shift moth and name cut in cream vinyl on the window"><a class="pop-hit" href="work/img/flat-nightshift.jpg" data-pop="pop-nightshift" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
           <figcaption class="cap"><span><b>Night Shift</b> · tattoo studio</span><small class="bc">A Little Loud brand concept</small><small>Logo · window sign · aftercare cards</small><small class="lk"><a href="work/night-shift.html">See the whole brand</a><a href="work/img/flat-nightshift.jpg" data-pop="pop-nightshift" aria-haspopup="dialog">See the design</a></small></figcaption>
         </figure>
         <figure class="look bcard">
-          <div class="art has-pop"><img src="work/img/rerun-tote-sm.jpg" width="1000" height="666" loading="lazy" decoding="async" alt="Someone in ripped jeans holding a canvas tote printed with the lime Rerun letters"><a class="pop-hit" href="work/img/flat-rerun.jpg" data-pop="pop-rerun" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
+          <div class="art has-pop"><img src="work/img/reel-rerun-1000.jpg" srcset="work/img/reel-rerun-720.jpg 720w, work/img/reel-rerun-1000.jpg 1000w" sizes="(max-width:900px) 78vw, 420px" width="1000" height="1250" loading="lazy" decoding="async" alt="Someone in ripped jeans holding a canvas tote printed with the lime Rerun letters"><a class="pop-hit" href="work/img/flat-rerun.jpg" data-pop="pop-rerun" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
           <figcaption class="cap"><span><b>Rerun</b> · vintage and reworked</span><small class="bc">A Little Loud brand concept</small><small>Logo · tissue wrap · swing tags</small><small class="lk"><a href="work/rerun.html">See the whole brand</a><a href="work/img/flat-rerun.jpg" data-pop="pop-rerun" aria-haspopup="dialog">See the design</a></small></figcaption>
         </figure>
         <figure class="look bcard">
-          <div class="art has-pop"><img class="tall" src="work/img/still-studio-sm.jpg" width="666" height="943" loading="lazy" decoding="async" alt="A round tomato red Still sign on the wall of a reformer pilates studio, above someone stretching on a reformer"><a class="pop-hit" href="work/img/flat-still.jpg" data-pop="pop-still" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
+          <div class="art has-pop"><img src="work/img/reel-still-1000.jpg" srcset="work/img/reel-still-720.jpg 720w, work/img/reel-still-1000.jpg 1000w" sizes="(max-width:900px) 78vw, 420px" width="1000" height="1250" loading="lazy" decoding="async" alt="A round tomato red Still sign on the wall of a reformer pilates studio, above someone stretching on a reformer"><a class="pop-hit" href="work/img/flat-still.jpg" data-pop="pop-still" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
           <figcaption class="cap"><span><b>Still</b> · pilates studio</span><small class="bc">A Little Loud brand concept</small><small>Logo · studio signs · booking site</small><small class="lk"><a href="work/still.html">See the whole brand</a><a href="work/img/flat-still.jpg" data-pop="pop-still" aria-haspopup="dialog">See the design</a></small></figcaption>
         </figure>
         <figure class="look bcard">
-          <div class="art has-pop"><img src="work/img/groundfloor-bag-sm.jpg" width="1000" height="666" loading="lazy" decoding="async" alt="A kraft paper coffee bag on a white table with the Ground Floor Roasters label on the front"><a class="pop-hit" href="work/img/flat-groundfloor.jpg" data-pop="pop-groundfloor" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
+          <div class="art has-pop"><img src="work/img/reel-ground-floor-1000.jpg" srcset="work/img/reel-ground-floor-720.jpg 720w, work/img/reel-ground-floor-1000.jpg 1000w" sizes="(max-width:900px) 78vw, 420px" width="1000" height="1250" loading="lazy" decoding="async" alt="A kraft paper coffee bag on a white table with the Ground Floor Roasters label on the front"><a class="pop-hit" href="work/img/flat-groundfloor.jpg" data-pop="pop-groundfloor" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
           <figcaption class="cap"><span><b>Ground Floor Roasters</b> · coffee</span><small class="bc">A Little Loud brand concept</small><small>Logo · bag labels · online shop</small><small class="lk"><a href="work/ground-floor.html">See the whole brand</a><a href="work/img/flat-groundfloor.jpg" data-pop="pop-groundfloor" aria-haspopup="dialog">See the design</a></small></figcaption>
         </figure>
         <figure class="look bcard bnext">
@@ -1592,5 +1630,7 @@ b.addEventListener('click',function(){var open=w.classList.toggle('fold')===fals
   addEventListener('resize',function(){ if(innerWidth<=900) shut(false); });
 })();
 </script>
+<script src="/lenis.min.js" defer></script>
+<script src="/motion.js" defer></script>
 </body>
 </html>
