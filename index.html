@@ -800,6 +800,66 @@ dialog.pop{box-shadow:none}
 .look.bcard .art::before,.ll-cl::before{content:"A Little Loud brand concept \00B7  mock-up";position:absolute;left:8px;top:8px;z-index:3;max-width:calc(100% - 16px);box-sizing:border-box;font:500 9px/1.35 "DM Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#141414;background:#FBF7EF;border:1.5px solid #141414;border-radius:3px;padding:4px 6px 3px;pointer-events:none;text-align:left}
 .ll-cl-s{position:relative}
 </style>
+<style id="tp">
+/* --- Two Pixels pass: sound-bar hover, concepts tile, clock, quick enquiry --- */
+/* 1. sound-bar hover: quiet things get loud. The orange button is already loud, so it keeps its lift. */
+.sb{position:relative;overflow:hidden;isolation:isolate}
+.sb>*:not(.sb-g){position:relative;z-index:1}
+.sb-g{position:absolute;inset:0;display:flex;z-index:0;pointer-events:none;border-radius:inherit}
+.sb-g i{display:block;flex:1 1 auto;background:var(--loud);opacity:0;transform:scaleY(.12);transform-origin:50% 100%;transition:opacity .09s linear,transform .13s cubic-bezier(.2,.9,.3,1)}
+.sb-g i.on{opacity:1;transform:scaleY(1)}
+.sb.lit{background:var(--loud)!important;color:#141414!important}
+.sb.lit .vh{color:inherit}
+@media (prefers-reduced-motion:reduce){.sb-g{display:none}}
+
+/* 2. "Look closer" cue under the hero */
+.closer{margin:22px 0 0;font:700 15px/1.3 inherit}
+.closer a{color:var(--soft);text-decoration:none;border-bottom:2px solid var(--loud);padding-bottom:2px}
+.closer a:hover{color:var(--ink)}
+.closer span{display:inline-block;margin-left:6px;animation:cnudge 2.4s ease-in-out infinite}
+@keyframes cnudge{0%,70%,100%{transform:translateY(0)}82%{transform:translateY(4px)}}
+@media (prefers-reduced-motion:reduce){.closer span{animation:none}}
+
+/* 3. service tags on the real case studies */
+.ftags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.ftags li{font:700 12px/1 inherit;letter-spacing:.04em;text-transform:uppercase;padding:7px 11px 6px;border:2px solid var(--line);border-radius:999px;color:var(--soft);background:var(--card)}
+
+/* 4. the open slot at the end of the brand concepts */
+.bnext .art{display:grid;place-items:center;border:3px dashed #8A8178;background:rgba(243,236,223,.04);text-align:center;padding:20px}
+.bnext .art::before{content:none}
+.bnext .bn-in{display:grid;gap:10px;justify-items:center}
+.bnext .bn-q{font:800 clamp(20px,2.2vw,26px)/1.1 inherit;color:#F3ECDF;margin:0}
+.bnext .bn-p{font-size:14px;color:#C9C0B2;margin:0;max-width:22ch}
+.bnext .bn-go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:3px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;box-shadow:4px 4px 0 var(--line)}
+.look.bnext .art svg{display:block;width:44px;height:44px;flex:none}
+.look.bnext .art{aspect-ratio:3/2}
+.bnext svg g{stroke:#F3ECDF}
+.sb-t{position:relative;z-index:1}
+
+/* 5. the studio clock */
+.clock{display:none;align-items:center;gap:7px;margin-right:4px;font:500 12px/1 "DM Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);white-space:nowrap}
+.clock b{font-weight:500;color:var(--ink)}
+.clock i{width:7px;height:7px;border-radius:50%;background:var(--green);animation:cpulse 2.6s ease-in-out infinite}
+.clock.off i{background:var(--soft);animation:none}
+@keyframes cpulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media (min-width:1080px){.clock{display:inline-flex}}
+@media (prefers-reduced-motion:reduce){.clock i{animation:none}}
+
+/* 6. the 30 second enquiry */
+.quick{padding-top:0}
+.quick .qbox{border:3px solid var(--line);border-radius:14px;background:var(--card);box-shadow:8px 8px 0 var(--line);padding:clamp(22px,3.4vw,38px)}
+.quick h2{margin:0 0 4px}
+.quick .qnote{margin:0 0 22px;color:var(--soft);font-size:16px}
+.qlib{margin:0;font:700 clamp(19px,2.5vw,30px)/1.75 inherit;color:var(--ink)}
+.qlib .blank,.qlib select{font:inherit;color:var(--loud);background:transparent;border:0;border-bottom:3px solid var(--line);padding:0 2px 2px;margin:0 2px;min-width:7ch;max-width:100%}
+.qlib .blank::placeholder{color:var(--soft);opacity:.75;font-weight:700}
+.qlib .blank:focus,.qlib select:focus{outline:3px solid var(--loud);outline-offset:3px;border-radius:2px}
+.qlib select{appearance:none;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,var(--line) 50%),linear-gradient(135deg,var(--line) 50%,transparent 50%);background-position:calc(100% - 9px) calc(50% + 1px),calc(100% - 4px) calc(50% + 1px);background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:22px}
+.qlib select option{color:var(--ink);background:var(--card);font-size:16px}
+.qfoot{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:26px}
+.qfoot .qsmall{margin:0;font-size:14px;color:var(--soft)}
+@media (max-width:640px){.qlib{line-height:2.1}.qlib .blank,.qlib select{min-width:6ch}}
+</style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to the content</a>
@@ -815,6 +875,7 @@ dialog.pop{box-shadow:none}
       <a href="#work">Work</a>
       <a href="#prices">Prices</a>
       <a href="#about">About</a>
+      <p class="clock" id="clock" hidden><i aria-hidden="true"></i><span>Gateshead <b id="clock-t">--:--</b></span></p>
       <a class="btn loud" href="#contact">Start a project</a>
       <button class="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
     </nav>
@@ -840,7 +901,8 @@ dialog.pop{box-shadow:none}
       <h1 id="h-hero" class="big">Small business.<br>Big noise.</h1></div>
       <div>
         <p class="lede">I'm Stevie. Logos, websites, socials and photo days for independents... so the outside finally looks as good as what you do inside. One person, start to finish.</p>
-        <div class="ctas"><a class="btn loud" href="#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+        <div class="ctas"><a class="btn loud" href="#contact">Start a project</a><a class="btn sb" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+        <p class="closer"><a href="#concept">Look closer... seven brands I designed from scratch<span aria-hidden="true">&darr;</span></a></p>
       </div>
     </div>
   </div>
@@ -897,6 +959,7 @@ dialog.pop{box-shadow:none}
     <article class="feat">
       <a class="fimg gg" href="work/gather-and-give.html" style="background:#1E4632 url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cg fill='%23E0B054' fill-opacity='.28'%3E%3Cpath d='M26 14l2.2 6.8 6.8 2.2-6.8 2.2L26 32l-2.2-6.8-6.8-2.2 6.8-2.2z'/%3E%3Cpath d='M104 58l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5z'/%3E%3Cpath d='M54 108l1.8 5.4 5.4 1.8-5.4 1.8L54 122.4l-1.8-5.4-5.4-1.8 5.4-1.8z'/%3E%3Ccircle cx='128' cy='126' r='1.8'/%3E%3Ccircle cx='76' cy='34' r='1.4'/%3E%3Ccircle cx='12' cy='84' r='1.2'/%3E%3C/g%3E%3C/svg%3E&quot;) 0 0/170px 170px" tabindex="-1" aria-hidden="true"><span class="stage"><img class="p1" src="work/img/gg-no-profit-sm.jpg" width="540" height="675" loading="lazy" decoding="async" alt=""><img class="lap" src="work/img/gg-site-desktop-sm.jpg" srcset="work/img/gg-site-desktop-sm.jpg 800w, work/img/gg-site-desktop.jpg 1600w" sizes="(max-width:860px) 80vw, 420px" width="1600" height="1000" loading="lazy" decoding="async" alt="The Gather and Give website on a laptop"><img class="ph" src="work/img/gg-site-phone-sm.jpg" width="300" height="649" loading="lazy" decoding="async" alt=""><img class="p2" src="work/img/gg-little-sprout-sm.jpg" width="540" height="675" loading="lazy" decoding="async" alt=""></span></a>
       <div class="ftxt">
+        <ul class="ftags"><li>Branding</li><li>Website</li><li>Socials</li></ul>
         <p class="fk">Christmas community group · Tyne and Wear</p>
         <h3>Gather &amp; Give</h3>
         <p>Making sure local people who are struggling still get a proper Christmas dinner. I designed the brand, the posts, the website and the system that matches donors with households... and sends every email on its own.</p>
@@ -908,6 +971,7 @@ dialog.pop{box-shadow:none}
     <article class="feat flip">
       <a class="fimg cfx" href="work/clear-fitness.html" tabindex="-1" aria-hidden="true"><span class="stage"><img class="p1" src="work/img/cf-post-rules-sm.jpg" width="540" height="675" loading="lazy" decoding="async" alt=""><img class="lap" src="work/img/cf-site-desktop-sm.jpg" srcset="work/img/cf-site-desktop-sm.jpg 800w, work/img/cf-site-desktop.jpg 1600w" sizes="(max-width:860px) 80vw, 420px" width="1600" height="1000" loading="lazy" decoding="async" alt="The Clear Fitness website on a laptop"><img class="ph" src="work/img/cf-site-phone-sm.jpg" width="300" height="649" loading="lazy" decoding="async" alt=""><img class="p2" src="work/img/cf-logo-tall-sm.jpg" width="540" height="675" loading="lazy" decoding="async" alt=""></span></a>
       <div class="ftxt">
+        <ul class="ftags"><li>Website</li><li>Socials</li><li>Photo day</li></ul>
         <p class="fk">Personal training gym · Newcastle</p>
         <h3>Clear Fitness</h3>
         <p>A gym that's been going since 2015, run by one coach. A new website that explains how the sessions work, and weekly posts created from real photos of real people training... nothing staged, nothing cheesy, and nothing for Jordan to think about.</p>
@@ -953,6 +1017,17 @@ dialog.pop{box-shadow:none}
         <figure class="look bcard">
           <div class="art has-pop"><img src="work/img/sideb-poster-sm.jpg" width="1000" height="666" loading="lazy" decoding="async" alt="A man at a listening bar counter holding the olive Side B record sleeve next to the turntable"><a class="pop-hit" href="work/img/flat-sideb.jpg" data-pop="pop-sideb" tabindex="-1" aria-hidden="true"><span>See the design</span></a></div>
           <figcaption class="cap"><span><b>Side B</b> · records and listening bar</span><small class="bc">A Little Loud brand concept · mock-up</small><small>Logo · record sleeves · posters</small><small class="lk"><a href="work/img/flat-sideb.jpg" data-pop="pop-sideb" aria-haspopup="dialog">See the design</a></small></figcaption>
+        </figure>
+        <figure class="look bcard bnext">
+          <div class="art">
+            <div class="bn-in">
+              <svg viewBox="0 0 220 220" aria-hidden="true" focusable="false"><g fill="none" stroke="var(--line)" stroke-width="13" stroke-linecap="round"><path d="M86 71.3A18 18 0 0 1 86 96.7"/><path d="M110 56A40 40 0 0 1 110 112"/><path d="M134 41A62 62 0 0 1 134 127"/><path d="M158 26A84 84 0 0 1 158 142"/></g><circle cx="52" cy="84" r="13" fill="var(--loud)"/></svg>
+              <p class="bn-q">Your brand next?</p>
+              <p class="bn-p">These were practice. Yours would be the real thing.</p>
+              <a class="bn-go sb" href="#contact">Start a project</a>
+            </div>
+          </div>
+          <figcaption class="cap"><span><b>Yours</b> · whatever you do</span><small>Logo · website · socials · photo day</small></figcaption>
         </figure>
     </div>
   </div>
@@ -1109,6 +1184,32 @@ dialog.pop{box-shadow:none}
       <details><summary>How long does it take?</summary><p>I start as soon as I've got your words, photos and logo, and you see it as it comes along. If there's a date you need it by, Express puts you at the front of the queue with a finish date in writing.</p></details>
       <details><summary>What do you need from me?</summary><p>Your words (I'll help you shape them), your best photos, any logo files you've got... and your answers to some questions about the business, so it looks and sounds like you. No decent photos? That's what a Photo Day's for.</p></details>
       <details><summary>Where do you work?</summary><p>I'm based in Gateshead and work with independents in Newcastle, Sunderland, Durham and across the North East... and all over the UK. Brands, websites and socials happen over video calls and email... Photo Days are in person... travel's included within 10 miles of Gateshead and added beyond that.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band quick" aria-labelledby="h-quick">
+  <div class="wrap">
+    <div class="qbox">
+      <h2 id="h-quick" class="h2">The 30 second version</h2>
+      <p class="qnote">Fill in the gaps... that's all I need to get back to you.</p>
+      <form class="qf" action="https://docs.google.com/forms/d/e/1FAIpQLSdK2N4W6QnDfvGuUyK9uJHED1NI1tUB6j272tFsdwVsqzuV2w/formResponse" method="post" target="_blank">
+        <p class="qlib">Hi, I'm
+          <input class="blank" name="entry.42158495" size="10" placeholder="your name" autocomplete="name" aria-label="Your name" required>from
+          <input class="blank" name="entry.1390155603" size="13" placeholder="your business" autocomplete="organization" aria-label="Your business name">. I'm after
+          <select name="entry.442905946" aria-label="What you are after">
+            <option>A website</option><option>Logo and branding</option><option>An online shop</option><option>Social media</option><option>A photo day</option><option>Not sure yet</option>
+          </select>and I'd like to get going
+          <select name="entry.745507750" aria-label="When you want to start">
+            <option>As soon as possible</option><option>In the next month or two</option><option>Just planning ahead</option>
+          </select>. Give us a shout on
+          <input class="blank" name="entry.569820088" type="email" size="15" placeholder="you@yours.co.uk" autocomplete="email" inputmode="email" aria-label="Your email" required>.</p>
+        <div class="hp" aria-hidden="true"><label for="q-web">Leave this empty</label><input id="q-web" name="website" tabindex="-1" autocomplete="off"></div>
+        <div class="qfoot">
+          <button class="btn loud" type="submit">Send it</button>
+          <p class="qsmall">It comes straight to me and I'll answer it myself. Got more to say? <a href="#contact">There's a longer form just below</a>.</p>
+        </div>
+      </form>
     </div>
   </div>
 </section>
@@ -1416,5 +1517,57 @@ dialog.pop{box-shadow:none}
 (function(){var w=document.querySelector('.xtras'),b=w&&w.querySelector('.xmore');if(!w||!b)return;
 w.classList.add('fold');b.hidden=false;
 b.addEventListener('click',function(){var open=w.classList.toggle('fold')===false;b.setAttribute('aria-expanded',open?'true':'false');b.textContent=open?'Show fewer':'See 6 more extras';});})();
-</script></body>
+</script>
+<script id="tpjs">
+/* --- Two Pixels pass: sound-bar hover + studio clock --- */
+(function(){
+  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=(Math.random()*(i+1))|0,t=a[i];a[i]=a[j];a[j]=t}return a}
+  function setup(b){
+    if(b.dataset.sb) return; b.dataset.sb=1;
+    if(getComputedStyle(b).position==='static') b.style.position='relative';
+    [].slice.call(b.childNodes).forEach(function(n){
+      if(n.nodeType===3 && n.textContent.trim()){
+        var w=document.createElement('span'); w.className='sb-t'; w.textContent=n.textContent;
+        b.replaceChild(w,n);
+      }
+    });
+    var g=document.createElement('span'); g.className='sb-g'; g.setAttribute('aria-hidden','true');
+    b.insertBefore(g,b.firstChild);
+    var token=0;
+    function off(){ token++; b.classList.remove('lit'); g.textContent=''; }
+    function on(){
+      if(RM){ b.classList.add('lit'); return; }
+      var my=++token, w=b.offsetWidth;
+      var n=Math.max(6,Math.min(40,Math.round(w/14)));
+      g.textContent='';
+      var cells=[],i;
+      for(i=0;i<n;i++){ var c=document.createElement('i'); g.appendChild(c); cells.push(c); }
+      var D=200, order=shuffle(cells.slice()), step=D/order.length;
+      order.forEach(function(c,i){ setTimeout(function(){ if(my===token) c.classList.add('on'); }, i*step); });
+      setTimeout(function(){
+        if(my!==token) return;
+        b.classList.add('lit');
+        shuffle(order).forEach(function(c,i){ setTimeout(function(){ if(my===token) c.classList.remove('on'); }, i*step); });
+      }, D+30);
+    }
+    b.addEventListener('mouseenter',on); b.addEventListener('focus',on);
+    b.addEventListener('mouseleave',off); b.addEventListener('blur',off);
+  }
+  function init(){ document.querySelectorAll('.sb').forEach(setup); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+(function(){
+  var box=document.getElementById('clock'), out=document.getElementById('clock-t');
+  if(!box||!out) return;
+  function tick(){
+    try{
+      out.textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date());
+      box.hidden=false;
+    }catch(e){ box.hidden=true; }
+  }
+  tick(); setInterval(tick,15000);
+})();
+</script>
+</body>
 </html>
