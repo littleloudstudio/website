@@ -321,6 +321,117 @@ dialog.pop{box-shadow:none}
 .cs-live a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--loud);text-decoration-thickness:3px;text-underline-offset:5px}
 @media(max-width:700px){.cs-pages{grid-template-columns:minmax(0,1fr);gap:18px}}
 </style>
+<style id="tp">
+/* --- Two Pixels pass: sound-bar hover, concepts tile, clock, quick enquiry --- */
+/* 1. sound-bar hover: quiet things get loud. The orange button is already loud, so it keeps its lift. */
+.sb{position:relative;overflow:hidden;isolation:isolate}
+.sb>*:not(.sb-g){position:relative;z-index:1}
+.sb-g{position:absolute;inset:0;display:flex;z-index:0;pointer-events:none;border-radius:inherit}
+.sb-g i{display:block;flex:1 1 auto;background:var(--loud);opacity:0;transform:scaleY(.12);transform-origin:50% 100%;transition:opacity .09s linear,transform .13s cubic-bezier(.2,.9,.3,1)}
+.sb-g i.on{opacity:1;transform:scaleY(1)}
+.sb.lit{background:var(--loud)!important;color:#141414!important}
+.sb.lit .vh{color:inherit}
+@media (prefers-reduced-motion:reduce){.sb-g{display:none}}
+
+/* 2. "Look closer" cue under the hero */
+.closer{margin:22px 0 0;font:700 15px/1.3 inherit}
+.closer a{color:var(--soft);text-decoration:none;border-bottom:2px solid var(--loud);padding-bottom:2px}
+.closer a:hover{color:var(--ink)}
+.closer span{display:inline-block;margin-left:6px;animation:cnudge 2.4s ease-in-out infinite}
+@keyframes cnudge{0%,70%,100%{transform:translateY(0)}82%{transform:translateY(4px)}}
+@media (prefers-reduced-motion:reduce){.closer span{animation:none}}
+
+/* 3. service tags on the real case studies */
+.ftags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.ftags li{font:700 12px/1 inherit;letter-spacing:.04em;text-transform:uppercase;padding:7px 11px 6px;border:2px solid var(--line);border-radius:999px;color:var(--soft);background:var(--card)}
+
+/* 4. the open slot at the end of the brand concepts */
+.bnext .art{display:grid;place-items:center;border:3px dashed #8A8178;background:rgba(243,236,223,.04);text-align:center;padding:20px}
+.bnext .art::before{content:none}
+.bnext .bn-in{display:grid;gap:10px;justify-items:center}
+.bnext .bn-q{font:800 clamp(20px,2.2vw,26px)/1.1 inherit;color:#F3ECDF;margin:0}
+.bnext .bn-p{font-size:14px;color:#C9C0B2;margin:0;max-width:22ch}
+.bnext .bn-go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:3px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;box-shadow:4px 4px 0 var(--line)}
+.look.bnext .art svg{display:block;width:44px;height:44px;flex:none}
+.look.bnext .art{aspect-ratio:3/2}
+.bnext svg g{stroke:#F3ECDF}
+.sb-t{position:relative;z-index:1}
+
+/* 5. the studio clock */
+.clock{display:none;align-items:center;gap:7px;margin-right:4px;font:500 12px/1 "DM Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);white-space:nowrap}
+.clock b{font-weight:500;color:var(--ink)}
+.clock i{width:7px;height:7px;border-radius:50%;background:var(--green);animation:cpulse 2.6s ease-in-out infinite}
+.clock.off i{background:var(--soft);animation:none}
+@keyframes cpulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media (min-width:1080px){.clock{display:inline-flex}}
+@media (prefers-reduced-motion:reduce){.clock i{animation:none}}
+
+/* 6. the 30 second enquiry */
+.quick{padding-top:0}
+.quick .qbox{border:3px solid var(--line);border-radius:14px;background:var(--card);box-shadow:8px 8px 0 var(--line);padding:clamp(22px,3.4vw,38px)}
+.quick h2{margin:0 0 4px}
+.quick .qnote{margin:0 0 22px;color:var(--soft);font-size:16px}
+.qlib{margin:0;font:700 clamp(19px,2.5vw,30px)/1.75 inherit;color:var(--ink)}
+.qlib .blank,.qlib select{font:inherit;color:var(--loud);background:transparent;border:0;border-bottom:3px solid var(--line);padding:0 2px 2px;margin:0 2px;min-width:7ch;max-width:100%}
+.qlib .blank::placeholder{color:var(--soft);opacity:.75;font-weight:700}
+.qlib .blank:focus,.qlib select:focus{outline:3px solid var(--loud);outline-offset:3px;border-radius:2px}
+.qlib select{appearance:none;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,var(--line) 50%),linear-gradient(135deg,var(--line) 50%,transparent 50%);background-position:calc(100% - 9px) calc(50% + 1px),calc(100% - 4px) calc(50% + 1px);background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:22px}
+.qlib select option{color:var(--ink);background:var(--card);font-size:16px}
+.qfoot{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:26px}
+.qfoot .qsmall{margin:0;font-size:14px;color:var(--soft)}
+@media (max-width:640px){.qlib{line-height:2.1}.qlib .blank,.qlib select{min-width:6ch}}
+</style>
+<style id="mm-css">
+/* ===== v10: the studio menu, four panels that open onto real pages (preview, 14 Dec) ===== */
+.nav{z-index:50}
+.links .mm-t{display:inline-flex;align-items:center;gap:8px;padding:10px 0;border:0;background:none;color:var(--ink);font:500 16px/1.2 "DM Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.links .mm-t::after{content:"";width:7px;height:7px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+.links .mm-t[aria-expanded=true]::after{transform:translateY(2px) rotate(-135deg)}
+.links .mm-t:hover,.links .mm-t[aria-expanded=true]{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--loud);text-underline-offset:6px}
+.links .mm-t:focus-visible{outline:3px solid var(--loud);outline-offset:4px;border-radius:4px}
+@media(min-width:901px) and (max-width:1080px){.links{gap:14px}.links .mm-t,.links>a:not(.btn){font-size:15px}}
+@media(max-width:900px){.links .mm-t{display:none}.mm{display:none!important}}
+.mm{position:absolute;left:0;right:0;top:100%;margin-top:3px;background:var(--bg);border-bottom:3px solid var(--line);padding:30px max(5vw,16px) 0}
+.mm[hidden]{display:none}
+.mm:not([hidden]){animation:mmIn .18s ease-out}
+@keyframes mmIn{from{opacity:0;translate:0 -6px}}
+.mm-in{max-width:1240px;margin-inline:auto;display:grid;gap:28px 44px;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));align-items:start}
+.mm-h{font:500 11px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin:0 0 10px}
+.mm-l{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.mm-l a,.mm-l .soon{display:block;padding:8px 0;text-decoration:none;color:var(--ink)}
+.mm-l b{display:block;font-weight:700;font-size:18px;line-height:1.25}
+.mm-l small{display:block;font-size:14px;line-height:1.4;color:var(--soft);margin-top:3px}
+.mm-l a:hover b,.mm-case:hover b{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--loud);text-underline-offset:5px}
+.mm a:focus-visible{outline:3px solid var(--loud);outline-offset:3px;border-radius:6px}
+.mm-l .soon b{color:var(--soft)}
+.mm-l .soon b::after,.mnav .soon::after{content:"Coming";margin-left:8px;font:500 10px/1 "DM Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:99px;padding:3px 7px 2px;vertical-align:3px;white-space:nowrap}
+.mm-l.two{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+.mm-l.two b{font-size:16px}
+.mm-feat{display:grid;gap:10px;align-content:start;padding:22px 22px 20px;border:3px solid var(--line);border-radius:16px;background:var(--loud);color:#141414;box-shadow:6px 6px 0 var(--line);text-decoration:none;transition:translate .12s,box-shadow .12s}
+.mm-feat .t{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:36px;line-height:.95}
+.mm-feat p{margin:0;font-size:15px;line-height:1.45}
+.mm-feat .p{font-weight:700;font-size:16px}
+.mm-feat .go{font-weight:700}
+.mm-feat:hover{translate:-2px -2px;box-shadow:8px 8px 0 var(--line)}
+.mm-case{display:grid;gap:6px;text-decoration:none;color:var(--ink)}
+.mm-case img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border:3px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:6px}
+.mm-case b{font-size:18px}
+.mm-case small{font-size:14px;line-height:1.4;color:var(--soft)}
+.mm-note p:last-child{margin:0;font-size:16px;line-height:1.5}
+.mm-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin:4px 0 0;padding:15px 0 17px;border-top:3px solid var(--line);font-size:15px;color:var(--soft)}
+.mm-foot b{color:var(--ink)}
+.mm-foot a{color:var(--ink);font-weight:700}
+.mnav .mg{border-bottom:3px solid var(--line)}
+.mnav .mg>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;cursor:pointer;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,8vw,40px);line-height:1}
+.mnav .mg>summary::-webkit-details-marker{display:none}
+.mnav .mg>summary::after{content:"+";font:700 30px/1 "DM Sans",sans-serif;color:var(--loud);transition:rotate .2s}
+.mnav .mg[open]>summary::after{rotate:45deg}
+.mnav .mg>summary:focus-visible{outline:3px solid var(--loud);outline-offset:3px}
+.mnav .mg .msub{border-bottom:0;padding:0 0 16px}
+.mnav .mlinks>a{font-size:clamp(30px,8vw,40px);line-height:1}
+.mnav .soon{padding:9px 0;font-weight:700;font-size:18px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.mm:not([hidden]){animation:none}.links .mm-t::after,.mm-feat,.mnav .mg>summary::after{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -331,24 +442,118 @@ dialog.pop{box-shadow:none}
       <span class="l1">little</span><span class="l2">LOUD</span><span class="l3">STUDIO</span>
     </a>
     <nav class="links" aria-label="Main">
-      <a href="../#services">What I design</a>
-      <a href="../#work">Work</a>
-      <a href="../#prices">Prices</a>
-      <a href="../#about">About</a>
-      <a class="btn loud" href="../#contact">Start a project</a>
+      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-design">What I design</button>
+      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-work">Work</button>
+      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-studio">Studio</button>
+      <a href="/#prices">Prices</a>
+      <p class="clock" id="clock" hidden><i aria-hidden="true"></i><span>Gateshead <b id="clock-t">--:--</b></span></p>
+      <a class="btn loud" href="/#contact">Start a project</a>
       <button class="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
     </nav>
   </div>
-<div class="mnav" id="mnav" hidden>
+
+  <div class="mm" id="mm-design" hidden>
+    <div class="mm-in" style="--c:3">
+      <div>
+        <p class="mm-h">Four services</p>
+        <ul class="mm-l">
+          <li><a href="/logos-and-branding.html"><b>Logos and branding</b><small>So people remember you</small></a></li>
+          <li><a href="/websites-and-online-shops.html"><b>Websites and online shops</b><small>Designed and built, so people can find you and buy</small></a></li>
+          <li><a href="/social-media.html"><b>Social media</b><small>So people keep seeing you</small></a></li>
+          <li><a href="/photo-days.html"><b>Photo days</b><small>So people see the real you</small></a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="mm-h">Ongoing</p>
+        <ul class="mm-l">
+          <li><a href="/social-media.html"><b>Stay Loud</b><small>Your posts, every month</small></a></li>
+          <li><a href="/websites-and-online-shops.html#buy"><b>Care plan</b><small>Hosting, changes and looking after it</small></a></li>
+        </ul>
+        <p class="mm-h" style="margin-top:22px">Extras</p>
+        <ul class="mm-l">
+          <li><a href="/#xmenu"><b>Design check · £50</b><small>Your logo, website, Instagram and Google profile, reviewed</small></a></li>
+          <li><a href="/#prices"><b>All prices</b><small>Every price, fixed and on show</small></a></li>
+        </ul>
+      </div>
+      <a class="mm-feat" href="/#prices">
+        <span class="t">The Full Works</span>
+        <p>Brand, website, socials and photos... all going live on the same day.</p>
+        <p class="p">£695 · first 10 only · then £1,195</p>
+        <span class="go">What's in it <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <p class="mm-foot"><b>You'll talk to Stevie.</b><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></p>
+    </div>
+  </div>
+
+  <div class="mm" id="mm-work" hidden>
+    <div class="mm-in" style="--c:3">
+      <a class="mm-case" href="/work/gather-and-give.html">
+        <img src="/work/img/gg-site-desktop-sm.jpg" width="800" height="500" loading="lazy" decoding="async" alt="">
+        <b>Gather &amp; Give</b><small>Brand, website and socials for a Christmas community group</small>
+      </a>
+      <a class="mm-case" href="/work/clear-fitness.html">
+        <img src="/work/img/cf-site-desktop-sm.jpg" width="800" height="500" loading="lazy" decoding="async" alt="">
+        <b>Clear Fitness</b><small>Website and weekly posts for a Newcastle gym</small>
+      </a>
+      <div>
+        <p class="mm-h">Brand concepts</p>
+        <ul class="mm-l two">
+          <li><a href="/work/haar.html"><b>HAAR</b></a></li>
+          <li><a href="/demo/low-tide/"><b>Low Tide</b></a></li>
+          <li><a href="/#concept"><b>Ground Floor</b></a></li>
+          <li><a href="/#concept"><b>Still</b></a></li>
+          <li><a href="/#concept"><b>Rerun</b></a></li>
+          <li><a href="/#concept"><b>Night Shift</b></a></li>
+          <li><a href="/#concept"><b>Side B</b></a></li>
+        </ul>
+        <ul class="mm-l" style="margin-top:10px">
+          <li><a href="/#work"><b>All the work <span aria-hidden="true">&rarr;</span></b></a></li>
+          <li><a href="/#contact"><b>Your brand next? <span aria-hidden="true">&rarr;</span></b></a></li>
+        </ul>
+      </div>
+      <p class="mm-foot"><b>You'll talk to Stevie.</b><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></p>
+    </div>
+  </div>
+
+  <div class="mm" id="mm-studio" hidden>
+    <div class="mm-in" style="--c:3">
+      <div>
+        <p class="mm-h">The studio</p>
+        <ul class="mm-l">
+          <li><a href="/#about"><b>About Stevie</b><small>Who you'll be talking to</small></a></li>
+          <li><a href="/websites-and-online-shops.html#stages"><b>How I work</b><small>Six stages, from first chat to launch</small></a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="mm-h">Before you start</p>
+        <ul class="mm-l">
+          <li><a href="/#faq"><b>Questions</b><small>The ones everyone asks</small></a></li>
+          <li><a href="/#contact"><b>Contact</b><small>Email, a free chat or the 30 second form</small></a></li>
+        </ul>
+      </div>
+      <div class="mm-note">
+        <p class="mm-h">Designed in the North East</p>
+        <p>One person, start to finish. Based in Gateshead, working with independents all over the UK.</p>
+      </div>
+      <p class="mm-foot"><b>You'll talk to Stevie.</b><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></p>
+    </div>
+  </div>
+
+  <div class="mnav" id="mnav" hidden>
     <nav class="mlinks" aria-label="Menu">
-      <a href="../#work">Work</a>
-      <a href="../#services">What I design</a>
-      <div class="msub"><a href="../logos-and-branding.html">Logos &amp; branding</a><a href="../websites-and-online-shops.html">Websites &amp; online shops</a><a href="../social-media.html">Social media</a><a href="../photo-days.html">Photo days</a></div>
-      <a href="../#prices">Prices</a>
-      <a href="../#about">About</a>
+      <details class="mg"><summary>What I design</summary><div class="msub">
+        <a href="/logos-and-branding.html">Logos &amp; branding</a><a href="/websites-and-online-shops.html">Websites &amp; online shops</a><a href="/social-media.html">Social media</a><a href="/photo-days.html">Photo days</a><a href="/#prices">The Full Works</a><a href="/social-media.html">Stay Loud</a><a href="/websites-and-online-shops.html#buy">Care plan</a><a href="/#xmenu">Design check</a>
+      </div></details>
+      <details class="mg"><summary>Work</summary><div class="msub">
+        <a href="/work/gather-and-give.html">Gather &amp; Give</a><a href="/work/clear-fitness.html">Clear Fitness</a><a href="/work/haar.html">HAAR, a concept</a><a href="/demo/low-tide/">Low Tide, a concept</a><a href="/#concept">All the concepts</a>
+      </div></details>
+      <details class="mg"><summary>Studio</summary><div class="msub">
+        <a href="/#about">About Stevie</a><a href="/websites-and-online-shops.html#stages">How I work</a><a href="/#faq">Questions</a><a href="/#contact">Contact</a>
+      </div></details>
+      <a href="/#prices">Prices</a>
     </nav>
-    <div class="mcta"><a class="btn loud" href="../#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
-    <p class="mfoot"><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a> · <a href="https://www.instagram.com/littleloud.studio/">Instagram</a> · <a href="https://www.facebook.com/littleloudstudio">Facebook</a></p>
+    <div class="mcta"><a class="btn loud" href="/#contact">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
+    <p class="mfoot">You'll talk to Stevie · <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a> · <a href="https://www.instagram.com/littleloud.studio/">Instagram</a> · <a href="https://www.facebook.com/littleloudstudio">Facebook</a></p>
   </div>
 </header>
 <main id="main">
@@ -561,6 +766,93 @@ dialog.pop{box-shadow:none}
   });
   addEventListener('resize',function(){if(!m.hidden)place()});
   var mq=matchMedia('(min-width:901px)');(mq.addEventListener?mq.addEventListener('change',function(e){if(e.matches)close(false)}):0);
+})();
+</script>
+<script id="tpjs">
+/* --- Two Pixels pass: sound-bar hover + studio clock --- */
+(function(){
+  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=(Math.random()*(i+1))|0,t=a[i];a[i]=a[j];a[j]=t}return a}
+  function setup(b){
+    if(b.dataset.sb) return; b.dataset.sb=1;
+    if(getComputedStyle(b).position==='static') b.style.position='relative';
+    [].slice.call(b.childNodes).forEach(function(n){
+      if(n.nodeType===3 && n.textContent.trim()){
+        var w=document.createElement('span'); w.className='sb-t'; w.textContent=n.textContent;
+        b.replaceChild(w,n);
+      }
+    });
+    var g=document.createElement('span'); g.className='sb-g'; g.setAttribute('aria-hidden','true');
+    b.insertBefore(g,b.firstChild);
+    var token=0;
+    function off(){ token++; b.classList.remove('lit'); g.textContent=''; }
+    function on(){
+      if(RM){ b.classList.add('lit'); return; }
+      var my=++token, w=b.offsetWidth;
+      var n=Math.max(6,Math.min(40,Math.round(w/14)));
+      g.textContent='';
+      var cells=[],i;
+      for(i=0;i<n;i++){ var c=document.createElement('i'); g.appendChild(c); cells.push(c); }
+      var D=200, order=shuffle(cells.slice()), step=D/order.length;
+      order.forEach(function(c,i){ setTimeout(function(){ if(my===token) c.classList.add('on'); }, i*step); });
+      setTimeout(function(){
+        if(my!==token) return;
+        b.classList.add('lit');
+        shuffle(order).forEach(function(c,i){ setTimeout(function(){ if(my===token) c.classList.remove('on'); }, i*step); });
+      }, D+30);
+    }
+    b.addEventListener('mouseenter',on); b.addEventListener('focus',on);
+    b.addEventListener('mouseleave',off); b.addEventListener('blur',off);
+  }
+  function init(){ document.querySelectorAll('.sb').forEach(setup); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+(function(){
+  var box=document.getElementById('clock'), out=document.getElementById('clock-t');
+  if(!box||!out) return;
+  function tick(){
+    try{
+      out.textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date());
+      box.hidden=false;
+    }catch(e){ box.hidden=true; }
+  }
+  tick(); setInterval(tick,15000);
+})();
+</script>
+<script id="mm-js">
+/* --- the studio menu: one panel open at a time; click, hover (mouse only), Escape and click-away all work --- */
+(function(){
+  var d=document,nav=d.querySelector('.nav'),ts=[].slice.call(d.querySelectorAll('.mm-t'));
+  if(!nav||!ts.length) return;
+  var fine=matchMedia('(hover: hover) and (pointer: fine)').matches,cur=null,tm=0;
+  function pan(t){return d.getElementById(t.getAttribute('aria-controls'))}
+  function shut(back){
+    if(!cur) return;
+    var t=cur; cur=null;
+    t.setAttribute('aria-expanded','false'); pan(t).hidden=true;
+    if(back) t.focus();
+  }
+  function show(t){
+    if(cur===t) return;
+    shut(false); cur=t;
+    t.setAttribute('aria-expanded','true'); pan(t).hidden=false;
+  }
+  ts.forEach(function(t){
+    t.addEventListener('click',function(){ clearTimeout(tm); if(cur===t) shut(false); else show(t); });
+    if(fine) t.addEventListener('mouseenter',function(){ clearTimeout(tm); tm=setTimeout(function(){show(t)},90); });
+  });
+  if(fine){
+    [].slice.call(nav.querySelectorAll('.links > a, .links > .clock')).forEach(function(a){
+      a.addEventListener('mouseenter',function(){ clearTimeout(tm); tm=setTimeout(function(){shut(false)},120); });
+    });
+    nav.addEventListener('mouseenter',function(){ clearTimeout(tm); });
+    nav.addEventListener('mouseleave',function(){ clearTimeout(tm); tm=setTimeout(function(){shut(false)},260); });
+  }
+  d.addEventListener('keydown',function(e){ if(e.key==='Escape' && cur) shut(true); });
+  d.addEventListener('click',function(e){ if(cur && !e.target.closest('.mm, .mm-t')) shut(false); });
+  nav.addEventListener('click',function(e){ if(cur && e.target.closest('.mm a')) shut(false); });
+  nav.addEventListener('focusout',function(e){ if(cur && e.relatedTarget && !nav.contains(e.relatedTarget)) shut(false); });
+  addEventListener('resize',function(){ if(innerWidth<=900) shut(false); });
 })();
 </script>
 </body>
