@@ -357,9 +357,16 @@ main section.band.cs-hero{padding-bottom:40px}
 .rail.grid .unit.tolet{padding-bottom:112px}
 @media (max-width:699px){.rail.grid .unit.tolet{padding-bottom:138px}}
 @media (min-width:800px){main .pghead .wrap.has-draw{grid-template-columns:minmax(0,1fr) 250px}}
-.win img[src*="gather-and-give-b"]{object-fit:contain;background:#1E4632}
-.win img[src*="clear-fitness-b"]{object-fit:contain;background:#111111}
+.win img[src*="gather-and-give-b"]{object-fit:contain;background:#F6ECD7}
+.win img[src*="clear-fitness-b"]{object-position:50% 100%}
 main table.ptable.cmp td:first-child{background:#ffffff!important;color:#000000!important;font-weight:800}
 .llx .x-logo svg{margin-right:-2px}
 @media (max-width:699px){.rail.grid .unit:nth-child(2n+1) .win{aspect-ratio:4/4.9}.rail.grid .unit:nth-child(2n) .win{aspect-ratio:4/5.6}}
 .win img[src*="reel-haar"]{object-position:0 50%}
+/* no plaques on the shops: made-up brands say so in the small print under the shop */
+.riser{min-height:34px}
+.unit figcaption .cpt{margin:0 0 2px!important;font-size:14px;font-weight:700;line-height:1.3}
+.unit figcaption{min-height:132px}
+.rail.four .unit figcaption{min-height:118px}
+.rail.grid .unit.tolet{padding-bottom:132px}
+@media (max-width:699px){.riser{min-height:26px}.unit figcaption{min-height:158px}.rail.grid .unit.tolet{padding-bottom:158px}}
