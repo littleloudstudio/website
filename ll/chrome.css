@@ -2,7 +2,7 @@
 @font-face{font-family:'LL Cond';font-style:normal;font-weight:100 900;font-stretch:64%;font-display:swap;src:url(/fonts/archivo-latin.woff2) format('woff2')}
 @font-face{font-family:'Pacifico';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/pacifico-latin.woff2) format('woff2')}
 
-.llx{--pad:max(24px,5vw,calc(50% - 580px));font-family:Archivo,Arial,sans-serif;font-size:17px;line-height:1.55;font-weight:400;letter-spacing:normal;text-transform:none;text-align:left}
+.llx{--pad:max(24px,5vw,calc(50% - 580px));font-family:Archivo,Arial,sans-serif;font-size:var(--t2);line-height:1.55;font-weight:400;letter-spacing:normal;text-transform:none;text-align:left}
 .llx,.llx *,.llx *::before,.llx *::after{box-sizing:content-box}
 .llx a{color:inherit}
 .llx p{margin:0;max-width:none}
@@ -28,31 +28,31 @@ footer.llx .x-foot nav>div:last-child{grid-column:1/-1;display:flex;flex-wrap:wr
 @supports (animation-timeline: scroll()){.llx .x-prog{animation:llgrow linear both;animation-timeline:scroll(root)}}
 .llx .x-logo{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;line-height:1}
 .llx .x-logo svg{width:50px;height:50px}
-.llx .x-logo .x-l1{font-size:30px}
-.llx .x-logo .x-l2{font-size:38px}
+.llx .x-logo .x-l1{font-size:var(--t4)}
+.llx .x-logo .x-l2{font-size:var(--t5)}
 .llx .x-dn{display:flex;align-items:center;gap:28px;align-self:stretch}
-.llx .x-nb{position:relative;display:flex;align-items:center;gap:7px;height:44px;padding:0;background:none;border:0;font-weight:700;font-size:17px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.llx .x-nb{position:relative;display:flex;align-items:center;gap:7px;height:44px;padding:0;background:none;border:0;font-weight:700;font-size:var(--t2);text-decoration:none;cursor:pointer;white-space:nowrap}
 .llx .x-nb::after{content:'';position:absolute;left:0;right:0;bottom:4px;height:4px;background:#FF4B1F;transform:scaleX(0);transform-origin:left;transition:transform .2s}
 .llx .x-nb:hover::after,.llx .x-nb[aria-expanded="true"]::after{transform:scaleX(1)}
 .llx .x-hang{align-self:flex-start;margin:0;padding:27px 22px 13px;white-space:nowrap}
-.llx .x-clock{font-size:14px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.llx .x-clock{font-size:var(--t1);font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
 .llx .x-pn{display:none;align-items:center;gap:12px;align-self:stretch}
-.llx .x-menubtn{display:flex;align-items:center;gap:8px;height:44px;padding:0 12px;background:#ffffff;color:#000000;border:3px solid #000000;font-weight:800;font-size:15px;cursor:pointer}
+.llx .x-menubtn{display:flex;align-items:center;gap:8px;height:44px;padding:0 12px;background:#ffffff;color:#000000;border:3px solid #000000;font-weight:800;font-size:var(--t1);cursor:pointer}
 .llx .x-panel{position:absolute;top:100%;left:0;right:0;box-sizing:border-box;max-height:calc(100vh - 80px);overflow:auto;background:#ffffff;color:#000000;border-top:3px solid #000000;border-bottom:5px solid #000000;animation:llmenu .22s ease-out}
 .llx.x-veil{position:fixed;left:0;right:0;top:80px;bottom:0;background:rgba(0,0,0,.45);border:0;padding:0;z-index:40}
 .llx .x-cols{display:flex;flex-wrap:wrap;gap:24px 56px;padding:28px var(--pad)}
-.llx .x-mh{font-size:15px;font-weight:800;margin:0 0 8px;color:#B8320F}
+.llx .x-mh{font-size:var(--t1);font-weight:800;margin:0 0 8px;color:#B8320F}
 .llx .x-ml{display:block;padding:7px 0;text-decoration:none;line-height:1.35}
-.llx .x-ml b{display:block;font-size:19px;font-weight:800}
-.llx .x-ml span{font-size:15px}
+.llx .x-ml b{display:block;font-size:var(--t3);font-weight:800}
+.llx .x-ml span{font-size:var(--t1)}
 .llx .x-ml:hover b{text-decoration:underline;text-decoration-color:#FF4B1F;text-decoration-thickness:4px;text-underline-offset:4px}
-.llx .x-mfoot{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;border-top:3px solid #000000;padding:8px var(--pad);font-size:16px;font-weight:600}
-.llx .x-acc{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:60px;padding:0;background:none;border:0;border-bottom:3px solid #000000;font-size:28px;font-weight:900;font-stretch:72%;text-align:left;text-transform:uppercase;text-decoration:none;cursor:pointer}
-.llx .x-acc i{font-style:normal;font-size:30px;color:#B8320F}
+.llx .x-mfoot{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;border-top:3px solid #000000;padding:8px var(--pad);font-size:var(--t2);font-weight:600}
+.llx .x-acc{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:60px;padding:0;background:none;border:0;border-bottom:3px solid #000000;font-size:var(--t4);font-weight:900;font-stretch:72%;text-align:left;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.llx .x-acc i{font-style:normal;font-size:var(--t4);color:#B8320F}
 .llx .x-sub{display:block;padding:11px 4px;font-weight:700;text-decoration:none;border-bottom:1px solid #000000}
 @keyframes llwave{0%,100%{stroke-opacity:.24}50%{stroke-opacity:.07}}
 .llx .x-cta{display:flex;flex-wrap:wrap;gap:4px 14px}
-@media (min-width:1000px) and (max-width:1179px){.llx .x-cta .x-awn{padding:12px 18px 9px;font-size:15px}}
+@media (min-width:1000px) and (max-width:1179px){.llx .x-cta .x-awn{padding:12px 18px 9px;font-size:var(--t1)}}
 .llx .x-foot{display:flex;flex-wrap:wrap;gap:36px 64px;justify-content:space-between}
 .llx .x-foot a.x-fl{display:block;padding:10px 0;text-decoration:none}
 .llx .x-foot a.x-fl:hover{text-decoration:underline;text-decoration-color:#FF4B1F;text-decoration-thickness:3px}
@@ -72,13 +72,13 @@ footer.llx .x-foot nav>div:last-child{grid-column:1/-1;display:flex;flex-wrap:wr
 .llx .x-foot nav>div:last-child{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 26px}
 .llx .x-foot nav>div:last-child p{width:100%;margin:0!important}
 .llx .x-cta{flex-wrap:nowrap;gap:12px}
-.llx .x-cta .x-awn{flex:1 1 0;padding-left:8px;padding-right:8px;white-space:nowrap;font-size:16px}
+.llx .x-cta .x-awn{flex:1 1 0;padding-left:8px;padding-right:8px;white-space:nowrap;font-size:17px}
 .llx .x-foot{gap:28px}
 .llx .x-foot nav{gap:22px 28px!important}}
 @media (max-width:480px){.llx .x-bar{padding:0 14px;gap:8px;height:68px}
 .llx .x-logo{gap:6px}
 .llx .x-logo svg{width:34px;height:34px}
-.llx .x-logo .x-l1{font-size:21px}
+.llx .x-logo .x-l1{font-size:20px}
 .llx .x-logo .x-l2{font-size:27px}
 .llx .x-logo .x-l3{display:none}
 .llx .x-pn{gap:8px}

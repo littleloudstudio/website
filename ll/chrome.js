@@ -3,6 +3,8 @@
   var d = document;
   d.querySelectorAll('[data-until]').forEach(function (e) { if (Date.now() >= Date.parse(e.getAttribute('data-until'))) e.remove(); });
 
+  if (innerWidth < 700) d.querySelectorAll('details.fold').forEach(function (x) { x.open = false; });
+
   var hd = d.querySelector('header.x-hd');
   if (!hd) return;
   var veil = d.querySelector('.x-veil'), menubtn = hd.querySelector('.x-menubtn'), cur = null, last = null;
