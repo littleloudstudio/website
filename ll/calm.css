@@ -357,8 +357,8 @@ main section.band.cs-hero{padding-bottom:40px}
 .rail.grid .unit.tolet{padding-bottom:112px}
 @media (max-width:699px){.rail.grid .unit.tolet{padding-bottom:138px}}
 @media (min-width:800px){main .pghead .wrap.has-draw{grid-template-columns:minmax(0,1fr) 250px}}
-.win img[src*="gather-and-give-b"]{object-fit:contain;background:#F6ECD7}
-.win img[src*="clear-fitness-b"]{object-position:50% 100%}
+.win img[src*="gather-and-give-c"]{object-fit:contain;background:#F6ECD7}
+.win img[src*="clear-fitness-c"]{object-position:50% 100%}
 main table.ptable.cmp td:first-child{background:#ffffff!important;color:#000000!important;font-weight:800}
 .llx .x-logo svg{margin-right:-2px}
 @media (max-width:699px){.rail.grid .unit:nth-child(2n+1) .win{aspect-ratio:4/4.9}.rail.grid .unit:nth-child(2n) .win{aspect-ratio:4/5.6}}
@@ -370,3 +370,10 @@ main table.ptable.cmp td:first-child{background:#ffffff!important;color:#000000!
 .rail.four .unit figcaption{min-height:118px}
 .rail.grid .unit.tolet{padding-bottom:132px}
 @media (max-width:699px){.riser{min-height:26px}.unit figcaption{min-height:158px}.rail.grid .unit.tolet{padding-bottom:158px}}
+/* Sound familiar: six small stickers in one row on a computer, not a screen of them */
+@media (min-width:1000px){.wall.six{grid-template-columns:repeat(6,minmax(0,1fr));max-width:none;zoom:.68;gap:0}}
+.wall .st[style*="F2B417"]{background:#ffffff!important}
+.fam .sect-h{margin-bottom:26px!important}
+.payoff{margin-top:30px}
+/* captions line up whether or not a shop has the concept line */
+.unit figcaption:not(:has(.cpt))::before{content:'';display:block;height:20px}
