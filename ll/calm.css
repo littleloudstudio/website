@@ -288,13 +288,13 @@ main .priceline b{font-weight:900;white-space:nowrap}
 .riser{position:relative;display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:48px;padding:8px 10px;border:3px solid #000000;background:var(--sg)}
 .riser .plq{display:block;border:2px solid #000000;background:#ffffff;color:#000000;padding:3px 9px;font:800 14px/1.15 Archivo,Arial,sans-serif;font-stretch:78%;text-align:center}
 .riser.real .plq{background:#F2B417}
-.unit .roof,.unit .awning svg{filter:url(#llw)}
 .unit figcaption{min-height:112px;box-sizing:border-box}
 .rail.grid,.rail.four{align-items:end}
 @media (min-width:1000px){.rail.grid,.rail.four{grid-template-columns:1.12fr .92fr 1.04fr .92fr}}
-.rail .unit:nth-child(4n+2) .win{aspect-ratio:4/5.5}
-.rail .unit:nth-child(4n+3) .win{aspect-ratio:4/4.5}
-.rail .unit:nth-child(4n) .win{aspect-ratio:4/5.25}
+.rail .unit:nth-child(4n+1) .win{aspect-ratio:4/4.7}
+.rail .unit:nth-child(4n+2) .win{aspect-ratio:4/6}
+.rail .unit:nth-child(4n+3) .win{aspect-ratio:4/4.85}
+.rail .unit:nth-child(4n) .win{aspect-ratio:4/5.6}
 @media (max-width:999px){.rail.four{align-items:flex-end}}
 @media (max-width:699px){
  .rail.grid .fascia.sign{height:58px;padding:7px 8px}
@@ -361,3 +361,5 @@ main section.band.cs-hero{padding-bottom:40px}
 .win img[src*="clear-fitness-b"]{object-fit:contain;background:#111111}
 main table.ptable.cmp td:first-child{background:#ffffff!important;color:#000000!important;font-weight:800}
 .llx .x-logo svg{margin-right:-2px}
+@media (max-width:699px){.rail.grid .unit:nth-child(2n+1) .win{aspect-ratio:4/4.9}.rail.grid .unit:nth-child(2n) .win{aspect-ratio:4/5.6}}
+.win img[src*="reel-haar"]{object-position:0 50%}
