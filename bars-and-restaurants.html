@@ -18,8 +18,6 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/fonts/big-shoulders-latin-2c1856.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/dm-sans-latin-b9df62.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face {font-family:'Big Shoulders';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-latin-ext-64b517.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face {font-family:'Big Shoulders';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-latin-2c1856.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face {font-family:'Big Shoulders';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/big-shoulders-latin-ext-64b517.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
@@ -66,26 +64,26 @@
 /* VOICE occasion: a confident little creative studio, cheeky and warm, plain-spoken
    IDEA a screen-printed gig poster from an Ouseburn / Northern Quarter print shop: black outline, one loud ink slightly off-register, paper stock, stickers slapped on
    PICTURE a small shopfront blasting sound waves, carrying a website, a brand card, a social post and a camera across the page
-   COLOUR paper #F3ECDF ground, ink #141414 outlines, loud orange #FF4B1F off-register ink, tile green #1E4D3A for depth
+   COLOUR paper #FFFFFF ground, ink #000000 outlines, loud orange #FF4B1F off-register ink, tile green #0F4A38 for depth
    TYPE Big Shoulders 900 outlined for display, DM Sans for text, Instrument Serif italic only in the logo
    LAYOUT title across the top, scene full width beneath; phone stacks title, scene, buttons */
-:root{color-scheme:light;--bg:light-dark(#F3ECDF,#141414);--ink:light-dark(#141414,#F3ECDF);--card:light-dark(#FBF7EF,#1E1C19);--line:light-dark(#141414,#F3ECDF);--soft:light-dark(#46403A,#D3CABC);--loud:#FF4B1F;--green:light-dark(#1E4D3A,#2E6B52);--glass:light-dark(#DCE7E2,#2A3A34)}
+:root{color-scheme:light;--bg:light-dark(#FFFFFF,#000000);--ink:light-dark(#000000,#FFFFFF);--card:light-dark(#FFFFFF,#1E1C19);--line:light-dark(#000000,#FFFFFF);--soft:light-dark(#46403A,#D3CABC);--loud:#FF4B1F;--green:light-dark(#0F4A38,#2E6B52);--glass:light-dark(#DCE7E2,#2A3A34)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Archivo',system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
 p{margin:0}
 a{color:inherit}
 .wrap{max-width:1240px;margin-inline:auto}
 .band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
-.big{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;color:var(--bg);-webkit-text-stroke:3px var(--line);paint-order:stroke fill;text-shadow:6px 6px 0 var(--loud);letter-spacing:.01em}
-.h2{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(40px,5.4vw,68px);letter-spacing:.01em}
+.big{font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;color:var(--bg);-webkit-text-stroke:3px var(--line);paint-order:stroke fill;text-shadow:6px 6px 0 var(--loud);letter-spacing:.01em}
+.h2{font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(40px,5.4vw,68px);letter-spacing:.01em}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:3px solid var(--line);border-radius:10px;font-weight:700;font-size:17px;text-decoration:none;background:var(--card);color:var(--ink);box-shadow:5px 5px 0 var(--line);transition:transform .12s,box-shadow .12s}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--line)}
 .btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--line)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--loud);outline-offset:3px}
-.btn.loud{background:var(--loud);color:#141414}
+.btn.loud{background:var(--loud);color:#000000}
 .grain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;opacity:.07;mix-blend-mode:multiply;z-index:-1}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -95,7 +93,7 @@ a{color:inherit}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none}
 .logo svg{width:44px;height:44px;flex:none}
 .logo .l1{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:24px;line-height:1}
-.logo .l2{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:34px;line-height:.9;color:var(--bg);-webkit-text-stroke:1.6px var(--line);paint-order:stroke fill;text-shadow:3px 3px 0 var(--loud)}
+.logo .l2{font-family:'LL Cond',Impact,sans-serif;font-weight:900;font-size:34px;line-height:.9;color:var(--bg);-webkit-text-stroke:1.6px var(--line);paint-order:stroke fill;text-shadow:3px 3px 0 var(--loud)}
 .logo .l3{font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.4em;align-self:flex-end;margin-bottom:4px}
 .links{display:flex;align-items:center;gap:clamp(12px,2vw,28px)}
 .links a{text-decoration:none;font-weight:500;padding-block:10px;white-space:nowrap}
@@ -113,20 +111,20 @@ a{color:inherit}
 .hero .for{margin-top:18px;font-size:15px;color:var(--soft);max-width:40ch}
 .est{display:inline-flex;align-items:stretch;margin:0 0 22px;border:3px solid var(--line);border-radius:999px;overflow:hidden;box-shadow:4px 4px 0 var(--line);rotate:-2.5deg;font-family:"DM Mono",monospace;font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
 .est span{display:flex;align-items:center;padding:8px 14px;white-space:nowrap}
-.est .yr{background:var(--loud);color:#141414;border-right:3px solid var(--line)}
+.est .yr{background:var(--loud);color:#000000;border-right:3px solid var(--line)}
 .est .tx{background:var(--card);color:var(--ink)}
 @media(max-width:480px){.est{font-size:11px;letter-spacing:.08em}.est span{padding:7px 10px}}
 @media(max-width:380px){.est{font-size:10px;letter-spacing:.03em}.est span{padding:6px 8px}}
 .deal{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:5px 16px 5px 5px;border:3px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;line-height:1.3}
-.deal b{flex:none;padding:4px 10px;border-radius:999px;background:var(--loud);color:#141414;font-family:"DM Mono",monospace;font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.deal b{flex:none;padding:4px 10px;border-radius:999px;background:var(--loud);color:#000000;font-family:"DM Mono",monospace;font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 .deal:hover span{text-decoration:underline;text-decoration-color:var(--loud);text-decoration-thickness:3px;text-underline-offset:4px}
 .scene{display:block;width:100%;height:clamp(240px,34vw,440px);margin-top:clamp(20px,3vw,40px)}
 @media(max-width:700px){.scene{height:auto;aspect-ratio:850/440}}
 @media(max-width:860px){.hero .top{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
-.ticker{background:#141414;color:#F3ECDF;border-block:3px solid var(--line);overflow:hidden;white-space:nowrap}
-.ticker .run{display:inline-flex;gap:48px;padding-block:16px;font-family:"Big Shoulders",Impact,sans-serif;font-weight:800;font-size:clamp(24px,3vw,34px);text-transform:uppercase;animation:run 36s linear infinite}
+.ticker{background:#000000;color:#FFFFFF;border-block:3px solid var(--line);overflow:hidden;white-space:nowrap}
+.ticker .run{display:inline-flex;gap:48px;padding-block:16px;font-family:'LL Cond',Impact,sans-serif;font-weight:800;font-size:clamp(24px,3vw,34px);text-transform:uppercase;animation:run 36s linear infinite}
 .ticker .run span::after{content:"";display:inline-block;width:14px;height:14px;margin-left:48px;background:var(--loud);border-radius:50%;vertical-align:middle}
 @keyframes run{to{transform:translateX(-50%)}}
 </style>
@@ -135,9 +133,9 @@ a{color:inherit}
 .wall p.body{font-size:clamp(18px,1.5vw,20px);color:var(--soft);margin-top:18px}
 .stickers{display:flex;flex-wrap:wrap;gap:16px 14px;justify-content:center;padding:8px}
 .st{display:inline-block;padding:14px 20px;border:3px solid var(--line);border-radius:999px;font-weight:700;font-size:clamp(16px,1.6vw,19px);box-shadow:5px 5px 0 var(--line);background:var(--card);transform:rotate(var(--r))}
-.st:nth-child(4){background:var(--loud);color:#141414}
-.st:nth-child(7){background:#141414;color:#F3ECDF}
-.st:nth-child(4n+2){background:var(--green);color:#F3ECDF}
+.st:nth-child(4){background:var(--loud);color:#000000}
+.st:nth-child(7){background:#000000;color:#FFFFFF}
+.st:nth-child(4n+2){background:var(--green);color:#FFFFFF}
 @media(max-width:860px){.wall .grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
@@ -150,9 +148,9 @@ a{color:inherit}
 .pl .art svg{height:130px;width:auto;max-width:90%}
 .pl.a .art{background:var(--loud)}
 .pl.b .art{background:var(--green)}
-.pl.c .art{background:#141414}
+.pl.c .art{background:#000000}
 .pl .body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
-.pl h3{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(34px,3.2vw,44px)}
+.pl h3{font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(34px,3.2vw,44px)}
 .pl ul{margin:0;padding-left:20px;display:grid;gap:6px}
 .pl li::marker{color:var(--line)}
 .pl .kind{font-weight:700;font-size:15px;color:var(--soft)}
@@ -160,31 +158,31 @@ a{color:inherit}
 .ex{border:3px solid var(--line);border-radius:16px;padding:22px;background:var(--card);box-shadow:6px 6px 0 var(--line)}
 .ex h3{font-size:22px;margin-bottom:6px}
 .ex p{color:var(--soft)}
-.ex.bundle{background:#141414;color:#F3ECDF}
+.ex.bundle{background:#000000;color:#FFFFFF}
 .ex.bundle h3{color:var(--loud)}
 .ex.bundle p{color:#C9C0B2}
-.ex.bundle h3{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:34px}
+.ex.bundle h3{font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:34px}
 @media(max-width:1100px){.extras{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:960px){.pillars{grid-template-columns:minmax(0,1fr)}.pl .art{height:150px}}
 @media(max-width:640px){.extras{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
-.range{background:#141414;color:#F3ECDF;border-block:3px solid var(--line)}
+.range{background:#000000;color:#FFFFFF;border-block:3px solid var(--line)}
 .range .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:40px}
-.range .h2{color:#F3ECDF}
+.range .h2{color:#FFFFFF}
 .range .intro p{color:#C9C0B2;font-size:clamp(17px,1.4vw,19px)}
 .looks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
 .look{display:flex;flex-direction:column;gap:14px;margin:0}
 .look .art{aspect-ratio:360/460;overflow:hidden;border-radius:4px}
 .look .art svg{display:block;width:100%;height:100%}
 .look .cap{display:grid;gap:3px;font-size:15px;color:#C9C0B2}
-.look .cap b{color:#F3ECDF;font-weight:700}
+.look .cap b{color:#FFFFFF;font-weight:700}
 .look .cap small{font-size:13px;color:#8F877B}
 .look.wide{grid-column:1/-1}
 .look.wide .art{display:block;aspect-ratio:3/1}
 .look.wide .art img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}
 .look.wide .art:hover img{transform:scale(1.02)}
-.look .cap small a{color:#F3ECDF;font-weight:700;text-decoration-color:var(--loud);text-underline-offset:3px}
+.look .cap small a{color:#FFFFFF;font-weight:700;text-decoration-color:var(--loud);text-underline-offset:3px}
 .range .note{margin-top:32px;font-size:14px;color:#C9C0B2}
 @media(max-width:1000px){.looks{grid-template-columns:repeat(2,minmax(0,1fr))}.range .intro{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.looks{grid-template-columns:minmax(0,1fr)}}
@@ -192,39 +190,39 @@ a{color:inherit}
 <style>
 .prices .intro{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
 .prices .intro>p{max-width:50ch;color:var(--soft)}
-.prices .tag{display:inline-block;margin-bottom:14px;padding:6px 14px;border:3px solid var(--line);border-radius:999px;background:var(--loud);color:#141414;font-family:"DM Mono",monospace;font-weight:500;font-size:13px;letter-spacing:.1em;text-transform:uppercase;rotate:-2deg}
+.prices .tag{display:inline-block;margin-bottom:14px;padding:6px 14px;border:3px solid var(--line);border-radius:999px;background:var(--loud);color:#000000;font-family:"DM Mono",monospace;font-weight:500;font-size:13px;letter-spacing:.1em;text-transform:uppercase;rotate:-2deg}
 .tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;align-items:stretch}
 .tier{position:relative;display:flex;flex-direction:column;gap:12px;padding:26px 24px 22px;border:3px solid var(--line);border-radius:18px;background:var(--card)}
-.tier h3{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,2.4vw,34px);line-height:.95}
+.tier h3{font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,2.4vw,34px);line-height:.95}
 .tier .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.tier .price b{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:clamp(54px,4.8vw,66px);line-height:.9}
+.tier .price b{font-family:'LL Cond',Impact,sans-serif;font-weight:900;font-size:clamp(54px,4.8vw,66px);line-height:.9}
 .tier .price span{font-weight:700;color:var(--soft)}
 .tier .duo{display:flex;gap:10px 22px;flex-wrap:wrap}.tier .duo .price{flex-direction:column;align-items:flex-start;gap:4px}.tier .duo .price b{font-size:clamp(44px,3.6vw,52px)}
-.tier .time small{display:block;margin-top:6px;font-family:"DM Sans",sans-serif;font-weight:500;font-size:14px;letter-spacing:0;text-transform:none;color:var(--soft)}
+.tier .time small{display:block;margin-top:6px;font-family:'Archivo',sans-serif;font-weight:500;font-size:14px;letter-spacing:0;text-transform:none;color:var(--soft)}
 .tier.hot .time small{color:#D3CABC}
 .tier .what{font-weight:700}
 .tier ul{margin:0;padding-left:20px;display:grid;gap:6px;color:var(--soft);font-size:16px}
 .tier li::marker{color:var(--line)}
 .tier .time{margin-top:auto;padding-top:12px;border-top:2px dashed var(--line);font-family:"DM Mono",monospace;font-weight:500;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
-.tier.hot{background:#141414;color:#F3ECDF;box-shadow:8px 8px 0 var(--loud)}
+.tier.hot{background:#000000;color:#FFFFFF;box-shadow:8px 8px 0 var(--loud)}
 .tier.hot h3,.tier.hot .price b{color:var(--loud)}
-.tier.hot ul{color:#D3CABC}.tier.hot li::marker{color:#F3ECDF}
-.tier.hot .time{border-color:#F3ECDF}
-.tier .flag{position:absolute;top:-17px;right:18px;padding:4px 12px;border:3px solid var(--line);border-radius:999px;background:var(--loud);color:#141414;font-weight:700;font-size:14px;rotate:3deg}
+.tier.hot ul{color:#D3CABC}.tier.hot li::marker{color:#FFFFFF}
+.tier.hot .time{border-color:#FFFFFF}
+.tier .flag{position:absolute;top:-17px;right:18px;padding:4px 12px;border:3px solid var(--line);border-radius:999px;background:var(--loud);color:#000000;font-weight:700;font-size:14px;rotate:3deg}
 .adds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:22px}
 .add{display:grid;align-content:start;gap:6px;padding:20px 22px;border:3px solid var(--line);border-radius:16px}
 .add h3{font-size:19px}
-.add .ap{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:30px;line-height:1;color:var(--ink)}
-.add .ap small{font-family:"DM Sans",sans-serif;font-weight:700;font-size:15px;color:var(--soft)}
+.add .ap{font-family:'LL Cond',Impact,sans-serif;font-weight:900;font-size:30px;line-height:1;color:var(--ink)}
+.add .ap small{font-family:'Archivo',sans-serif;font-weight:700;font-size:15px;color:var(--soft)}
 .add p{color:var(--soft);font-size:15px}
 .prices .notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px;font-size:15px;color:var(--soft)}
 .prices .notes b{color:var(--ink)}
 .prices .go{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
 .pl .fp{margin-top:auto;padding-top:6px;font-size:15px;color:var(--soft)}.pl .fp a{color:inherit;text-decoration-color:var(--line);text-underline-offset:4px}.pl .fp+.from{margin-top:0;padding-top:2px}
 .from{margin-top:auto;padding-top:6px;font-weight:700;color:var(--ink);text-decoration-color:var(--loud);text-decoration-thickness:3px;text-underline-offset:5px}
-.second{background:var(--green);color:#F3ECDF;border-block:3px solid var(--line)}
+.second{background:var(--green);color:#FFFFFF;border-block:3px solid var(--line)}
 .second .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px clamp(28px,5vw,64px);align-items:center}
-.second .h2{color:#F3ECDF;text-shadow:4px 4px 0 #141414}
+.second .h2{color:#FFFFFF;text-shadow:4px 4px 0 #000000}
 .second p{font-size:clamp(17px,1.5vw,20px);max-width:46ch}
 .second p+p{margin-top:12px}
 .second .btn{margin-top:24px}
@@ -235,10 +233,10 @@ a{color:inherit}
 </style>
 <style>
 .how .route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px;position:relative}
-.stop:last-child .pin{background:var(--loud);color:#141414}
+.stop:last-child .pin{background:var(--loud);color:#000000}
 .how .route::before{content:"";position:absolute;top:31px;left:32px;right:32px;height:0;border-top:5px dashed var(--line);z-index:0}
 .stop{position:relative;z-index:1}
-.stop .pin{width:64px;height:64px;border-radius:50%;background:var(--card);font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:34px;line-height:1;color:var(--ink);border:4px solid var(--line);box-shadow:4px 4px 0 var(--line);display:grid;place-items:center;margin-bottom:18px}
+.stop .pin{width:64px;height:64px;border-radius:50%;background:var(--card);font-family:'LL Cond',Impact,sans-serif;font-weight:900;font-size:34px;line-height:1;color:var(--ink);border:4px solid var(--line);box-shadow:4px 4px 0 var(--line);display:grid;place-items:center;margin-bottom:18px}
 .stop .pin svg{width:30px;height:30px}
 .stop h3{font-size:22px;margin-bottom:6px}
 .stop p{color:var(--soft)}
@@ -293,14 +291,14 @@ details p{padding:0 20px 20px;color:var(--soft)}
 @media(max-width:820px){.faq .grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
-.cta{background:var(--loud);color:#141414;border-top:3px solid var(--line)}
+.cta{background:var(--loud);color:#000000;border-top:3px solid var(--line)}
 .cta .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:"head enq" "reach enq";grid-template-rows:auto 1fr;column-gap:clamp(28px,5vw,64px);row-gap:28px;align-items:start}
 .cta .head{grid-area:head}.cta .enq{grid-area:enq}.cta .reach{grid-area:reach;align-self:start}
-.cta h2{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(52px,8vw,112px);line-height:.86;color:var(--loud);-webkit-text-stroke:3px #141414;paint-order:stroke fill;text-shadow:6px 6px 0 #141414}
+.cta h2{font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(52px,8vw,112px);line-height:.86;color:var(--loud);-webkit-text-stroke:3px #000000;paint-order:stroke fill;text-shadow:6px 6px 0 #000000}
 .cta p{font-size:clamp(18px,1.5vw,20px);margin-top:18px;max-width:44ch}
 .reach{display:grid;gap:14px}
-.reach a{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px;padding:12px 20px;background:#FBF7EF;color:#141414;border:3px solid #141414;border-radius:12px;box-shadow:6px 6px 0 #141414;text-decoration:none;transition:transform .12s,box-shadow .12s}
-.reach a:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #141414}
+.reach a{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px;padding:12px 20px;background:#FFFFFF;color:#000000;border:3px solid #000000;border-radius:12px;box-shadow:6px 6px 0 #000000;text-decoration:none;transition:transform .12s,box-shadow .12s}
+.reach a:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #000000}
 .reach b{font-size:14px;font-weight:700}
 .reach span{font-weight:700;font-size:clamp(16px,1.6vw,19px);overflow-wrap:anywhere;text-align:right}
 .reach small{font-size:15px;font-weight:500}
@@ -308,45 +306,45 @@ details p{padding:0 20px 20px;color:var(--soft)}
 .reach .or{font-size:15px;font-weight:700}
 .reach small a{display:inline;min-height:0;padding:0;background:none;border:0;box-shadow:none;font-weight:700;color:inherit;text-decoration:underline}
 .reach small a:hover{transform:none;box-shadow:none}
-.enq{background:#FBF7EF;color:#141414;border:3px solid #141414;border-radius:18px;box-shadow:10px 10px 0 #141414;padding:clamp(20px,3vw,32px);display:grid;gap:18px}
-.enq h3{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,3vw,40px);line-height:.95}
+.enq{background:#FFFFFF;color:#000000;border:3px solid #000000;border-radius:18px;box-shadow:10px 10px 0 #000000;padding:clamp(20px,3vw,32px);display:grid;gap:18px}
+.enq h3{font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,3vw,40px);line-height:.95}
 .enq .sub{font-size:15px;margin-top:-10px;color:#4A443C}
 .enq .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .enq .field{display:grid;gap:6px}
 .enq label,.enq legend{font-weight:700;font-size:15px}
 .enq legend small{font-weight:500;color:#4A443C;margin-left:6px}
 .enq label i{font-style:normal;color:#C2330E}
-.enq input:not([type=checkbox]):not([type=radio]),.enq textarea{width:100%;font:inherit;font-size:17px;color:#141414;background:#fff;border:3px solid #141414;border-radius:10px;padding:12px 14px;min-height:52px}
+.enq input:not([type=checkbox]):not([type=radio]),.enq textarea{width:100%;font:inherit;font-size:17px;color:#000000;background:#fff;border:3px solid #000000;border-radius:10px;padding:12px 14px;min-height:52px}
 .enq textarea{resize:vertical;min-height:110px}
 .enq input:focus-visible,.enq textarea:focus-visible{outline:3px solid #FF4B1F;outline-offset:2px}
 .enq fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{position:relative;cursor:pointer}
 .chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
-.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2.5px solid #141414;border-radius:999px;background:#fff;font-weight:500;font-size:15px;transition:background .12s,color .12s}
-.chip input:checked+span{background:#141414;color:#FBF7EF}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2.5px solid #000000;border-radius:999px;background:#fff;font-weight:500;font-size:15px;transition:background .12s,color .12s}
+.chip input:checked+span{background:#000000;color:#FFFFFF}
 .chip input:checked+span::before{content:"\2713";margin-right:8px;color:#FF4B1F;font-weight:700}
 .chip input:focus-visible+span{outline:3px solid #FF4B1F;outline-offset:2px}
-.chip:hover span{background:#F3ECDF}.chip:hover input:checked+span{background:#141414}
+.chip:hover span{background:#FFFFFF}.chip:hover input:checked+span{background:#000000}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .enq .send{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.btn.ink{background:#141414;color:#FBF7EF;border-color:#141414;box-shadow:5px 5px 0 #FF4B1F;font-family:inherit;cursor:pointer}
+.btn.ink{background:#000000;color:#FFFFFF;border-color:#000000;box-shadow:5px 5px 0 #FF4B1F;font-family:inherit;cursor:pointer}
 .btn.ink:hover{box-shadow:7px 7px 0 #FF4B1F}.btn.ink:active{box-shadow:2px 2px 0 #FF4B1F}
 .btn[disabled]{opacity:.7;cursor:progress}
 .enq .send small{font-size:14px;color:#4A443C;max-width:30ch}
 .enq .send a{font-weight:700}
 .enq .status:empty{display:none}
-.enq .status{font-weight:700;padding:14px 16px;border-radius:10px;background:#F3ECDF;border:2.5px solid #141414}
+.enq .status{font-weight:700;padding:14px 16px;border-radius:10px;background:#FFFFFF;border:2.5px solid #000000}
 .enq.sent{place-items:start}
 .enq .thanks{display:grid;gap:12px}
 .enq .thanks h3{font-size:clamp(36px,4vw,52px)}
 @media(max-width:560px){.enq .row2{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
-.foot{background:#141414;color:#F3ECDF;padding-block:36px}
+.foot{background:#000000;color:#FFFFFF;padding-block:36px}
 .foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.foot .logo{color:#F3ECDF}
-.foot .logo .l2{color:#141414;-webkit-text-stroke-color:#F3ECDF}
+.foot .logo{color:#FFFFFF}
+.foot .logo .l2{color:#000000;-webkit-text-stroke-color:#FFFFFF}
 .foot small{font-size:14px;color:#C9C0B2}
 </style>
 <style>
@@ -379,7 +377,7 @@ details p{padding:0 0 24px;max-width:60ch}
 .case .cover{height:auto;aspect-ratio:50/21}
 .case .cover svg,.case .cover img{max-height:100%}
 .case .cover.posts{display:flex;justify-content:center;align-items:stretch;gap:12px;padding:20px}
-.case .cover.posts img{height:100%;max-height:none;width:auto;max-width:none;aspect-ratio:4/5;object-fit:cover;border:3px solid #141414;border-radius:8px;box-shadow:4px 4px 0 #141414;background:#fff}
+.case .cover.posts img{height:100%;max-height:none;width:auto;max-width:none;aspect-ratio:4/5;object-fit:cover;border:3px solid #000000;border-radius:8px;box-shadow:4px 4px 0 #000000;background:#fff}
 .case .cover.shot{padding:0;display:block}
 .case .cover.shot img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center top}
 .how{padding-block:clamp(36px,4.5vw,60px)}
@@ -387,8 +385,8 @@ details p{padding:0 0 24px;max-width:60ch}
 .how .h2{font-size:clamp(34px,3.6vw,46px);line-height:.92;max-width:6ch}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
 .steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;font-size:16px;line-height:1.45;color:var(--soft)}
-.steps b{width:40px;height:40px;border:3px solid var(--line);border-radius:50%;display:grid;place-items:center;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:22px;color:var(--ink);background:var(--card)}
-.steps li:last-child b{background:var(--loud);color:#141414}
+.steps b{width:40px;height:40px;border:3px solid var(--line);border-radius:50%;display:grid;place-items:center;font-family:'LL Cond',Impact,sans-serif;font-weight:900;font-size:22px;color:var(--ink);background:var(--card)}
+.steps li:last-child b{background:var(--loud);color:#000000}
 .steps strong{display:block;color:var(--ink);font-size:17px;margin-bottom:2px}
 @media(max-width:1000px){.how .strip{grid-template-columns:minmax(0,1fr)}.how .h2{max-width:none}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
@@ -443,21 +441,21 @@ details p{padding:0 0 24px;max-width:60ch}
 <style>
 .look .art.has-pop{position:relative}
 .pop-hit{position:absolute;inset:0;z-index:1;display:grid;place-items:center;cursor:pointer}
-.pop-hit span{display:inline-flex;align-items:center;padding:10px 16px;border:2px solid #141414;border-radius:999px;background:#FF4B1F;color:#141414;font:500 11px/1 "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:3px 3px 0 #141414;opacity:0;translate:0 8px;transition:opacity .2s,translate .2s}
+.pop-hit span{display:inline-flex;align-items:center;padding:10px 16px;border:2px solid #000000;border-radius:999px;background:#FF4B1F;color:#000000;font:500 11px/1 "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:3px 3px 0 #000000;opacity:0;translate:0 8px;transition:opacity .2s,translate .2s}
 @media(hover:hover) and (pointer:fine){.look:hover .pop-hit span{opacity:1;translate:none}}
-dialog.pop{padding:0;border:0;border-radius:6px;background:#0D0D0F;color:#F3ECDF;width:min(1160px,calc(100vw - 24px),max(320px,calc((100dvh - 210px) * var(--ar,1.5))));max-width:none;max-height:calc(100dvh - 24px);overflow:auto;box-shadow:8px 8px 0 #FF4B1F}
+dialog.pop{padding:0;border:0;border-radius:6px;background:#0D0D0F;color:#FFFFFF;width:min(1160px,calc(100vw - 24px),max(320px,calc((100dvh - 210px) * var(--ar,1.5))));max-width:none;max-height:calc(100dvh - 24px);overflow:auto;box-shadow:8px 8px 0 #FF4B1F}
 dialog.pop::backdrop{background:rgba(10,10,12,.84)}
 dialog.pop[open]{animation:llpop .45s cubic-bezier(.34,1.56,.64,1)}
 html:has(dialog.pop[open]){overflow:hidden}
 .pop-in{position:relative}
 .pop img{display:block;width:100%;height:auto;background:#1A1A1C}
 .pop .txt{display:grid;gap:8px;padding:18px 22px 22px}
-.pop h3{margin:0;font:900 clamp(26px,3vw,36px)/1 "Big Shoulders",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;color:#F3ECDF}
+.pop h3{margin:0;font:900 clamp(26px,3vw,36px)/1 'LL Cond',Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;color:#FFFFFF}
 .pop .txt p{margin:0;max-width:68ch;font-size:16px;line-height:1.45;color:#C9C0B2}
 .pop .txt .credit{font-size:13px;color:#A39A8D}
-.pop-x{position:absolute;top:12px;right:12px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:2px solid #141414;border-radius:999px;background:#FF4B1F;color:#141414;cursor:pointer;box-shadow:3px 3px 0 #141414}
+.pop-x{position:absolute;top:12px;right:12px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:2px solid #000000;border-radius:999px;background:#FF4B1F;color:#000000;cursor:pointer;box-shadow:3px 3px 0 #000000}
 .pop-x:hover{scale:1.06}
-.pop-x:focus-visible{outline:3px solid #F3ECDF;outline-offset:3px}
+.pop-x:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){dialog.pop[open]{animation:none}.pop-hit span,.pop-x{transition:none}}
 </style>
 
@@ -475,8 +473,8 @@ html:has(dialog.pop[open]){overflow:hidden}
 .mnav{position:fixed;left:0;right:0;bottom:0;top:var(--navb,67px);z-index:39;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;padding:6px max(5vw,16px) 40px;display:flex;flex-direction:column;gap:26px}
 .mnav[hidden]{display:none}
 .mnav .mlinks{display:grid}
-.mnav .mlinks>a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:3px solid var(--line);font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(38px,11vw,54px);line-height:.95;color:var(--ink);text-decoration:none}
-.mnav .mlinks>a::after{content:"\2192";font:700 24px "DM Sans",sans-serif;color:var(--loud)}
+.mnav .mlinks>a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:3px solid var(--line);font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(38px,11vw,54px);line-height:.95;color:var(--ink);text-decoration:none}
+.mnav .mlinks>a::after{content:"\2192";font:700 24px 'Archivo',sans-serif;color:var(--loud)}
 .mnav .msub{display:grid;padding:6px 0 12px;border-bottom:3px solid var(--line)}
 .mnav .msub a{padding:9px 0;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
 .mnav .msub a::before{content:"";display:inline-block;width:10px;height:10px;margin-right:12px;border-radius:50%;background:var(--loud);border:2px solid var(--line);vertical-align:1px}
@@ -517,17 +515,17 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 .look .cap small{font-size:14px;color:#B3AA9C}
 
 /* ===== v8: footer sign-off ===== */
-.foot.v8{background:#141414;color:#F3ECDF;border-top:3px solid #141414;padding-block:clamp(48px,6vw,84px) 26px}
+.foot.v8{background:#000000;color:#FFFFFF;border-top:3px solid #000000;padding-block:clamp(48px,6vw,84px) 26px}
 .foot.v8 .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px clamp(28px,5vw,72px);align-items:start}
-.foot.v8 .logo{color:#F3ECDF;gap:14px}
+.foot.v8 .logo{color:#FFFFFF;gap:14px}
 .foot.v8 .logo svg{width:68px;height:68px}
 .foot.v8 .logo .l1{font-size:36px}
-.foot.v8 .logo .l2{font-size:56px;color:#141414;-webkit-text-stroke:2px #F3ECDF;text-shadow:4px 4px 0 var(--loud)}
+.foot.v8 .logo .l2{font-size:56px;color:#000000;-webkit-text-stroke:2px #FFFFFF;text-shadow:4px 4px 0 var(--loud)}
 .foot.v8 .logo .l3{font-size:13px;margin-bottom:8px}
 .foot.v8 .fline{margin-top:20px;font-size:18px;line-height:1.45;color:#D3CABC;max-width:34ch}
 .foot.v8 .fcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .foot.v8 .fh{font-family:"DM Mono",monospace;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--loud);margin-bottom:10px}
-.foot.v8 .fcols a{display:block;padding:7px 0;color:#F3ECDF;text-decoration:none;font-weight:500;font-size:16px}
+.foot.v8 .fcols a{display:block;padding:7px 0;color:#FFFFFF;text-decoration:none;font-weight:500;font-size:16px}
 .foot.v8 .fcols a:hover{text-decoration:underline;text-decoration-color:var(--loud);text-decoration-thickness:3px;text-underline-offset:5px}
 .foot.v8 .fcols small{color:#A39A8D;font-size:13px}
 .foot.v8 .legal{grid-column:1/-1;padding-top:20px;border-top:2px solid #3A3732;font-size:14px;color:#B3AA9C}
@@ -566,14 +564,14 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 .tier.hot .kind{color:#D3CABC}
 .tier ul{font-size:16px}
 .tier .more{font-weight:700;color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--loud);text-underline-offset:5px;padding-block:6px}
-.tier.hot .more{color:#F3ECDF}
+.tier.hot .more{color:#FFFFFF}
 .mk .swipe{display:none}
 .xtras{margin-top:44px}
 .xtras .xh,.patch .kicker{font-family:"DM Mono",monospace;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
 .xtras ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
 .xtras li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-content:start;padding:16px 0 18px;border-top:2px solid var(--line)}
 .xtras li b{font-size:18px}
-.xtras li .xp{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:24px;line-height:1;text-align:right}
+.xtras li .xp{font-family:'LL Cond',Impact,sans-serif;font-weight:900;font-size:24px;line-height:1;text-align:right}
 .xtras li>span:last-child{grid-column:1/-1;color:var(--soft);font-size:16px}
 .mk .notes{margin-top:28px}
 @media(max-width:1000px){.xtras ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -590,10 +588,10 @@ main h1.big:not(#h-hero){color:var(--ink);-webkit-text-stroke:0;text-shadow:none
 @media(max-width:640px){.patch li:nth-child(n+4){display:block}.patch li:nth-child(even){margin-top:0}.patch .strip.rail>*{flex-basis:62%}}
 /* questions, then the contact band takes the second opinion */
 .faq .h2.soft{margin-bottom:8px}
-.reach .sec{display:grid;gap:8px;margin-top:8px;padding-top:18px;border-top:3px solid #141414}
+.reach .sec{display:grid;gap:8px;margin-top:8px;padding-top:18px;border-top:3px solid #000000}
 .reach .sec p{font-size:16px;margin:0;max-width:46ch}
 .reach .sec a.sol{all:unset;cursor:pointer;justify-self:start;font-weight:700;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
-.reach .sec a.sol:focus-visible{outline:3px solid #141414;outline-offset:3px}
+.reach .sec a.sol:focus-visible{outline:3px solid #000000;outline-offset:3px}
 </style>
 <style>
 /* ===== v9: calmer movement ===== */
@@ -618,23 +616,23 @@ dialog.pop[open]{animation:llfade9 .25s ease-out}
 .prices .tag,.mk .tag{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .est .yr{background:var(--ink);color:var(--bg)}
 .foot.v8 .fh{color:#A39A8D}
-.state.live{background:var(--green);color:#F3ECDF}
-.steps li:last-child b{background:var(--green);color:#F3ECDF}
+.state.live{background:var(--green);color:#FFFFFF}
+.steps li:last-child b{background:var(--green);color:#FFFFFF}
 .tier.hot{box-shadow:none}
-.tier.hot h3,.tier.hot .price b{color:#F3ECDF}
-.pop-hit span,.pop-x{background:#F3ECDF}
+.tier.hot h3,.tier.hot .price b{color:#FFFFFF}
+.pop-hit span,.pop-x{background:#FFFFFF}
 dialog.pop{box-shadow:none}
-.tick{box-shadow:none}.tick .amt{color:#F3ECDF}.tick .tag{background:transparent;color:#F3ECDF}
+.tick{box-shadow:none}.tick .amt{color:#FFFFFF}.tick .tag{background:transparent;color:#FFFFFF}
 /* no hard shadows on pictures, forms or boxes; buttons and stickers keep theirs */
 .me img,.hero-vis img,.cs-shot,.cs-site figure,.gal img,.real .cs-cover,.gg-work img,.enq,.cs-out{box-shadow:none!important}
 /* endings: tile green, with the orange kept for the button */
-.cs-next,.cta{background:var(--green);color:#F3ECDF}
-.cs-next h2,.cta h2{color:#F3ECDF;-webkit-text-stroke:3px #141414;text-shadow:6px 6px 0 var(--loud)}
+.cs-next,.cta{background:var(--green);color:#FFFFFF}
+.cs-next h2,.cta h2{color:#FFFFFF;-webkit-text-stroke:3px #000000;text-shadow:6px 6px 0 var(--loud)}
 .cs-next p,.cta p,.cta .head p{color:#E4EEE8}
-.cs-next .btn.dark,.enq .btn.ink{background:var(--loud);color:#141414;border-color:#141414;box-shadow:5px 5px 0 #141414}
-.cs-next .btn{background:#FBF7EF;color:#141414}
-.cs-next .svc-more .btn{background:none;color:#F3ECDF}
-.cta .enq{border-color:#141414}
+.cs-next .btn.dark,.enq .btn.ink{background:var(--loud);color:#000000;border-color:#000000;box-shadow:5px 5px 0 #000000}
+.cs-next .btn{background:#FFFFFF;color:#000000}
+.cs-next .svc-more .btn{background:none;color:#FFFFFF}
+.cta .enq{border-color:#000000}
 
 /* ===== v9: easier headlines on phones ===== */
 @media(max-width:640px){
@@ -642,7 +640,7 @@ dialog.pop{box-shadow:none}
 .cs-next h2,.cta h2{-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--loud)}
 }
 /* ===== v9: fewer tiny capitals ===== */
-.mk .swipe{text-transform:none;letter-spacing:0;font-family:"DM Sans",sans-serif;font-size:15px}
+.mk .swipe{text-transform:none;letter-spacing:0;font-family:'Archivo',sans-serif;font-size:15px}
 
 /* ===== v9 home ===== */
 .hero .ctas{margin-top:26px}
@@ -661,19 +659,19 @@ dialog.pop{box-shadow:none}
 .fimg{display:grid;place-items:center;aspect-ratio:16/10;border:3px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none}
 .fimg.gg{padding:5% 4%}
 .fimg .stage{position:relative;width:100%;aspect-ratio:2.4/1}
-.fimg .stage img{position:absolute;display:block;height:auto;max-width:none;border:3px solid #141414;border-radius:8px;background:#FBF7EF}
+.fimg .stage img{position:absolute;display:block;height:auto;max-width:none;border:3px solid #000000;border-radius:8px;background:#FFFFFF}
 .fimg .p1{left:0;top:16%;width:21%;rotate:-4deg;z-index:1}
 .fimg .lap{left:17%;top:4%;width:56%;z-index:2}
 .fimg .ph{left:66%;top:20%;width:14%;z-index:3;border-radius:12px}
 .fimg .p2{right:0;top:8%;width:21%;rotate:4deg;z-index:1}
 .fimg.cfx{background:#0E0E0E;padding:5% 4%}
 .fimg.gg,.fimg.cfx{align-content:center}
-.fimg.cfx .stage img{border-color:#F3ECDF;background:#0E0E0E}
+.fimg.cfx .stage img{border-color:#FFFFFF;background:#0E0E0E}
 .fimg.cf{background:#0E0E0E;display:grid;place-items:center;gap:22px;align-content:center}
 .fimg.cf img{width:min(300px,46%);height:auto}
-.fimg.cf span{padding:7px 14px;border:2px solid #D0632A;border-radius:999px;color:#F3ECDF;font:500 13px/1 "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+.fimg.cf span{padding:7px 14px;border:2px solid #D0632A;border-radius:999px;color:#FFFFFF;font:500 13px/1 "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
 .ftxt .fk{font-weight:700;font-size:15px;color:var(--soft)}
-.ftxt h3{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(42px,4.6vw,64px);line-height:.9;margin:6px 0 14px}
+.ftxt h3{font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(42px,4.6vw,64px);line-height:.9;margin:6px 0 14px}
 .ftxt>p{font-size:17px}
 .ftxt .win{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(24px,2.2vw,30px);line-height:1.15;margin:18px 0 0;padding:14px 0;border-block:2px solid var(--line)}
 .ftxt .quote{margin:20px 0 0}
@@ -685,8 +683,8 @@ dialog.pop{box-shadow:none}
 /* made-up brands: one tight strip */
 .range .intro{align-items:end}
 .rnav{display:flex;gap:10px;margin-top:18px}
-.rnav button{width:46px;height:46px;display:grid;place-items:center;padding:0;border:3px solid #F3ECDF;border-radius:10px;background:transparent;color:#F3ECDF;font:700 20px/1 "DM Sans",sans-serif;cursor:pointer}
-.rnav button:hover{background:#F3ECDF;color:#141414}
+.rnav button{width:46px;height:46px;display:grid;place-items:center;padding:0;border:3px solid #FFFFFF;border-radius:10px;background:transparent;color:#FFFFFF;font:700 20px/1 'Archivo',sans-serif;cursor:pointer}
+.rnav button:hover{background:#FFFFFF;color:#000000}
 .rnav button:focus-visible,.brands:focus-visible{outline:3px solid var(--loud);outline-offset:3px}
 .brands{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
 .brands::-webkit-scrollbar{display:none}
@@ -704,7 +702,7 @@ dialog.pop{box-shadow:none}
 /* home turf: five posts in a row, like a live Instagram feed */
 .igfeed{margin-top:clamp(48px,6vw,88px)}
 .igfh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 24px;margin-bottom:16px}
-.igfh .kicker{margin:0;font-family:"DM Sans",sans-serif;font-size:17px;font-weight:700;letter-spacing:0;text-transform:none}
+.igfh .kicker{margin:0;font-family:'Archivo',sans-serif;font-size:17px;font-weight:700;letter-spacing:0;text-transform:none}
 .igfh .kicker span{font-weight:400;color:var(--soft)}
 .igfh .ig{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--loud);text-decoration-thickness:3px;text-underline-offset:5px}
 .igrow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
@@ -724,9 +722,9 @@ dialog.pop{box-shadow:none}
 /* 8 Dec, later: extras back in boxes, easier to read than rows of words */
 .xgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:14px}
 .xb{display:flex;flex-direction:column;gap:6px;padding:18px 20px 20px;border:3px solid var(--line);border-radius:16px;background:var(--card)}
-.xb h3{margin:0;font:700 18px/1.2 "DM Sans",sans-serif;letter-spacing:0;text-transform:none}
-.xb .xp{margin:0;font:900 34px/1 "Big Shoulders",Impact,sans-serif;color:var(--ink)}
-.xb .xp small{font:500 15px "DM Sans",sans-serif;color:var(--soft);margin-left:3px}
+.xb h3{margin:0;font:700 18px/1.2 'Archivo',sans-serif;letter-spacing:0;text-transform:none}
+.xb .xp{margin:0;font:900 34px/1 'LL Cond',Impact,sans-serif;color:var(--ink)}
+.xb .xp small{font:500 15px 'Archivo',sans-serif;color:var(--soft);margin-left:3px}
 .xb p:last-child{margin:2px 0 0;font-size:15px;line-height:1.5;color:var(--soft)}
 @media(max-width:1100px){.xgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.xgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.xb:last-child:nth-child(odd){grid-column:1/-1}.xb{padding:15px 16px 16px}.xb .xp{font-size:28px}}
@@ -735,7 +733,7 @@ dialog.pop{box-shadow:none}
 .xtras li:last-child{border-bottom:2px solid var(--line)}
 .xtras li>span:not(.xp){color:var(--soft);font-size:16px;grid-column:auto}
 .xtras li .xp{font-size:22px}
-.xtras .xh,.patch .kicker{font-family:"DM Sans",sans-serif;font-size:17px;font-weight:700;letter-spacing:0;text-transform:none}
+.xtras .xh,.patch .kicker{font-family:'Archivo',sans-serif;font-size:17px;font-weight:700;letter-spacing:0;text-transform:none}
 .mk .fine{margin-top:18px;font-size:16px;color:var(--soft);max-width:80ch}
 @media(max-width:640px){.xtras li{grid-template-columns:minmax(0,1fr) auto}.xtras li>span:not(.xp){grid-column:1/-1;grid-row:2}}
 .mk .intro .tag{color:var(--bg)}
@@ -749,17 +747,17 @@ dialog.pop{box-shadow:none}
 /* contact: the form, plus one line of other ways */
 .reach.lite{display:grid;gap:16px;align-content:start}
 .reach.lite p{margin:0;font-size:17px;max-width:44ch;color:#E4EEE8}
-.reach.lite p b{color:#F3ECDF}
-.reach.lite a{all:unset;cursor:pointer;font-weight:700;color:#F3ECDF;text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--loud);text-underline-offset:4px}
-.reach.lite a:focus-visible{outline:3px solid #F3ECDF;outline-offset:3px}
+.reach.lite p b{color:#FFFFFF}
+.reach.lite a{all:unset;cursor:pointer;font-weight:700;color:#FFFFFF;text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--loud);text-underline-offset:4px}
+.reach.lite a:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
 </style>
 <style id="founding">.tier .fp{margin:-6px 0 14px;font:500 11px/1.4 "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
-.fdeal{display:inline-flex;align-items:stretch;margin:0 0 18px;border:3px solid #141414;border-radius:999px;overflow:hidden;box-shadow:4px 4px 0 #141414;font-family:"DM Mono",monospace;font-weight:500;font-size:14px;letter-spacing:.1em;text-transform:uppercase;line-height:1.2;rotate:-2deg;transform-origin:18% 60%;animation:llfdeal 5s ease-in-out infinite}
+.fdeal{display:inline-flex;align-items:stretch;margin:0 0 18px;border:3px solid #000000;border-radius:999px;overflow:hidden;box-shadow:4px 4px 0 #000000;font-family:"DM Mono",monospace;font-weight:500;font-size:14px;letter-spacing:.1em;text-transform:uppercase;line-height:1.2;rotate:-2deg;transform-origin:18% 60%;animation:llfdeal 5s ease-in-out infinite}
 .fdeal{width:max-content!important;max-width:none!important}.fdeal span{display:flex;align-items:center;flex:none;padding:8px 14px;white-space:nowrap}
-.fdeal .a{background:#FF4B1F;color:#141414;border-right:3px solid #141414}
-.fdeal .b{background:#FBF7EF;color:#141414}
+.fdeal .a{background:#FF4B1F;color:#000000;border-right:3px solid #000000}
+.fdeal .b{background:#FFFFFF;color:#000000}
 @keyframes llfdeal{0%,80%,100%{rotate:-2deg}84%{rotate:3deg}88%{rotate:-5deg}92%{rotate:2deg}96%{rotate:-3deg}}
-.tier .fp{opacity:1}.tier .fp span.t{opacity:.75}.prices .fp b{display:inline-block;margin-bottom:6px;padding:4px 11px;border:2px solid #141414;border-radius:999px;background:#FF4B1F;color:#141414;font-weight:500;font-size:12px;letter-spacing:.1em;white-space:nowrap;box-shadow:2px 2px 0 #141414}
+.tier .fp{opacity:1}.tier .fp span.t{opacity:.75}.prices .fp b{display:inline-block;margin-bottom:6px;padding:4px 11px;border:2px solid #000000;border-radius:999px;background:#FF4B1F;color:#000000;font-weight:500;font-size:12px;letter-spacing:.1em;white-space:nowrap;box-shadow:2px 2px 0 #000000}
 @media (max-width:560px){.fdeal{font-size:11px;letter-spacing:.04em}.fdeal span{padding:7px 9px}}
 @media (prefers-reduced-motion:reduce){.fdeal{animation:none}}
 </style>
@@ -772,9 +770,9 @@ dialog.pop{box-shadow:none}
 .xtras .xmenu .xi:nth-child(n+4){border-top:2px dashed rgba(20,20,20,.28)}
 .xtras .xmenu .xi:not(:nth-child(3n+1)){border-left:2px dashed rgba(20,20,20,.28)}
 .xtras .xmenu .xt{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 6px}
-.xtras .xmenu .xt b{font:700 17px/1.25 "DM Sans",sans-serif;color:var(--ink)}
-.xtras .xmenu .xp{flex:none;font:900 28px/1 "Big Shoulders",Impact,sans-serif;color:var(--ink);white-space:nowrap}
-.xtras .xmenu .xp small{font:500 14px "DM Sans",sans-serif;color:var(--soft);margin-right:4px}
+.xtras .xmenu .xt b{font:700 17px/1.25 'Archivo',sans-serif;color:var(--ink)}
+.xtras .xmenu .xp{flex:none;font:900 28px/1 'LL Cond',Impact,sans-serif;color:var(--ink);white-space:nowrap}
+.xtras .xmenu .xp small{font:500 14px 'Archivo',sans-serif;color:var(--soft);margin-right:4px}
 .xtras .xmenu .xp small.per{margin:0 0 0 2px}
 .xtras .xmenu .xd{margin:0;font-size:15px;line-height:1.45;color:var(--soft);text-wrap:pretty}
 .xtras .fine{max-width:78ch}
@@ -785,16 +783,16 @@ dialog.pop{box-shadow:none}
 .xtras .xmore{display:none}
 @media(max-width:640px){
 .xtras.fold .xmenu .xi:nth-child(n+4){display:none}
-.xtras .xmore:not([hidden]){display:inline-flex;align-items:center;gap:8px;margin:18px 0 0;min-height:46px;padding:0 18px;border:3px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:700 16px "DM Sans",sans-serif;box-shadow:4px 4px 0 var(--line);cursor:pointer}
+.xtras .xmore:not([hidden]){display:inline-flex;align-items:center;gap:8px;margin:18px 0 0;min-height:46px;padding:0 18px;border:3px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:700 16px 'Archivo',sans-serif;box-shadow:4px 4px 0 var(--line);cursor:pointer}
 .xtras .xmore::after{content:"";width:8px;height:8px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:translateY(-2px) rotate(45deg)}
 .xtras .xmore[aria-expanded="true"]::after{transform:translateY(2px) rotate(-135deg)}
 .xtras .xmore:focus-visible{outline:3px solid var(--loud);outline-offset:3px}
 }
-.skip{position:absolute;left:12px;top:-60px;z-index:60;background:var(--loud);color:#141414;padding:10px 14px;border:3px solid #141414;border-radius:10px;font-weight:700}
+.skip{position:absolute;left:12px;top:-60px;z-index:60;background:var(--loud);color:#000000;padding:10px 14px;border:3px solid #000000;border-radius:10px;font-weight:700}
 .skip:focus{top:12px}
 </style>
 <style>/* concept label on the picture (13 Dec) */
-.look.bcard .art::before,.ll-cl::before{content:"A Little Loud brand concept";position:absolute;left:8px;top:8px;z-index:3;max-width:calc(100% - 16px);box-sizing:border-box;font:500 9px/1.35 "DM Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#141414;background:#FBF7EF;border:1.5px solid #141414;border-radius:3px;padding:4px 6px 3px;pointer-events:none;text-align:left}
+.look.bcard .art::before,.ll-cl::before{content:"A Little Loud brand concept";position:absolute;left:8px;top:8px;z-index:3;max-width:calc(100% - 16px);box-sizing:border-box;font:500 9px/1.35 "DM Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#000000;background:#FFFFFF;border:1.5px solid #000000;border-radius:3px;padding:4px 6px 3px;pointer-events:none;text-align:left}
 .ll-cl-s{position:relative}
 </style>
 <style id="tp">
@@ -805,7 +803,7 @@ dialog.pop{box-shadow:none}
 .sb-g{position:absolute;inset:0;display:flex;z-index:0;pointer-events:none;border-radius:inherit}
 .sb-g i{display:block;flex:1 1 auto;background:var(--loud);opacity:0;transform:scaleY(.12);transform-origin:50% 100%;transition:opacity .09s linear,transform .13s cubic-bezier(.2,.9,.3,1)}
 .sb-g i.on{opacity:1;transform:scaleY(1)}
-.sb.lit{background:var(--loud)!important;color:#141414!important}
+.sb.lit{background:var(--loud)!important;color:#000000!important}
 .sb.lit .vh{color:inherit}
 @media (prefers-reduced-motion:reduce){.sb-g{display:none}}
 
@@ -825,12 +823,12 @@ dialog.pop{box-shadow:none}
 .bnext .art{display:grid;place-items:center;border:3px dashed #8A8178;background:rgba(243,236,223,.04);text-align:center;padding:20px}
 .bnext .art::before{content:none}
 .bnext .bn-in{display:grid;gap:10px;justify-items:center}
-.bnext .bn-q{font:800 clamp(20px,2.2vw,26px)/1.1 inherit;color:#F3ECDF;margin:0}
+.bnext .bn-q{font:800 clamp(20px,2.2vw,26px)/1.1 inherit;color:#FFFFFF;margin:0}
 .bnext .bn-p{font-size:14px;color:#C9C0B2;margin:0;max-width:22ch}
 .bnext .bn-go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:3px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;box-shadow:4px 4px 0 var(--line)}
 .look.bnext .art svg{display:block;width:44px;height:44px;flex:none}
 .look.bnext .art{aspect-ratio:3/2}
-.bnext svg g{stroke:#F3ECDF}
+.bnext svg g{stroke:#FFFFFF}
 .sb-t{position:relative;z-index:1}
 
 /* 5. the studio clock */
@@ -860,7 +858,7 @@ dialog.pop{box-shadow:none}
 <style id="mm-css">
 /* ===== v10: the studio menu, four panels that open onto real pages (preview, 14 Dec) ===== */
 .nav{z-index:50}
-.links .mm-t{display:inline-flex;align-items:center;gap:8px;padding:10px 0;border:0;background:none;color:var(--ink);font:500 16px/1.2 "DM Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.links .mm-t{display:inline-flex;align-items:center;gap:8px;padding:10px 0;border:0;background:none;color:var(--ink);font:500 16px/1.2 'Archivo',system-ui,sans-serif;cursor:pointer;white-space:nowrap}
 .links .mm-t::after{content:"";width:7px;height:7px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
 .links .mm-t[aria-expanded=true]::after{transform:translateY(2px) rotate(-135deg)}
 .links .mm-t:hover,.links .mm-t[aria-expanded=true]{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--loud);text-underline-offset:6px}
@@ -883,8 +881,8 @@ dialog.pop{box-shadow:none}
 .mm-l .soon b::after,.mnav .soon::after{content:"Coming";margin-left:8px;font:500 10px/1 "DM Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:99px;padding:3px 7px 2px;vertical-align:3px;white-space:nowrap}
 .mm-l.two{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
 .mm-l.two b{font-size:16px}
-.mm-feat{display:grid;gap:10px;align-content:start;padding:22px 22px 20px;border:3px solid var(--line);border-radius:16px;background:var(--loud);color:#141414;box-shadow:6px 6px 0 var(--line);text-decoration:none;transition:translate .12s,box-shadow .12s}
-.mm-feat .t{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:36px;line-height:.95}
+.mm-feat{display:grid;gap:10px;align-content:start;padding:22px 22px 20px;border:3px solid var(--line);border-radius:16px;background:var(--loud);color:#000000;box-shadow:6px 6px 0 var(--line);text-decoration:none;transition:translate .12s,box-shadow .12s}
+.mm-feat .t{font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:36px;line-height:.95}
 .mm-feat p{margin:0;font-size:15px;line-height:1.45}
 .mm-feat .p{font-weight:700;font-size:16px}
 .mm-feat .go{font-weight:700}
@@ -898,9 +896,9 @@ dialog.pop{box-shadow:none}
 .mm-foot b{color:var(--ink)}
 .mm-foot a{color:var(--ink);font-weight:700}
 .mnav .mg{border-bottom:3px solid var(--line)}
-.mnav .mg>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;cursor:pointer;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,8vw,40px);line-height:1}
+.mnav .mg>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;cursor:pointer;font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,8vw,40px);line-height:1}
 .mnav .mg>summary::-webkit-details-marker{display:none}
-.mnav .mg>summary::after{content:"+";font:700 30px/1 "DM Sans",sans-serif;color:var(--loud);transition:rotate .2s}
+.mnav .mg>summary::after{content:"+";font:700 30px/1 'Archivo',sans-serif;color:var(--loud);transition:rotate .2s}
 .mnav .mg[open]>summary::after{rotate:45deg}
 .mnav .mg>summary:focus-visible{outline:3px solid var(--loud);outline-offset:3px}
 .mnav .mg .msub{border-bottom:0;padding:0 0 16px}
@@ -914,7 +912,7 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
 .pghead{padding-block:clamp(40px,6.5vw,84px) clamp(22px,3vw,36px)}
 .pghead .crumb{margin:0 0 18px;font:500 13px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
 .pghead .crumb a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--loud);text-decoration-thickness:2px;text-underline-offset:4px}
-.pghead h1{margin:0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(64px,11vw,148px);line-height:.88;letter-spacing:-.005em}
+.pghead h1{margin:0;font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(64px,11vw,148px);line-height:.88;letter-spacing:-.005em}
 .pghead .lede{margin:22px 0 0;max-width:60ch;font-size:clamp(18px,1.6vw,22px);line-height:1.5}
 .pghead.slim{padding-block:clamp(22px,3vw,32px) 0}
 .pghead.slim .crumb{margin:0}
@@ -923,9 +921,9 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
 .svc-g a:hover{translate:-2px -2px;box-shadow:8px 8px 0 var(--line)}
 .svc-g a:focus-visible{outline:3px solid var(--loud);outline-offset:4px}
 .svc-g .k{font-size:14px;line-height:1.4;color:var(--soft)}
-.svc-g h3{margin:2px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,2.5vw,34px);line-height:.95}
-.svc-g .p{margin:12px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:40px;line-height:1}
-.svc-g .p small{display:block;margin-top:5px;font:500 13px/1.35 "DM Sans",system-ui,sans-serif;color:var(--soft)}
+.svc-g h3{margin:2px 0 0;font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,2.5vw,34px);line-height:.95}
+.svc-g .p{margin:12px 0 0;font-family:'LL Cond',Impact,sans-serif;font-weight:900;font-size:40px;line-height:1}
+.svc-g .p small{display:block;margin-top:5px;font:500 13px/1.35 'Archivo',system-ui,sans-serif;color:var(--soft)}
 .svc-g .st2{margin:10px 0 0;font-size:15px;line-height:1.45}
 .svc-g .go{margin-top:12px;font-weight:700}
 @media(max-width:1000px){.svc-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -975,31 +973,31 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
 .stg::before{background:var(--line);opacity:.16}
 .stg .fill{background:var(--loud);transform-origin:50% 0;transform:scaleY(var(--p,0))}
 .stg>li{position:relative;counter-increment:s;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px 32px;align-items:start;border:3px solid var(--line);border-radius:18px;background:var(--card);box-shadow:6px 6px 0 var(--line);padding:22px 26px}
-.stg>li::before{content:counter(s);position:absolute;left:-64px;top:18px;width:44px;height:44px;display:grid;place-items:center;border:3px solid var(--line);border-radius:50%;background:var(--bg);font:900 22px/1 "Big Shoulders",Impact,sans-serif;transition:background .25s,scale .3s cubic-bezier(.34,1.56,.64,1)}
+.stg>li::before{content:counter(s);position:absolute;left:-64px;top:18px;width:44px;height:44px;display:grid;place-items:center;border:3px solid var(--line);border-radius:50%;background:var(--bg);font:900 22px/1 'LL Cond',Impact,sans-serif;transition:background .25s,scale .3s cubic-bezier(.34,1.56,.64,1)}
 .stg>li.on::before{background:var(--loud);scale:1.08}
-.stg h3{margin:0 0 6px;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,3.4vw,40px);line-height:1}
+.stg h3{margin:0 0 6px;font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,3.4vw,40px);line-height:1}
 .stg .w p{margin:0;font-size:17px;line-height:1.55}
 .stg dl{margin:0;display:grid;gap:10px;padding-left:22px;border-left:3px solid var(--line)}
 .stg dt{font:500 11px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
 .stg dd{margin:2px 0 0;font-weight:700;font-size:16px;line-height:1.4}
 @media(max-width:760px){.stg{padding-left:54px}.stg::before,.stg .fill{left:17px}.stg>li{grid-template-columns:minmax(0,1fr);padding:20px}.stg>li::before{left:-54px;width:38px;height:38px;font-size:19px}.stg dl{padding-left:0;border-left:0;padding-top:14px;border-top:3px solid var(--line)}}
 
-.fw{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:20px 36px;align-items:center;margin-top:44px;padding:30px 32px;border:3px solid var(--line);border-radius:20px;background:var(--loud);color:#141414;box-shadow:8px 8px 0 var(--line);text-decoration:none;transition:translate .12s,box-shadow .12s}
+.fw{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:20px 36px;align-items:center;margin-top:44px;padding:30px 32px;border:3px solid var(--line);border-radius:20px;background:var(--loud);color:#000000;box-shadow:8px 8px 0 var(--line);text-decoration:none;transition:translate .12s,box-shadow .12s}
 .fw:hover{translate:-2px -2px;box-shadow:10px 10px 0 var(--line)}
 .fw:focus-visible{outline:3px solid var(--line);outline-offset:4px}
 .fw .flag{position:absolute;top:-16px;right:26px;padding:6px 12px;border:3px solid var(--line);border-radius:999px;background:var(--bg);font-weight:700;font-size:14px;transform:rotate(3deg)}
 .fw .k{margin:0 0 4px;font:500 11px/1.3 "DM Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}
-.fw h3{margin:0 0 8px;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(38px,4.4vw,54px);line-height:.95}
+.fw h3{margin:0 0 8px;font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(38px,4.4vw,54px);line-height:.95}
 .fw-a p:last-child{margin:0;font-size:17px;line-height:1.5}
 .fw ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:500}
 .fw li{padding-left:24px;position:relative;line-height:1.4}
-.fw li::before{content:"";position:absolute;left:0;top:.45em;width:11px;height:11px;border-radius:50%;background:#141414}
+.fw li::before{content:"";position:absolute;left:0;top:.45em;width:11px;height:11px;border-radius:50%;background:#000000}
 .fw-p{display:grid;gap:4px;justify-items:start}
-.fw-p .amt{margin:0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;font-size:60px;line-height:.9}
+.fw-p .amt{margin:0;font-family:'LL Cond',Impact,sans-serif;font-weight:900;font-size:60px;line-height:.9}
 .fw-p .sm{margin:0;font-size:14px;font-weight:500}
 .fw-p .go{margin-top:8px;font-weight:700}
 @media(max-width:900px){.fw{grid-template-columns:minmax(0,1fr);padding:28px 22px}}
-.adds-h{margin:48px 0 0;font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,3vw,36px);line-height:1}
+.adds-h{margin:48px 0 0;font-family:'LL Cond',Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,3vw,36px);line-height:1}
 #buy .adds{margin-top:18px}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.stg .fill{transform:none}.stg>li::before{transition:none}.fw{transition:none}}
@@ -1033,9 +1031,9 @@ img[src$="stevie-bw.jpg"]{max-width:318px!important}
 .svc4 em{display:block;font-style:normal;font-weight:700;margin-top:10px;font-size:16px}
 @media(prefers-reduced-motion:reduce){.svc4 a{transition:none}}
 .svc4 .offer{grid-column:1/-1;margin:8px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:15px;line-height:1.5}
-.offer .opill{background:var(--loud);color:#141414;border:2px solid var(--line);border-radius:999px;padding:3px 12px;font-weight:700;font-size:13px;white-space:nowrap;box-shadow:2px 2px 0 var(--line)}
+.offer .opill{background:var(--loud);color:#000000;border:2px solid var(--line);border-radius:999px;padding:3px 12px;font-weight:700;font-size:13px;white-space:nowrap;box-shadow:2px 2px 0 var(--line)}
 .svc4 .offer span{display:inline;margin:0;font-size:15px;line-height:1.5;color:var(--ink)}
-.svc4 .offer .opill{display:inline-block;font-size:13px;color:#141414}
+.svc4 .offer .opill{display:inline-block;font-size:13px;color:#000000}
 .svc4 .offer a{display:inline;padding:0;border:0;border-radius:0;background:none;box-shadow:none;translate:none;color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--loud);text-decoration-thickness:3px;text-underline-offset:4px}
 .svc4 .offer a:hover{translate:none;box-shadow:none}
 .tfig{margin:0 0 22px;max-width:460px;border:2.5px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:5px 5px 0 var(--line);background:var(--card)}
@@ -1057,7 +1055,7 @@ html.lenis,html.lenis body{height:auto}
 .wk-l{list-style:none;margin:0 0 20px;padding:0}
 .wk-l a{position:relative;display:flex;align-items:baseline;gap:12px;padding:4px 0;color:var(--ink);text-decoration:none;transition:opacity .3s ease,padding .45s cubic-bezier(.2,.8,.2,1)}
 .wk-l a::before{content:"";position:absolute;left:0;top:50%;width:16px;height:4px;margin-top:-3px;background:var(--loud);transform:scaleX(0);transform-origin:0 50%;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
-.wk-l b{font:900 clamp(26px,2.2vw,32px)/1 "Big Shoulders",Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
+.wk-l b{font:900 clamp(26px,2.2vw,32px)/1 'LL Cond',Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
 .wk-l small{font-size:13px;line-height:1.2;color:var(--soft);white-space:nowrap}
 .wk.dim .wk-l a{opacity:.32}
 .wk .wk-l a.on{opacity:1;padding-left:26px}
@@ -1069,136 +1067,65 @@ html.lenis,html.lenis body{height:auto}
 .wk-frames img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);scale:1.24}
 .wk-frames img.in{clip-path:inset(0 0 0 0);scale:1;transition:clip-path .85s cubic-bezier(.77,0,.18,1),scale 1.4s cubic-bezier(.16,.84,.24,1)}
 .wk-frames img.now{transition:none}
-.wk-tag{position:absolute;left:12px;top:12px;z-index:60;padding:5px 8px 4px;background:#F3ECDF;color:#141414;border:1.5px solid #141414;border-radius:3px;font:500 10px/1.2 "DM Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
+.wk-tag{position:absolute;left:12px;top:12px;z-index:60;padding:5px 8px 4px;background:#FFFFFF;color:#000000;border:1.5px solid #000000;border-radius:3px;font:500 10px/1.2 "DM Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
 .wk-cap{position:absolute;right:12px;bottom:12px;z-index:60}
-.wk-see{display:inline-block;padding:7px 11px 6px;background:#F3ECDF;color:#141414;border:1.5px solid #141414;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+.wk-see{display:inline-block;padding:7px 11px 6px;background:#FFFFFF;color:#000000;border:1.5px solid #000000;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
 .wk-see span{display:inline-block;transition:translate .3s}
 .wk-stage:hover .wk-see span{translate:4px 0}
 @media (prefers-reduced-motion:reduce){.wk-frames img.in{transition:none}}
 </style>
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ll/chrome.css">
+<link rel="stylesheet" href="/ll/inner.css">
 </head>
 <body>
 <a class="skip" href="#top">Skip to the content</a>
 
-<header class="nav">
-  <div class="wrap">
-    <a class="logo" href="/" aria-label="Little Loud Studio, home">
-      <svg viewBox="0 0 220 220" aria-hidden="true"><g fill="var(--loud)" transform="translate(10 10)"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="var(--card)" stroke="var(--line)" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="none" stroke="var(--line)" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"/><path d="M138 60A34 34 0 0 1 138 108"/><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"/></g></svg>
-      <span class="l1">little</span><span class="l2">LOUD</span><span class="l3">STUDIO</span>
-    </a>
-    <nav class="links" aria-label="Main">
-      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-design">What I design</button>
-      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-work">Work</button>
-      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-studio">Studio</button>
-      <a href="/prices.html">Prices</a>
-      <p class="clock" id="clock" hidden><i aria-hidden="true"></i><span>Gateshead <b id="clock-t">--:--</b></span></p>
-      <a class="btn loud" href="/contact.html">Start a project</a>
-      <button class="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
-    </nav>
-  </div>
-
-  <div class="mm" id="mm-design" hidden>
-    <div class="mm-in" style="--c:3">
-      <div>
-        <p class="mm-h">Four services</p>
-        <ul class="mm-l">
-          <li><a href="/logos-and-branding.html"><b>Logos and branding</b><small>So people remember you</small></a></li>
-          <li><a href="/websites-and-online-shops.html"><b>Websites and online shops</b><small>Designed and built, so people can find you and buy</small></a></li>
-          <li><a href="/social-media.html"><b>Social media</b><small>So people keep seeing you</small></a></li>
-          <li><a href="/photo-days.html"><b>Photo days</b><small>So people see the real you</small></a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="mm-h">Ongoing</p>
-        <ul class="mm-l">
-          <li><a href="/social-media.html"><b>Stay Loud</b><small>Your posts, every month</small></a></li>
-          <li><a href="/websites-and-online-shops.html#buy"><b>Care plan</b><small>Hosting, changes and looking after it</small></a></li>
-        </ul>
-        <p class="mm-h" style="margin-top:22px">Extras</p>
-        <ul class="mm-l">
-          <li><a href="/prices.html#xmenu"><b>Design check · £50</b><small>Your logo, website, Instagram and Google profile, reviewed</small></a></li>
-          <li><a href="/prices.html"><b>All prices</b><small>Every price, fixed and on show</small></a></li>
-        </ul>
-      </div>
-      <a class="mm-feat" href="/prices.html">
-        <span class="t">The Full Works</span>
-        <p>Brand, website, socials and photos... all going live on the same day.</p>
-        <p class="p">£695 · first 10 only · then £1,195</p>
-        <span class="go">What's in it <span aria-hidden="true">&rarr;</span></span>
-      </a>
-      <p class="mm-foot"><b>You'll talk to Stevie.</b><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></p>
-    </div>
-  </div>
-
-  <div class="mm" id="mm-work" hidden>
-    <div class="mm-in wk">
-      <div class="wk-lists">
-        <div>
-          <p class="mm-h">Brand concepts</p>
-          <ul class="wk-l"><li><a href="/work/second-sitting.html" data-i="0" data-k="c"><b>Second Sitting</b><small>Upholsterer</small></a></li><li><a href="/work/prove.html" data-i="1" data-k="c"><b>PROVE</b><small>Bakery</small></a></li><li><a href="/work/haar.html" data-i="2" data-k="c"><b>HAAR</b><small>Cold-water surf shop</small></a></li><li><a href="/work/low-tide.html" data-i="3" data-k="c"><b>Low Tide</b><small>Natural wine bar</small></a></li><li><a href="/work/side-b.html" data-i="4" data-k="c"><b>Side B</b><small>Records and listening bar</small></a></li><li><a href="/work/night-shift.html" data-i="5" data-k="c"><b>Night Shift</b><small>Tattoo studio</small></a></li><li><a href="/work/rerun.html" data-i="6" data-k="c"><b>Rerun</b><small>Vintage and reworked</small></a></li><li><a href="/work/still.html" data-i="7" data-k="c"><b>Still</b><small>Pilates studio</small></a></li><li><a href="/work/ground-floor.html" data-i="8" data-k="c"><b>Ground Floor</b><small>Coffee roasters</small></a></li></ul>
-        </div>
-        <div>
-          <p class="mm-h">Real clients</p>
-          <ul class="wk-l"><li><a href="/work/gather-and-give.html" data-i="9" data-k="r"><b>Gather &amp; Give</b><small>Christmas community group</small></a></li><li><a href="/work/clear-fitness.html" data-i="10" data-k="r"><b>Clear Fitness</b><small>Personal training gym</small></a></li></ul>
-          <ul class="mm-l wk-go">
-            <li><a href="/work.html"><b>All the work <span aria-hidden="true">&rarr;</span></b></a></li>
-            <li><a href="/contact.html"><b>Your brand next? <span aria-hidden="true">&rarr;</span></b></a></li>
-          </ul>
-        </div>
-      </div>
-      <a class="wk-stage" href="/work/second-sitting.html" tabindex="-1" aria-hidden="true">
-        <span class="wk-frames"><img src="/work/img/reel-second-sitting-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-prove-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-haar-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-low-tide-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-side-b-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-night-shift-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-rerun-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-still-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-ground-floor-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-gather-and-give-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""><img src="/work/img/reel-clear-fitness-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt=""></span>
-        <span class="wk-tag">A Little Loud brand concept</span>
-        <span class="wk-cap"><span class="wk-see">See the whole brand <span>&rarr;</span></span></span>
-      </a>
-      <p class="mm-foot"><b>You'll talk to Stevie.</b><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></p>
-    </div>
-  </div>
-
-  <div class="mm" id="mm-studio" hidden>
-    <div class="mm-in" style="--c:3">
-      <div>
-        <p class="mm-h">The studio</p>
-        <ul class="mm-l">
-          <li><a href="/about.html"><b>About Stevie</b><small>Who you'll be talking to</small></a></li>
-          <li><a href="/how-i-work.html"><b>How I work</b><small>Six stages, from first chat to launch</small></a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="mm-h">Before you start</p>
-        <ul class="mm-l">
-          <li><a href="/questions.html"><b>Questions</b><small>The ones everyone asks</small></a></li>
-          <li><a href="/contact.html"><b>Contact</b><small>Email, a free chat or the 30 second form</small></a></li>
-        </ul>
-      </div>
-      <div class="mm-note">
-        <p class="mm-h">Designed in the North East</p>
-        <p>One person, start to finish. Based in Gateshead, working with independents all over the UK.</p>
-      </div>
-      <p class="mm-foot"><b>You'll talk to Stevie.</b><a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></p>
-    </div>
-  </div>
-
-  <div class="mnav" id="mnav" hidden>
-    <nav class="mlinks" aria-label="Menu"> <a href="/">Home</a>
-      <details class="mg"><summary>What I design</summary><div class="msub">
-        <a href="/logos-and-branding.html">Logos &amp; branding</a><a href="/websites-and-online-shops.html">Websites &amp; online shops</a><a href="/social-media.html">Social media</a><a href="/photo-days.html">Photo days</a><a href="/prices.html">The Full Works</a><a href="/social-media.html">Stay Loud</a><a href="/websites-and-online-shops.html#buy">Care plan</a><a href="/prices.html#xmenu">Design check</a>
-      </div></details>
-      <details class="mg"><summary>Work</summary><div class="msub">
-        <a href="/work/second-sitting.html">Second Sitting, a concept</a><a href="/work/prove.html">PROVE, a concept</a><a href="/work/haar.html">HAAR, a concept</a><a href="/work/low-tide.html">Low Tide, a concept</a><a href="/work/gather-and-give.html">Gather &amp; Give</a><a href="/work/clear-fitness.html">Clear Fitness</a><a href="/work.html#concept">All the concepts</a>
-      </div></details>
-      <details class="mg"><summary>Studio</summary><div class="msub">
-        <a href="/about.html">About Stevie</a><a href="/how-i-work.html">How I work</a><a href="/questions.html">Questions</a><a href="/contact.html">Contact</a>
-      </div></details>
-      <a href="/prices.html">Prices</a>
-    </nav>
-    <div class="mcta"><a class="btn loud" href="/contact.html">Start a project</a><a class="btn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a></div>
-    <p class="mfoot">You'll talk to Stevie · <a href="mailto:hello@littleloud.studio">hello@littleloud.studio</a> · <a href="https://www.instagram.com/littleloud.studio/">Instagram</a> · <a href="https://www.facebook.com/littleloudstudio">Facebook</a></p>
-  </div>
+<header class="x-hd llx" style="background: #0F4A38; color: #ffffff">
+<div class="x-bar">
+<a class="x-logo" href="/" aria-label="Little Loud Studio, home">
+<svg viewBox="0 0 220 220" aria-hidden="true"><g fill="#FF4B1F" transform="translate(10 10)"><path d="M30 118H54V176H30Z"></path><path d="M70 36H108V132H176V176H70Z"></path></g><g fill="#ffffff" stroke="#000000" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"></path><path d="M70 36H108V132H176V176H70Z"></path></g><g fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"></path><path d="M138 60A34 34 0 0 1 138 108"></path><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"></path></g></svg>
+<span class="x-l1" style="font-family: 'Instrument Serif', serif; font-style: italic">little</span>
+<span class="x-l2" style="font-family: 'Big Shoulders', sans-serif; font-weight: 900; color: #ffffff; text-shadow: 3px 3px 0 #000000">LOUD</span>
+<span class="x-l3" style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 3px; align-self: flex-end; padding-bottom: 12px">STUDIO</span>
+</a>
+<nav class="x-dn" aria-label="Main">
+<button type="button" class="x-nb" data-menu="design" aria-expanded="false" aria-controls="p-design">What I design <svg width="14" height="10" viewBox="0 0 16 11" aria-hidden="true"><path d="M2 2.5Q6 6 8 8.5Q10.5 5 14 2" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg></button><button type="button" class="x-nb" data-menu="work" aria-expanded="false" aria-controls="p-work">Work <svg width="14" height="10" viewBox="0 0 16 11" aria-hidden="true"><path d="M2 2.5Q6 6 8 8.5Q10.5 5 14 2" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg></button><button type="button" class="x-nb" data-menu="studio" aria-expanded="false" aria-controls="p-studio">Studio <svg width="14" height="10" viewBox="0 0 16 11" aria-hidden="true"><path d="M2 2.5Q6 6 8 8.5Q10.5 5 14 2" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg></button>
+<a class="x-nb" href="/prices.html">Prices</a>
+<span class="x-clock">Gateshead <span data-clock></span></span>
+<a class="x-awn x-hang" href="/contact.html" style="--c: #ffffff">Start a project</a>
+</nav>
+<div class="x-pn">
+<a class="x-awn x-hang" href="/contact.html" style="--c: #ffffff">Start a project</a>
+<button type="button" class="x-menubtn" data-menu="mobile" aria-expanded="false" aria-controls="p-mobile" aria-label="Open menu"><span class="ic-x" hidden><svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><path d="M3 1L17 15M17 1L3 15" stroke="#000000" stroke-width="3" fill="none"></path></svg></span><span class="ic-b"><svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><path d="M1 2H19M1 8H19M1 14H19" stroke="#000000" stroke-width="3" fill="none"></path></svg></span><span class="x-word">Menu</span></button>
+</div>
+</div>
+<div class="x-prog" aria-hidden="true"></div><div class="x-panel" id="p-design" data-lenis-prevent hidden><div class="x-cols"><div style="flex: 1 1 300px"><p class="x-mh">Four services</p><a class="x-ml" href="/logos-and-branding.html"><b>Logos and branding</b><span>So people remember you</span></a><a class="x-ml" href="/websites-and-online-shops.html"><b>Websites and online shops</b><span>Designed and built, so people can find you and buy</span></a><a class="x-ml" href="/social-media.html"><b>Social media</b><span>So people keep seeing you</span></a><a class="x-ml" href="/photo-days.html"><b>Photo days</b><span>So people see the real you</span></a></div><div style="flex: 1 1 240px"><p class="x-mh">Ongoing</p><a class="x-ml" href="/social-media.html"><b>Stay Loud</b><span>Your posts, every month</span></a><a class="x-ml" href="/websites-and-online-shops.html#buy"><b>Care plan</b><span>Hosting, changes and looking after it</span></a><p class="x-mh" style="margin-top: 18px">Extras</p><a class="x-ml" href="/prices.html#xmenu"><b>Design check, £50</b><span>Your logo, website, Instagram and Google profile, reviewed</span></a><a class="x-ml" href="/prices.html"><b>All prices</b><span>Every price, fixed and on show</span></a></div><div style="flex: 0 1 320px; align-self: flex-start; background: #FF4B1F; border: 4px solid #000000; padding: 20px 24px"><p style="font-size: 36px; line-height: 1; font-weight: 900; font-stretch: 68%; text-transform: uppercase">The Full Works</p><p style="margin: 10px 0; font-weight: 600">Brand, website, socials and photos... all going live on the same day.</p><p style="font-weight: 800">£695 for the first 10, then £1,195</p><a class="x-tl" href="/prices.html">What's in it</a></div></div><div class="x-mfoot"><span>You'll talk to Stevie.</span><a class="x-tl" href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a class="x-tl" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9">Book a free chat</a></div></div><div class="x-panel" id="p-work" data-lenis-prevent hidden><div class="x-cols">
+<div style="flex: 1 1 260px">
+<p class="x-mh">Brand concepts</p>
+<a class="x-wkl x-on" href="/work/second-sitting.html"><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">Second Sitting</span> <span style="font-size: 14px">Upholsterer</span></a><a class="x-wkl" href="/work/prove.html"><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">PROVE</span> <span style="font-size: 14px">Bakery</span></a><a class="x-wkl" href="/work/haar.html"><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">HAAR</span> <span style="font-size: 14px">Cold-water surf shop</span></a><a class="x-wkl" href="/work/low-tide.html"><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">Low Tide</span> <span style="font-size: 14px">Natural wine bar</span></a><a class="x-wkl" href="/work/side-b.html"><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">Side B</span> <span style="font-size: 14px">Records and listening bar</span></a><a class="x-wkl" href="/work/night-shift.html"><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">Night Shift</span> <span style="font-size: 14px">Tattoo studio</span></a><a class="x-wkl" href="/work/rerun.html"><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">Rerun</span> <span style="font-size: 14px">Vintage and reworked</span></a><a class="x-wkl" href="/work/still.html"><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">Still</span> <span style="font-size: 14px">Pilates studio</span></a><a class="x-wkl" href="/work/ground-floor.html"><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">Ground Floor</span> <span style="font-size: 14px">Coffee</span></a>
+</div>
+<div style="flex: 1 1 220px">
+<p class="x-mh">Real clients</p>
+<a class="x-wkl" href="/work/gather-and-give.html" data-real><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">Gather &amp; Give</span> <span style="font-size: 14px">Christmas group</span></a><a class="x-wkl" href="/work/clear-fitness.html" data-real><span style="font-size: 24px; font-weight: 900; font-stretch: 75%; text-transform: uppercase">Clear Fitness</span> <span style="font-size: 14px">Gym</span></a>
+<p style="margin-top: 22px"><a class="x-tl" href="/work.html">All the work</a></p>
+<p><a class="x-tl" href="/contact.html">Your brand next?</a></p>
+</div>
+<div style="flex: 0 1 300px; min-width: 240px">
+<div style="position: relative; aspect-ratio: 4 / 5; overflow: hidden; border: 4px solid #000000">
+<div class="x-frames" style="position: absolute; inset: -12px; transition: transform .45s ease-out">
+<img class="x-shot x-on" src="/work/img/reel-second-sitting-720.jpg" alt="Second Sitting" loading="lazy"><img class="x-shot" src="/work/img/reel-prove-720.jpg" alt="PROVE" loading="lazy"><img class="x-shot" src="/work/img/reel-haar-720.jpg" alt="HAAR" loading="lazy"><img class="x-shot" src="/work/img/reel-low-tide-720.jpg" alt="Low Tide" loading="lazy"><img class="x-shot" src="/work/img/reel-side-b-720.jpg" alt="Side B" loading="lazy"><img class="x-shot" src="/work/img/reel-night-shift-720.jpg" alt="Night Shift" loading="lazy"><img class="x-shot" src="/work/img/reel-rerun-720.jpg" alt="Rerun" loading="lazy"><img class="x-shot" src="/work/img/reel-still-720.jpg" alt="Still" loading="lazy"><img class="x-shot" src="/work/img/reel-ground-floor-720.jpg" alt="Ground Floor" loading="lazy"><img class="x-shot" src="/work/img/reel-gather-and-give-720.jpg" alt="Gather &amp; Give" loading="lazy"><img class="x-shot" src="/work/img/reel-clear-fitness-720.jpg" alt="Clear Fitness" loading="lazy">
+</div>
+</div>
+<p style="margin-top: 8px; font-size: 14px; font-weight: 800"><span data-cur-tag>A Little Loud brand concept</span></p>
+<a class="x-tl" data-cur-see href="/work/second-sitting.html">See the whole brand</a>
+</div>
+</div><div class="x-mfoot"><span>You'll talk to Stevie.</span><a class="x-tl" href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a class="x-tl" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9">Book a free chat</a></div></div><div class="x-panel" id="p-studio" data-lenis-prevent hidden><div class="x-cols"><div style="flex: 1 1 280px"><p class="x-mh">The studio</p><a class="x-ml" href="/about.html"><b>About Stevie</b><span>Who you'll be talking to</span></a><a class="x-ml" href="/how-i-work.html"><b>How I work</b><span>From first chat to launch</span></a></div><div style="flex: 1 1 280px"><p class="x-mh">Before you start</p><a class="x-ml" href="/questions.html"><b>Questions</b><span>The ones everyone asks</span></a><a class="x-ml" href="/contact.html"><b>Contact</b><span>Email, a free chat or the 30 second form</span></a></div><div style="flex: 1 1 280px"><p style="font-size: 30px; line-height: 1.05; font-weight: 900; font-stretch: 70%">Designed in the North East</p><p style="margin-top: 10px">One person, start to finish. Based in Gateshead, working with independents all over the UK.</p></div></div><div class="x-mfoot"><span>You'll talk to Stevie.</span><a class="x-tl" href="mailto:hello@littleloud.studio">hello@littleloud.studio</a><a class="x-tl" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9">Book a free chat</a></div></div><div class="x-panel" id="p-mobile" data-lenis-prevent hidden><nav aria-label="Menu" style="padding: 4px 20px 26px"><a class="x-acc" href="/">Home</a><button type="button" class="x-acc" data-acc="design" aria-expanded="false" aria-controls="a-design">What I design<i aria-hidden="true">+</i></button><div id="a-design" hidden style="padding-bottom: 10px"><a class="x-sub" href="/logos-and-branding.html">Logos and branding</a><a class="x-sub" href="/websites-and-online-shops.html">Websites and online shops</a><a class="x-sub" href="/social-media.html">Social media</a><a class="x-sub" href="/photo-days.html">Photo days</a><a class="x-sub" href="/prices.html">The Full Works</a><a class="x-sub" href="/websites-and-online-shops.html#buy">Care plan</a><a class="x-sub" href="/prices.html#xmenu">Design check</a></div><button type="button" class="x-acc" data-acc="work" aria-expanded="false" aria-controls="a-work">Work<i aria-hidden="true">+</i></button><div id="a-work" hidden style="padding-bottom: 10px"><a class="x-sub" href="/work/second-sitting.html">Second Sitting, a concept</a><a class="x-sub" href="/work/prove.html">PROVE, a concept</a><a class="x-sub" href="/work/haar.html">HAAR, a concept</a><a class="x-sub" href="/work/low-tide.html">Low Tide, a concept</a><a class="x-sub" href="/work/gather-and-give.html">Gather &amp; Give</a><a class="x-sub" href="/work/clear-fitness.html">Clear Fitness</a><a class="x-sub" href="/work.html">All the concepts</a></div><button type="button" class="x-acc" data-acc="studio" aria-expanded="false" aria-controls="a-studio">Studio<i aria-hidden="true">+</i></button><div id="a-studio" hidden style="padding-bottom: 10px"><a class="x-sub" href="/about.html">About Stevie</a><a class="x-sub" href="/how-i-work.html">How I work</a><a class="x-sub" href="/questions.html">Questions</a><a class="x-sub" href="/contact.html">Contact</a></div><a class="x-acc" href="/prices.html">Prices</a><div class="x-cta" style="margin: 22px 0 6px"><a class="x-awn" href="/contact.html" style="--c: #FF4B1F">Start a project</a><a class="x-awn" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" style="--c: #000000; --t: #ffffff">Book a free chat</a></div><p style="font-size: 15px">You'll talk to Stevie. <a class="x-tl" href="mailto:hello@littleloud.studio">hello@littleloud.studio</a></p></nav></div>
 </header>
+<button type="button" class="x-veil llx" hidden aria-label="Close the menu" tabindex="-1"></button>
 
 <main id="top">
-<section class="band pghead" aria-labelledby="h-page"><div class="wrap"><p class="crumb"><a href="/">Home</a> / Bars and restaurants</p><h1 id="h-page">Logos, websites and socials for bars and restaurants</h1><p class="lede">People decide where to eat on their phone before they ever see your door. I design brands, websites and socials for bars and restaurants that make that decision easy. I'm based in Gateshead and I work with independents all over the UK.</p></div></section>
+<section class="band pghead" aria-labelledby="h-page"><div class="wrap"><p class="crumb"><a href="/">Home</a> / Bars and restaurants</p><h1 id="h-page" class="ll-title"><span class="ll-sr">Logos, websites and socials for bars and restaurants</span><span class="only-desk"><svg viewBox="-4 -6 910 418" aria-hidden="true" data-label="Logos, websites and socials for bars and restaurants" style="display: block; width: min(910px, 128.2vw); max-width: 100%; height: auto"><path d="M27.4 -0.4 4.8 -0.3 4.8 84.1 14.1 94.2 61.0 94.2 61.0 74.6 51.7 64.5 36.7 64.5 36.7 9.8ZM84.1 -1.1 77.2 1.4 71.7 5.5 68.0 10.4 65.2 16.7 63.2 24.3 62.2 33.5 61.9 46.2 62.7 56.0 64.3 64.2 66.8 71.0 70.1 76.4 83.5 90.6 88.6 93.4 94.6 95.1 103.0 95.7 111.0 94.6 116.6 92.4 122.2 88.3 125.9 83.4 128.7 77.2 130.6 69.5 131.6 60.4 131.8 47.6 131.1 37.9 129.5 29.6 127.1 22.8 123.8 17.4 110.3 3.2 105.2 0.4 99.2 -1.3 90.8 -1.8ZM94.5 65.6 94.6 35.6 95.8 31.1 98.0 28.5 99.3 28.2 99.6 51.2 99.2 58.7 97.9 63.0 96.8 64.5ZM161.8 -1.6 155.5 -0.3 150.0 2.2 145.4 5.9 141.6 10.9 138.7 17.2 136.6 24.7 135.5 33.7 135.2 45.0 136.1 56.3 138.2 65.7 140.5 71.5 144.7 77.7 154.0 87.8 159.1 92.2 165.2 94.8 172.2 95.7 178.1 95.2 183.2 93.4 187.6 90.0 191.6 94.2 203.2 94.2 203.2 47.0 197.3 40.5 203.2 40.3 202.8 32.7 201.7 27.1 200.0 22.2 197.1 17.4 187.9 7.3 184.2 3.5 180.4 1.1 175.0 -0.9 168.9 -1.8ZM168.3 32.3 170.2 29.1 172.0 28.1 172.2 30.3 178.1 36.8 167.7 36.8ZM167.5 57.6 171.5 61.9 169.9 64.5 167.8 65.7ZM229.3 -1.1 222.5 1.4 216.9 5.5 213.2 10.4 210.4 16.7 208.5 24.3 207.4 33.5 207.2 46.2 208.0 56.0 209.6 64.2 212.0 71.0 215.3 76.4 228.8 90.6 233.9 93.4 239.9 95.1 248.2 95.7 255.0 94.9 261.9 92.4 267.4 88.3 271.1 83.4 273.9 77.2 275.8 69.5 276.9 60.4 277.1 47.6 276.3 37.9 274.8 29.6 272.3 22.8 269.0 17.4 255.6 3.2 250.5 0.4 244.4 -1.3 236.1 -1.8ZM239.7 65.6 239.8 35.6 241.0 31.1 243.2 28.5 244.6 28.2 244.8 51.2 244.4 58.7 243.2 63.0 242.1 64.5ZM301.0 -1.5 295.7 -0.1 290.9 2.4 287.2 5.6 284.2 9.6 282.1 14.7 281.1 19.9 280.8 26.4 282.0 34.2 285.6 41.4 297.7 54.6 299.9 56.3 280.0 56.3 280.1 64.5 281.1 70.1 283.2 75.2 286.2 79.1 295.4 89.2 299.1 92.1 303.4 94.0 309.0 95.2 315.8 95.7 322.4 95.1 327.2 93.8 331.4 91.7 334.9 88.8 338.3 84.3 340.3 79.6 341.5 74.2 341.9 68.0 341.6 63.1 340.7 58.9 339.0 54.9 336.7 51.6 324.8 38.9 319.7 35.5 340.2 35.4 339.9 26.4 338.4 20.6 336.8 17.5 323.4 2.8 318.0 -0.2 314.2 -1.2 306.7 -2.0ZM313.0 31.9 313.4 29.4 318.4 34.7ZM303.2 58.2 309.5 61.4 308.9 64.4ZM344.8 61.9 344.7 84.0 350.6 90.6 349.9 92.6 347.5 95.7 344.7 97.1 344.7 107.5 354.1 117.7 359.2 116.2 363.3 113.6 366.7 109.7 369.5 104.5 370.8 99.9 371.5 94.7 371.6 72.1 362.2 61.9ZM411.3 -0.4 388.0 -0.3 401.1 84.1 410.5 94.2 435.8 94.2 437.7 77.4 438.5 84.1 447.8 94.2 473.2 94.2 486.3 9.8 477.0 -0.4 455.6 -0.4 454.6 9.2 445.8 -0.4 421.3 -0.4 420.1 9.2ZM536.0 -0.4 487.4 -0.3 487.4 84.0 496.7 94.2 545.9 94.1 545.9 74.6 536.6 64.5 519.3 64.5 519.3 61.2 540.9 61.1 540.9 41.6 531.6 31.5 519.3 31.4 519.3 29.3 545.3 29.3 545.3 9.8ZM582.9 -0.3 549.4 -0.3 549.4 84.0 558.8 94.2 589.8 94.2 597.5 93.0 602.5 90.8 606.2 88.3 609.7 84.3 611.8 80.4 613.2 75.9 613.8 71.0 613.6 65.9 612.5 61.2 610.8 58.0 602.6 48.8 606.5 45.9 608.7 43.4 611.7 37.0 612.5 29.2 612.1 25.6 610.8 20.9 608.4 17.0 596.0 3.9 591.9 1.6 588.1 0.4ZM580.9 60.2 581.6 60.2 580.9 61.7ZM635.3 -1.5 629.9 -0.1 625.1 2.4 621.4 5.6 618.4 9.6 616.3 14.7 615.3 19.9 615.0 26.4 616.2 34.2 619.8 41.4 631.9 54.6 634.2 56.3 614.2 56.3 614.3 64.5 615.3 70.1 617.4 75.2 620.4 79.1 629.7 89.2 633.4 92.1 637.7 94.0 643.2 95.2 650.0 95.7 656.6 95.1 661.4 93.8 665.6 91.7 669.2 88.8 672.5 84.3 674.5 79.6 675.7 74.2 676.1 68.0 675.8 63.1 674.9 58.9 673.2 54.9 670.9 51.6 659.1 38.9 653.9 35.5 674.4 35.4 674.2 26.4 672.6 20.6 671.0 17.5 657.6 2.8 652.2 -0.2 648.4 -1.2 640.9 -2.0ZM647.3 31.9 647.7 29.4 652.6 34.7ZM637.4 58.2 643.7 61.4 643.1 64.4ZM701.4 -0.4 678.8 -0.3 678.8 84.0 688.1 94.2 710.7 94.1 710.7 9.8ZM768.1 -0.4 713.4 -0.3 713.4 19.2 722.7 29.3 729.5 29.3 729.5 84.0 738.9 94.2 761.5 94.1 761.5 29.3 777.4 29.2 777.4 9.8ZM828.6 -0.4 780.1 -0.3 780.0 84.0 789.4 94.2 838.6 94.1 838.5 74.6 829.2 64.5 812.0 64.5 812.0 61.2 833.5 61.1 833.5 41.6 824.2 31.5 812.0 31.4 812.0 29.3 837.9 29.3 837.9 9.8ZM861.5 -1.5 856.1 -0.1 851.3 2.4 847.6 5.6 844.6 9.6 842.5 14.7 841.5 19.9 841.2 26.4 842.5 34.2 846.0 41.4 858.1 54.6 860.4 56.3 840.4 56.3 840.5 64.5 841.5 70.1 843.7 75.2 846.6 79.1 855.9 89.2 859.6 92.1 863.9 94.0 869.4 95.2 876.2 95.7 882.8 95.1 887.6 93.8 891.8 91.7 895.4 88.8 898.7 84.3 900.7 79.6 901.9 74.2 902.3 68.0 902.0 63.1 901.1 58.9 899.4 54.9 897.1 51.6 885.3 38.9 880.1 35.5 900.6 35.4 900.4 26.4 898.8 20.6 897.3 17.5 883.8 2.8 878.4 -0.2 874.6 -1.2 867.1 -2.0ZM873.5 31.9 873.9 29.4 878.8 34.7ZM863.6 58.2 869.9 61.4 869.3 64.4ZM16.8 103.8 -0.1 188.2 9.2 198.4 32.3 198.4 34.0 186.0 40.8 186.0 41.1 188.3 50.5 198.4 74.2 198.4 57.5 113.9 48.2 103.8ZM96.9 103.8 75.1 103.9 75.1 188.2 84.5 198.4 106.0 198.4 106.1 184.6 107.1 188.3 116.4 198.4 138.2 198.4 138.3 113.9 128.9 103.8 107.3 103.8 107.2 117.4 106.2 113.9ZM174.7 103.9 144.0 103.9 144.0 188.2 153.4 198.4 182.0 198.4 189.8 197.2 194.0 195.5 197.5 193.0 200.4 189.8 202.8 185.7 205.2 178.2 206.9 167.1 207.2 151.7 206.4 139.3 204.7 130.8 201.9 124.0 200.0 121.3 188.6 108.9 184.2 106.1 179.8 104.6ZM246.7 102.7 241.3 104.1 236.5 106.6 232.8 109.7 229.8 113.8 227.7 118.8 226.7 124.0 226.4 130.5 227.6 138.4 231.2 145.5 243.3 158.8 245.6 160.5 225.6 160.5 225.7 168.7 226.7 174.2 228.9 179.4 231.8 183.3 241.1 193.4 244.8 196.3 249.1 198.2 254.6 199.4 261.4 199.9 267.0 199.5 272.8 198.0 277.0 195.8 280.6 192.9 283.9 188.4 285.9 183.8 287.1 178.3 287.5 172.2 287.2 167.2 286.3 163.1 284.6 159.0 282.3 155.8 270.5 143.0 265.3 139.6 285.8 139.6 285.6 130.6 284.0 124.7 282.4 121.7 269.0 107.0 263.6 104.0 259.8 102.9 252.3 102.2ZM258.7 136.1 259.1 133.5 264.0 138.9ZM248.8 162.4 255.1 165.5 254.5 168.6ZM311.1 103.1 304.3 105.5 298.7 109.7 295.1 114.6 292.2 120.8 290.3 128.5 289.2 137.6 289.0 150.4 289.8 160.1 291.4 168.4 293.8 175.1 297.1 180.6 310.6 194.8 315.7 197.6 321.7 199.3 330.0 199.8 336.8 199.0 343.7 196.6 349.3 192.5 352.9 187.6 355.7 181.3 357.6 173.7 358.7 164.5 358.9 151.8 358.2 142.0 356.6 133.8 354.2 127.0 350.8 121.6 337.4 107.4 332.3 104.6 326.2 102.9 317.9 102.3ZM321.5 169.8 321.6 139.8 322.8 135.3 325.0 132.7 326.4 132.4 326.6 155.4 326.2 162.8 325.0 167.2 323.9 168.7ZM386.4 102.7 379.3 104.8 373.5 108.7 369.9 112.8 366.9 117.9 364.1 126.4 362.6 136.8 362.2 145.9 362.8 157.8 364.1 166.3 366.2 173.4 369.2 179.1 382.4 193.7 387.2 197.0 394.3 199.3 401.3 199.9 408.2 199.2 413.2 197.7 417.5 195.2 421.1 191.6 424.4 185.9 426.3 179.9 427.5 172.6 427.9 164.1 418.5 153.9 397.4 153.8 396.7 164.0 395.9 167.0 394.6 168.9 394.6 144.4 395.2 136.8 396.6 133.7 396.8 138.6 406.1 148.8 427.7 148.8 427.5 139.8 426.3 132.3 424.4 126.2 421.7 121.3 409.1 107.4 404.2 104.3 399.3 102.8 392.5 102.2ZM454.4 103.8 431.7 103.9 431.7 188.2 441.1 198.4 463.7 198.3 463.7 114.0ZM481.4 103.8 464.5 188.2 473.9 198.4 497.0 198.4 498.6 186.0 505.5 186.0 505.8 188.3 515.1 198.4 538.9 198.4 522.1 113.9 512.8 103.8ZM562.4 103.8 539.8 103.9 539.8 188.2 549.1 198.4 596.0 198.4 596.0 178.8 586.7 168.7 571.7 168.7 571.7 114.0ZM617.5 102.7 612.2 104.1 607.3 106.6 603.6 109.7 600.7 113.8 598.5 118.8 597.5 124.0 597.3 130.5 598.5 138.4 602.0 145.5 614.2 158.8 616.4 160.5 596.5 160.5 596.5 168.7 597.6 174.2 599.7 179.4 602.6 183.3 611.9 193.4 615.6 196.3 619.9 198.2 625.4 199.4 632.2 199.9 637.8 199.5 643.7 198.0 647.9 195.8 651.4 192.9 654.7 188.4 656.7 183.8 657.9 178.3 658.3 172.2 658.0 167.2 657.1 163.1 655.4 159.0 653.2 155.8 641.3 143.0 636.2 139.6 656.7 139.6 656.4 130.6 654.8 124.7 653.3 121.7 639.9 107.0 634.4 104.0 630.7 102.9 623.1 102.2ZM629.5 136.1 629.9 133.5 634.8 138.9ZM619.7 162.4 625.9 165.5 625.4 168.6ZM720.4 103.8 676.5 103.9 676.5 188.2 685.8 198.4 708.4 198.4 708.4 169.1 725.3 169.0 725.3 149.3 716.0 139.2 708.4 139.2 708.4 133.5 729.7 133.4 729.7 114.0ZM752.2 103.1 745.3 105.5 739.7 109.7 736.1 114.6 733.3 120.8 731.3 128.5 730.2 137.6 730.0 150.4 730.8 160.1 732.4 168.4 734.8 175.1 738.2 180.6 751.6 194.8 756.7 197.6 762.7 199.3 771.0 199.8 779.0 198.8 784.7 196.6 790.3 192.5 794.0 187.6 796.7 181.3 798.6 173.7 799.7 164.5 799.9 151.8 799.2 142.0 797.6 133.8 795.2 127.0 791.9 121.6 778.4 107.4 773.3 104.6 767.3 102.9 758.9 102.3ZM762.5 169.8 762.6 139.8 763.8 135.3 766.1 132.7 767.4 132.4 767.7 155.4 767.2 162.8 766.0 167.2 764.9 168.7ZM837.7 103.8 804.5 103.9 804.5 188.2 813.8 198.4 836.3 198.4 836.4 177.9 838.5 188.2 847.8 198.4 871.1 198.4 861.9 162.4 865.3 157.8 867.6 151.4 868.7 141.7 868.2 132.9 866.6 126.7 864.6 122.7 852.0 108.8 848.3 106.3 843.5 104.6ZM836.4 135.7 836.4 132.5 836.7 132.5 836.7 134.1ZM38.2 208.0 4.8 208.0 4.7 292.3 14.1 302.5 45.2 302.5 52.8 301.3 57.9 299.2 61.5 296.6 65.0 292.7 67.2 288.7 68.6 284.3 69.1 279.3 68.9 274.3 67.8 269.6 66.1 266.4 57.9 257.2 61.8 254.2 64.0 251.7 67.0 245.3 67.8 237.5 67.4 233.9 66.1 229.2 63.7 225.4 51.3 212.2 47.3 209.9 43.4 208.7ZM36.2 268.5 36.9 268.5 36.2 270.0ZM83.2 207.9 66.3 292.4 75.7 302.5 98.8 302.5 100.4 290.2 107.3 290.2 107.6 292.4 116.9 302.5 140.7 302.5 123.9 218.1 114.6 207.9ZM174.8 208.0 141.6 208.0 141.6 292.4 150.9 302.5 173.4 302.5 173.5 282.0 175.6 292.4 184.9 302.5 208.2 302.5 199.0 266.6 202.4 261.9 204.7 255.6 205.8 245.9 205.3 237.1 203.7 230.8 201.7 226.9 189.1 213.0 185.4 210.5 180.6 208.8ZM173.5 239.9 173.5 236.7 173.8 236.7 173.8 238.3ZM228.7 206.8 223.4 208.3 218.6 210.8 214.8 213.9 211.9 217.9 209.8 223.0 208.7 228.2 208.5 234.7 209.7 242.5 213.3 249.7 225.4 263.0 227.6 264.6 207.7 264.6 207.8 272.8 208.8 278.4 210.9 283.5 213.9 287.5 223.1 297.6 226.8 300.4 231.1 302.4 236.7 303.6 243.5 304.0 250.1 303.5 254.9 302.1 259.1 300.0 262.6 297.1 266.0 292.6 268.0 287.9 269.2 282.5 269.6 276.3 269.3 271.4 268.3 267.2 266.6 263.2 264.4 259.9 252.5 247.2 247.4 243.8 267.9 243.8 267.6 234.8 266.1 228.9 264.5 225.8 251.1 211.1 245.7 208.2 241.9 207.1 234.3 206.3ZM240.7 240.3 241.1 237.7 246.0 243.1ZM230.9 266.5 237.2 269.7 236.6 272.7ZM299.7 207.9 282.8 292.4 292.2 302.5 315.3 302.5 316.9 290.2 323.8 290.2 324.1 292.4 333.4 302.5 357.2 302.5 340.5 218.1 331.1 207.9ZM379.9 208.0 358.1 208.0 358.1 292.4 367.4 302.5 389.0 302.5 389.0 288.8 390.1 292.4 399.4 302.5 421.1 302.5 421.2 218.1 411.9 207.9 390.3 207.9 390.2 221.5 389.1 218.1ZM457.6 208.0 427.0 208.0 427.0 292.3 436.3 302.5 465.0 302.5 472.7 301.4 477.0 299.6 480.5 297.2 483.4 293.9 485.7 289.9 488.2 282.3 489.8 271.3 490.2 255.9 489.3 243.5 487.6 234.9 484.9 228.2 483.0 225.5 471.6 213.1 467.1 210.2 462.8 208.7ZM38.0 312.2 4.8 312.2 4.8 396.5 14.1 406.7 36.6 406.7 36.7 386.2 38.8 396.5 48.1 406.7 71.4 406.7 62.2 370.7 65.6 366.1 67.9 359.8 69.0 350.0 68.5 341.2 66.9 335.0 64.9 331.1 52.3 317.1 48.6 314.6 43.8 313.0ZM36.7 344.1 36.7 340.8 37.0 340.8 37.0 342.4ZM121.1 312.1 72.5 312.2 72.5 396.5 81.9 406.7 131.0 406.6 131.0 387.1 121.7 377.0 104.5 377.0 104.5 373.6 126.0 373.5 126.0 354.1 116.7 343.9 104.5 343.9 104.5 341.8 130.4 341.7 130.4 322.3ZM153.9 311.0 148.6 312.4 143.8 314.9 140.1 318.0 137.1 322.1 135.0 327.2 134.0 332.4 133.7 338.8 134.9 346.7 138.5 353.9 150.6 367.1 152.9 368.8 132.9 368.8 133.0 377.0 134.0 382.5 136.1 387.7 139.1 391.6 148.4 401.7 152.1 404.6 156.4 406.5 161.9 407.7 168.7 408.2 175.3 407.6 180.1 406.3 184.3 404.2 187.9 401.2 191.2 396.7 193.2 392.1 194.4 386.7 194.8 380.5 194.5 375.6 193.6 371.4 191.9 367.4 189.6 364.1 177.8 351.3 172.6 347.9 193.1 347.9 192.9 338.9 191.3 333.0 189.7 330.0 176.3 315.3 170.9 312.3 167.1 311.3 159.6 310.5ZM166.0 344.4 166.4 341.9 171.3 347.2ZM156.1 370.7 162.4 373.9 161.8 376.9ZM249.1 312.1 194.4 312.2 194.4 331.6 203.7 341.8 210.6 341.8 210.6 396.5 219.9 406.7 242.5 406.6 242.5 341.8 258.4 341.7 258.4 322.3ZM273.1 312.1 256.2 396.6 265.6 406.7 288.7 406.7 290.3 394.3 297.1 394.3 297.5 396.6 306.8 406.7 330.5 406.7 313.8 322.2 304.5 312.1ZM353.5 312.1 330.8 312.2 330.8 369.9 331.2 375.7 332.5 381.9 335.5 388.7 347.2 401.7 350.1 404.1 353.4 405.8 361.2 407.8 366.8 408.2 376.5 407.0 383.5 404.1 386.3 401.7 388.7 398.7 391.8 392.0 393.0 385.8 393.4 380.0 393.4 322.3 384.0 312.1 361.5 312.1 361.4 320.8ZM431.8 312.2 398.5 312.2 398.5 396.5 407.8 406.7 430.3 406.7 430.4 386.2 432.5 396.5 441.8 406.7 465.1 406.7 455.9 370.7 459.3 366.1 461.6 359.8 462.7 350.0 462.2 341.2 460.6 335.0 458.7 331.1 446.0 317.1 442.3 314.6 437.6 313.0ZM430.4 344.1 430.4 340.8 430.7 340.8 430.7 342.4ZM478.3 312.1 461.4 396.6 470.7 406.7 493.9 406.7 495.5 394.3 502.3 394.3 502.7 396.6 512.0 406.7 535.7 406.7 519.0 322.2 509.7 312.1ZM558.4 312.1 536.6 312.2 536.6 396.5 546.0 406.7 567.5 406.7 567.6 393.0 568.6 396.6 577.9 406.7 599.7 406.7 599.8 322.3 590.5 312.1 568.8 312.1 568.7 325.7 567.7 322.2ZM657.2 312.1 602.5 312.2 602.5 331.6 611.8 341.8 618.6 341.8 618.6 396.5 628.0 406.7 650.6 406.6 650.6 341.8 666.5 341.7 666.5 322.3ZM688.5 311.0 683.2 312.4 678.4 314.9 674.7 318.0 671.7 322.1 669.6 327.2 668.6 332.4 668.3 338.8 669.5 346.7 673.1 353.9 685.2 367.1 687.4 368.8 667.5 368.8 667.6 377.0 668.6 382.5 670.7 387.7 673.7 391.6 682.9 401.7 686.6 404.6 690.9 406.5 696.5 407.7 703.3 408.2 709.9 407.6 714.7 406.3 718.9 404.2 722.4 401.2 725.8 396.7 727.8 392.1 729.0 386.7 729.4 380.5 729.1 375.6 728.1 371.4 726.4 367.4 724.2 364.1 712.3 351.3 707.2 347.9 727.7 347.9 727.4 338.9 725.9 333.0 724.3 330.0 710.9 315.3 705.5 312.3 701.7 311.3 694.2 310.5ZM700.5 344.4 700.9 341.9 705.9 347.2ZM690.7 370.7 697.0 373.9 696.4 376.9Z" fill="#FF4B1F" stroke="#000000" stroke-width="4" stroke-linejoin="round" fill-rule="evenodd"></path><path d="M4.9 84.0 51.7 84.0 51.7 64.7 27.3 64.7 27.3 -0.2 4.9 -0.2ZM93.7 85.4 101.7 84.4 107.3 82.2 110.2 80.4 112.9 78.1 116.5 73.2 119.3 67.0 121.2 59.4 122.3 50.3 122.5 37.6 121.7 27.8 120.1 19.6 117.7 12.8 114.4 7.4 110.2 3.4 105.2 0.5 99.2 -1.2 90.8 -1.7 84.1 -0.9 77.3 1.5 74.4 3.4 71.8 5.6 68.1 10.5 65.3 16.7 63.4 24.3 62.3 33.5 62.1 46.2 62.9 55.9 64.5 64.2 66.9 70.9 70.2 76.3 74.4 80.4 79.4 83.2 85.4 84.9ZM91.9 66.2 89.4 65.8 87.6 64.6 86.4 62.8 85.5 60.1 84.8 53.1 84.8 32.6 85.2 25.5 86.4 20.9 87.5 19.3 88.7 18.3 92.3 17.5 94.9 17.9 96.7 18.9 98.2 20.9 99.1 23.7 99.7 30.6 99.7 51.2 99.3 58.7 98.0 63.1 96.9 64.6 95.6 65.6ZM163.0 85.5 168.8 84.9 173.9 83.2 178.0 80.2 181.1 76.2 182.3 84.0 193.9 84.0 193.9 37.0 164.6 37.0 164.6 54.1 172.8 54.1 172.2 60.3 171.3 62.7 170.0 64.6 168.5 65.7 166.4 66.2 163.4 66.0 161.4 65.2 160.0 63.8 159.0 61.3 158.1 52.9 158.2 27.5 158.9 22.2 159.7 20.4 160.8 19.0 162.8 17.8 165.3 17.5 167.8 17.9 169.7 19.0 171.0 20.9 171.8 23.3 172.3 30.2 193.9 30.2 193.4 22.7 192.3 17.0 190.6 12.1 187.8 7.4 184.1 3.6 180.3 1.2 175.0 -0.7 168.9 -1.6 161.8 -1.5 155.5 -0.2 150.1 2.3 145.5 6.0 141.7 11.0 138.8 17.2 136.8 24.8 135.6 33.7 135.4 45.0 136.3 56.2 138.3 65.6 140.7 71.5 144.8 77.6 149.9 82.0 156.0 84.6ZM239.0 85.4 245.7 84.7 252.5 82.2 255.5 80.4 258.1 78.1 261.8 73.2 264.5 67.0 266.4 59.4 267.5 50.3 267.7 37.6 267.0 27.8 265.4 19.6 263.0 12.8 259.7 7.4 255.5 3.4 250.4 0.5 244.4 -1.2 236.1 -1.7 229.4 -0.9 222.5 1.5 219.6 3.4 217.0 5.6 213.4 10.5 210.6 16.7 208.6 24.3 207.5 33.5 207.3 46.2 208.1 55.9 209.7 64.2 212.2 70.9 215.5 76.3 219.6 80.4 224.7 83.2 230.6 84.9ZM237.2 66.2 234.7 65.8 232.9 64.6 231.6 62.8 230.7 60.1 230.1 53.1 230.1 32.6 230.4 25.5 231.6 20.9 232.7 19.3 233.9 18.3 237.5 17.5 240.1 17.9 242.0 18.9 243.4 20.9 244.3 23.7 245.0 30.6 245.0 51.2 244.6 58.7 243.3 63.1 242.2 64.6 240.9 65.6ZM306.5 85.5 313.1 84.9 317.9 83.6 322.1 81.5 325.6 78.6 328.9 74.1 330.9 69.5 332.1 64.1 332.5 57.9 332.2 53.0 331.3 48.9 329.6 44.9 327.4 41.6 324.7 39.0 321.1 36.4 307.0 28.9 304.5 26.0 303.6 22.9 303.7 20.3 304.3 18.6 305.4 17.6 307.2 17.4 308.7 17.9 309.4 19.2 309.8 25.2 330.9 25.2 330.6 16.4 329.0 10.5 327.5 7.5 325.6 5.0 323.3 2.9 320.8 1.3 317.9 -0.0 314.2 -1.1 306.7 -1.8 301.1 -1.4 295.8 0.1 291.0 2.6 287.3 5.7 284.3 9.7 282.2 14.7 281.2 19.9 281.0 26.4 281.3 30.5 282.2 34.2 283.6 37.8 285.7 41.3 288.6 44.5 291.9 46.9 304.0 53.1 307.5 55.5 309.0 57.3 309.6 59.2 309.6 62.1 309.1 64.4 308.2 65.7 306.7 66.4 304.6 66.4 303.1 65.5 302.2 64.2 301.6 62.5 301.4 56.4 280.1 56.4 280.0 57.9 280.2 64.5 281.2 70.0 283.4 75.1 286.3 79.1 290.0 81.9 294.3 83.8 299.8 85.0ZM344.8 107.5 349.9 106.0 353.9 103.4 357.4 99.5 360.1 94.3 361.4 89.8 362.1 84.6 362.2 62.1 344.8 62.1 344.8 84.0 352.0 84.0 351.5 88.6 350.0 92.7 347.6 95.8 344.8 97.1ZM401.3 84.0 426.5 84.0 432.1 32.3 433.2 32.3 434.2 45.6 438.6 84.0 463.8 84.0 476.9 -0.2 455.6 -0.2 451.9 40.2 451.4 51.4 450.2 51.4 445.7 -0.2 421.4 -0.2 416.8 38.2 415.7 51.4 414.6 51.4 411.2 -0.2 388.2 -0.2ZM487.5 84.0 536.5 84.0 536.5 64.7 510.0 64.7 510.0 50.9 531.5 50.9 531.5 31.6 510.0 31.6 510.0 19.1 535.9 19.1 535.9 -0.2 487.5 -0.2ZM549.6 84.0 580.6 84.0 584.5 83.6 588.2 82.8 593.2 80.6 596.8 78.1 600.3 74.2 602.5 70.3 603.9 65.8 604.4 60.9 604.2 55.9 603.1 51.2 601.4 48.0 599.0 45.1 595.4 42.6 590.8 40.5 590.8 40.0 594.2 38.1 597.1 35.7 599.3 33.2 601.0 30.3 602.3 26.9 602.9 23.7 603.1 19.1 602.7 15.6 601.4 10.9 599.1 7.1 595.9 4.0 591.9 1.8 588.1 0.5 582.9 -0.2 549.6 -0.2ZM571.5 64.4 571.5 50.0 577.8 50.0 580.0 50.9 581.5 53.2 582.1 56.3 581.7 60.4 580.4 63.0 579.3 63.9 578.0 64.4ZM571.5 32.6 571.5 18.2 576.9 18.3 578.5 18.7 580.3 20.4 581.3 23.3 581.2 27.4 580.3 30.3 578.7 32.0 576.8 32.6ZM640.8 85.5 647.3 84.9 652.1 83.6 656.3 81.5 659.8 78.6 663.1 74.1 665.1 69.5 666.3 64.1 666.7 57.9 666.4 53.0 665.5 48.9 663.8 44.9 661.6 41.6 659.0 39.0 655.3 36.4 641.2 28.9 638.7 26.0 637.8 22.9 637.9 20.3 638.5 18.6 639.6 17.6 641.4 17.4 642.9 17.9 643.6 19.2 644.1 25.2 665.1 25.2 664.8 16.4 663.2 10.5 661.7 7.5 659.8 5.0 657.5 2.9 655.0 1.3 652.1 -0.0 648.4 -1.1 640.9 -1.8 635.3 -1.4 630.0 0.1 625.2 2.6 621.5 5.7 618.6 9.7 616.4 14.7 615.4 19.9 615.2 26.4 615.6 30.5 616.4 34.2 617.8 37.8 619.9 41.3 622.8 44.5 626.1 46.9 638.3 53.1 641.7 55.5 643.2 57.3 643.8 59.2 643.9 62.1 643.3 64.4 642.4 65.7 640.9 66.4 638.9 66.4 637.3 65.5 636.4 64.2 635.9 62.5 635.6 56.4 614.3 56.4 614.2 57.9 614.4 64.5 615.5 70.0 617.6 75.1 620.5 79.1 624.2 81.9 628.5 83.8 634.0 85.0ZM678.9 84.0 701.3 84.0 701.3 -0.2 678.9 -0.2ZM729.7 84.0 752.1 84.0 752.1 19.1 768.0 19.1 768.0 -0.2 713.5 -0.2 713.5 19.1 729.7 19.1ZM780.2 84.0 829.2 84.0 829.2 64.7 802.6 64.7 802.6 50.9 824.2 50.9 824.2 31.6 802.6 31.6 802.6 19.1 828.6 19.1 828.6 -0.2 780.2 -0.2ZM867.0 85.5 873.5 84.9 878.3 83.6 882.5 81.5 886.0 78.6 889.3 74.1 891.3 69.5 892.5 64.1 892.9 57.9 892.6 53.0 891.7 48.9 890.0 44.9 887.8 41.6 885.2 39.0 881.5 36.4 867.4 28.9 864.9 26.0 864.0 22.9 864.1 20.3 864.7 18.6 865.8 17.6 867.6 17.4 869.1 17.9 869.8 19.2 870.3 25.2 891.3 25.2 891.0 16.4 889.4 10.5 887.9 7.5 886.0 5.0 883.7 2.9 881.2 1.3 878.3 -0.0 874.6 -1.1 867.1 -1.8 861.5 -1.4 856.2 0.1 851.4 2.6 847.7 5.7 844.8 9.7 842.7 14.7 841.6 19.9 841.4 26.4 841.8 30.5 842.6 34.2 844.0 37.8 846.1 41.3 849.0 44.5 852.3 46.9 864.5 53.1 867.9 55.5 869.4 57.3 870.0 59.2 870.1 62.1 869.5 64.4 868.6 65.7 867.1 66.4 865.1 66.4 863.5 65.5 862.6 64.2 862.1 62.5 861.8 56.4 840.5 56.4 840.4 57.9 840.7 64.5 841.7 70.0 843.8 75.1 846.7 79.1 850.4 81.9 854.7 83.8 860.2 85.0ZM0.0 188.2 23.0 188.2 24.6 175.8 39.6 175.8 41.3 188.2 64.9 188.2 48.1 103.9 16.8 103.9ZM27.2 157.2 31.6 122.6 32.7 122.6 37.1 157.2ZM75.3 188.2 96.7 188.2 96.7 152.6 97.3 152.6 107.2 188.2 128.9 188.2 128.9 103.9 107.3 103.9 107.3 138.1 106.7 138.1 96.8 103.9 75.3 103.9ZM144.1 188.2 172.8 188.1 180.5 187.0 184.7 185.3 188.2 182.8 191.1 179.6 193.4 175.6 195.8 168.1 197.5 157.1 197.9 141.6 197.0 129.3 195.3 120.7 192.5 114.0 190.7 111.3 188.5 109.0 184.1 106.2 179.8 104.7 174.7 104.0 144.1 103.9ZM166.6 168.8 166.6 123.3 170.5 123.3 172.2 123.8 173.6 125.3 174.4 127.3 174.9 130.6 175.1 158.4 174.8 163.4 174.1 166.6 173.2 167.8 171.8 168.6ZM252.2 189.6 257.7 189.2 263.5 187.7 267.7 185.6 271.2 182.7 274.5 178.2 276.5 173.6 277.7 168.2 278.1 162.1 277.8 157.2 276.9 153.0 275.2 149.0 273.0 145.8 270.4 143.1 266.7 140.5 252.6 133.1 250.1 130.2 249.2 127.0 249.3 124.4 249.9 122.8 251.0 121.8 252.8 121.6 254.3 122.1 255.0 123.3 255.5 129.4 276.5 129.4 276.2 120.5 274.6 114.7 273.1 111.7 271.2 109.2 268.9 107.1 266.4 105.4 263.5 104.1 259.8 103.1 252.3 102.3 246.7 102.8 241.4 104.2 236.6 106.7 232.9 109.8 230.0 113.8 227.8 118.9 226.8 124.1 226.6 130.5 227.0 134.7 227.8 138.3 229.2 142.0 231.3 145.5 234.2 148.6 237.5 151.1 249.7 157.2 253.1 159.6 254.6 161.4 255.2 163.4 255.3 166.3 254.7 168.5 253.8 169.9 252.3 170.6 250.3 170.5 248.7 169.7 247.8 168.4 247.3 166.6 247.0 160.6 225.7 160.6 225.6 162.0 225.8 168.7 226.9 174.2 229.0 179.3 231.9 183.2 235.6 186.0 239.9 188.0 245.4 189.2ZM320.8 189.6 327.5 188.8 334.4 186.4 337.3 184.6 339.9 182.3 343.6 177.4 346.3 171.2 348.2 163.6 349.3 154.4 349.5 141.7 348.8 132.0 347.2 123.7 344.8 117.0 341.5 111.6 337.3 107.5 332.2 104.7 326.2 103.0 317.9 102.5 311.2 103.3 304.4 105.7 301.4 107.5 298.8 109.8 295.2 114.7 292.4 120.9 290.5 128.5 289.4 137.6 289.2 150.4 289.9 160.1 291.5 168.3 294.0 175.1 297.3 180.5 301.4 184.6 306.5 187.4 312.4 189.1ZM319.0 170.4 316.5 169.9 314.7 168.8 313.4 167.0 312.5 164.3 311.9 157.3 311.9 136.7 312.2 129.7 313.4 125.1 314.5 123.5 315.7 122.5 319.3 121.7 321.9 122.0 323.8 123.1 325.2 125.1 326.1 127.9 326.8 134.8 326.8 155.4 326.4 162.9 325.1 167.3 324.0 168.8 322.7 169.7ZM392.0 189.6 398.9 189.0 403.9 187.4 408.2 185.0 411.7 181.5 415.0 175.8 416.9 169.8 418.1 162.5 418.5 154.0 397.4 154.0 396.8 164.1 396.1 167.0 395.1 168.8 393.1 170.2 390.3 170.3 388.2 169.6 386.7 167.7 385.7 164.6 385.2 159.1 385.2 134.4 385.8 126.7 386.5 124.5 387.7 122.9 389.5 121.9 392.0 121.7 393.8 122.3 395.2 123.8 396.5 128.2 396.9 138.6 418.5 138.6 418.1 129.7 416.9 122.2 415.0 116.1 412.4 111.3 409.0 107.5 404.1 104.5 399.3 103.0 392.5 102.3 386.4 102.8 382.8 103.7 379.4 105.0 376.3 106.7 373.6 108.9 370.0 112.9 367.1 118.0 364.3 126.5 362.7 136.9 362.4 145.9 362.9 157.8 364.3 166.3 366.4 173.3 369.4 179.1 373.3 183.5 378.0 186.8 381.4 188.1 385.1 189.0ZM431.9 188.2 454.3 188.2 454.3 103.9 431.9 103.9ZM464.6 188.2 487.7 188.2 489.3 175.8 504.2 175.8 505.9 188.2 529.5 188.2 512.8 103.9 481.4 103.9ZM491.8 157.2 496.2 122.6 497.3 122.6 501.8 157.2ZM539.9 188.2 586.7 188.2 586.7 168.8 562.3 168.8 562.3 103.9 539.9 103.9ZM623.0 189.6 628.5 189.2 634.4 187.7 638.5 185.6 642.1 182.7 645.4 178.2 647.4 173.6 648.6 168.2 649.0 162.1 648.7 157.2 647.7 153.0 646.1 149.0 643.8 145.8 641.2 143.1 637.5 140.5 623.5 133.1 621.0 130.2 620.1 127.0 620.2 124.4 620.7 122.8 621.9 121.8 623.6 121.6 625.1 122.1 625.9 123.3 626.3 129.4 647.4 129.4 647.0 120.5 645.5 114.7 643.9 111.7 642.0 109.2 639.8 107.1 637.2 105.4 634.4 104.1 630.6 103.1 623.1 102.3 617.5 102.8 612.2 104.2 607.4 106.7 603.7 109.8 600.8 113.8 598.7 118.9 597.7 124.1 597.4 130.5 597.8 134.7 598.6 138.3 600.1 142.0 602.2 145.5 605.0 148.6 608.3 151.1 620.5 157.2 624.0 159.6 625.4 161.4 626.1 163.4 626.1 166.3 625.6 168.5 624.6 169.9 623.2 170.6 621.1 170.5 619.5 169.7 618.6 168.4 618.1 166.6 617.9 160.6 596.5 160.6 596.4 162.0 596.7 168.7 597.7 174.2 599.8 179.3 602.8 183.2 606.5 186.0 610.7 188.0 616.2 189.2ZM676.6 188.2 699.0 188.2 699.0 158.9 715.9 158.9 715.9 139.3 699.0 139.3 699.0 123.3 720.4 123.3 720.4 103.9 676.6 103.9ZM761.8 189.6 769.7 188.5 775.4 186.4 778.3 184.6 780.9 182.3 784.6 177.4 787.3 171.2 789.2 163.6 790.3 154.4 790.5 141.7 789.8 132.0 788.2 123.7 785.8 117.0 782.5 111.6 778.3 107.5 773.2 104.7 767.2 103.0 758.9 102.5 752.2 103.3 745.4 105.7 742.5 107.5 739.8 109.8 736.2 114.7 733.4 120.9 731.5 128.5 730.4 137.6 730.2 150.4 730.9 160.1 732.5 168.3 735.0 175.1 738.3 180.5 742.5 184.6 747.5 187.4 753.5 189.1ZM760.0 170.4 757.5 169.9 755.7 168.8 754.4 167.0 753.6 164.3 752.9 157.3 752.9 136.7 753.2 129.7 754.4 125.1 755.5 123.5 756.7 122.5 760.3 121.7 762.9 122.0 764.8 123.1 766.2 125.1 767.1 127.9 767.8 134.8 767.8 155.4 767.4 162.9 766.1 167.3 765.0 168.8 763.7 169.7ZM804.6 188.2 827.0 188.2 827.0 159.9 832.9 159.9 838.7 188.2 861.8 188.2 852.5 152.3 856.0 147.6 857.3 144.6 858.2 141.3 859.3 131.6 858.8 122.9 857.2 116.6 855.3 112.8 851.9 108.9 848.2 106.4 843.5 104.8 837.7 104.0 804.6 103.9ZM827.0 142.1 827.0 122.3 833.7 122.5 834.8 123.3 835.6 124.5 836.7 128.4 836.9 134.1 835.9 139.4 834.3 141.5 832.2 142.1ZM4.9 292.3 35.9 292.3 39.9 291.9 43.5 291.1 48.5 288.9 52.1 286.4 55.6 282.5 57.8 278.6 59.2 274.1 59.7 269.2 59.5 264.2 58.4 259.5 56.8 256.4 54.3 253.4 50.7 250.9 46.2 248.9 46.2 248.4 49.5 246.4 52.5 244.0 54.6 241.5 56.3 238.6 57.6 235.2 58.2 232.0 58.4 227.5 58.1 223.9 56.7 219.2 54.4 215.4 51.2 212.3 47.2 210.1 43.4 208.8 38.2 208.1 4.9 208.1ZM26.8 272.7 26.8 258.3 33.1 258.3 35.3 259.3 36.9 261.5 37.5 264.6 37.0 268.7 35.7 271.3 34.6 272.2 33.3 272.7ZM26.8 240.9 26.8 226.6 32.3 226.6 33.9 227.0 35.6 228.7 36.6 231.6 36.6 235.7 35.6 238.7 34.0 240.3 32.2 240.9ZM66.4 292.3 89.5 292.3 91.1 280.0 106.0 280.0 107.7 292.3 131.3 292.3 114.6 208.1 83.2 208.1ZM93.6 261.3 98.0 226.8 99.1 226.8 103.5 261.3ZM141.7 292.3 164.1 292.3 164.1 264.0 170.0 264.0 175.7 292.3 198.9 292.3 189.6 256.4 193.0 251.8 194.4 248.8 195.3 245.5 196.4 235.8 195.9 227.0 194.3 220.8 192.4 216.9 189.0 213.1 185.3 210.6 180.6 208.9 174.8 208.1 141.7 208.1ZM164.1 246.3 164.1 226.4 170.7 226.7 171.9 227.4 172.7 228.6 173.8 232.5 173.9 238.3 173.0 243.6 171.7 245.5 169.2 246.3ZM234.2 293.8 240.8 293.2 245.6 291.9 249.8 289.8 253.3 286.9 256.6 282.4 258.6 277.8 259.8 272.4 260.2 266.2 259.9 261.3 259.0 257.2 257.3 253.2 255.0 249.9 252.4 247.3 248.8 244.7 234.7 237.2 232.2 234.4 231.3 231.2 231.4 228.6 232.0 226.9 233.1 226.0 234.9 225.7 236.4 226.2 237.1 227.5 237.5 233.5 258.6 233.5 258.2 224.7 256.7 218.9 255.2 215.8 253.3 213.3 251.0 211.2 248.4 209.6 245.6 208.3 241.9 207.2 234.3 206.5 228.7 207.0 223.4 208.4 218.6 210.9 215.0 214.0 212.0 218.0 209.9 223.0 208.9 228.2 208.6 234.7 209.0 238.9 209.8 242.5 211.3 246.1 213.4 249.6 216.3 252.8 219.5 255.2 231.7 261.4 235.2 263.8 236.6 265.6 237.3 267.5 237.3 270.5 236.8 272.7 235.8 274.0 234.4 274.7 232.3 274.7 230.7 273.9 229.9 272.5 229.3 270.8 229.1 264.8 207.8 264.8 207.6 266.2 207.9 272.8 208.9 278.3 211.0 283.4 214.0 287.4 217.7 290.2 221.9 292.1 227.4 293.3ZM283.0 292.3 306.0 292.3 307.6 280.0 322.5 280.0 324.2 292.3 347.9 292.3 331.1 208.1 299.7 208.1ZM310.1 261.3 314.6 226.8 315.7 226.8 320.1 261.3ZM358.2 292.3 379.6 292.3 379.6 256.8 380.3 256.8 390.2 292.3 411.9 292.3 411.9 208.1 390.3 208.1 390.3 242.2 389.7 242.2 379.8 208.1 358.2 208.1ZM427.1 292.3 455.7 292.3 463.4 291.2 467.7 289.4 471.1 287.0 474.0 283.7 476.3 279.7 478.8 272.2 480.4 261.2 480.8 245.8 479.9 233.4 478.3 224.9 475.5 218.2 473.6 215.5 471.5 213.2 467.1 210.4 462.7 208.9 457.6 208.2 427.1 208.1ZM449.5 273.0 449.5 227.4 453.5 227.4 455.2 228.0 456.6 229.4 457.3 231.4 457.8 234.8 458.0 262.5 457.8 267.6 457.0 270.7 456.2 271.9 454.8 272.7ZM4.9 396.5 27.3 396.5 27.3 368.2 33.2 368.2 38.9 396.5 62.1 396.5 52.8 360.6 56.2 355.9 57.6 352.9 58.5 349.7 59.6 339.9 59.1 331.2 57.5 325.0 55.6 321.1 52.2 317.2 48.5 314.8 43.8 313.1 38.0 312.3 4.9 312.2ZM27.3 350.4 27.3 330.6 33.9 330.8 35.1 331.6 35.9 332.8 37.0 336.7 37.1 342.5 36.2 347.7 34.6 349.9 32.4 350.4ZM72.7 396.5 121.7 396.5 121.7 377.1 95.1 377.1 95.1 363.4 116.6 363.4 116.6 344.1 95.1 344.1 95.1 331.6 121.1 331.6 121.1 312.2 72.7 312.2ZM159.5 397.9 166.0 397.4 170.8 396.1 175.0 394.0 178.5 391.1 181.8 386.6 183.8 382.0 185.0 376.6 185.4 370.4 185.1 365.5 184.2 361.3 182.5 357.4 180.3 354.1 177.7 351.4 174.0 348.8 159.9 341.4 157.4 338.5 156.5 335.4 156.6 332.8 157.2 331.1 158.3 330.1 160.1 329.9 161.6 330.4 162.3 331.7 162.8 337.7 183.8 337.7 183.5 328.9 181.9 323.0 180.4 320.0 178.5 317.5 176.2 315.4 173.7 313.7 170.8 312.5 167.1 311.4 159.6 310.6 154.0 311.1 148.7 312.6 143.9 315.1 140.2 318.1 137.3 322.2 135.1 327.2 134.1 332.4 133.9 338.8 134.3 343.0 135.1 346.6 136.5 350.3 138.6 353.8 141.5 356.9 144.8 359.4 157.0 365.5 160.4 368.0 161.9 369.8 162.5 371.7 162.6 374.6 162.0 376.9 161.1 378.2 159.6 378.9 157.6 378.8 156.0 378.0 155.1 376.7 154.6 374.9 154.3 368.9 133.0 368.9 132.9 370.3 133.1 377.0 134.2 382.5 136.3 387.6 139.2 391.5 142.9 394.4 147.2 396.3 152.7 397.5ZM210.7 396.5 233.1 396.5 233.1 331.6 249.0 331.6 249.0 312.2 194.5 312.2 194.5 331.6 210.7 331.6ZM256.3 396.5 279.4 396.5 280.9 384.1 295.9 384.1 297.6 396.5 321.2 396.5 304.5 312.2 273.1 312.2ZM283.5 365.5 287.9 331.0 289.0 331.0 293.4 365.5ZM357.5 397.9 363.2 397.6 367.2 396.8 370.9 395.6 374.1 393.8 377.0 391.5 379.3 388.6 381.2 385.0 382.4 381.9 383.6 375.7 384.0 369.9 384.0 312.2 361.6 312.2 361.5 372.4 360.4 377.3 359.0 378.5 357.3 378.8 355.6 378.5 354.4 377.3 353.5 372.4 353.4 312.2 331.0 312.2 331.0 369.9 331.4 375.7 332.6 381.9 333.7 385.0 335.7 388.6 338.0 391.5 340.9 393.8 344.2 395.6 347.9 396.8 352.0 397.6ZM398.6 396.5 421.0 396.5 421.0 368.2 426.9 368.2 432.7 396.5 455.8 396.5 446.5 360.6 450.0 355.9 451.3 352.9 452.2 349.7 453.3 339.9 452.8 331.2 451.2 325.0 449.3 321.1 445.9 317.2 442.2 314.8 437.5 313.1 431.7 312.3 398.6 312.2ZM421.0 350.4 421.0 330.6 427.7 330.8 428.8 331.6 429.6 332.8 430.7 336.7 430.9 342.5 429.9 347.7 428.3 349.9 426.2 350.4ZM461.5 396.5 484.5 396.5 486.1 384.1 501.1 384.1 502.8 396.5 526.4 396.5 509.6 312.2 478.3 312.2ZM488.7 365.5 493.1 331.0 494.2 331.0 498.6 365.5ZM536.8 396.5 558.2 396.5 558.2 361.0 558.8 361.0 568.7 396.5 590.4 396.5 590.4 312.2 568.9 312.2 568.9 346.4 568.3 346.4 558.3 312.2 536.8 312.2ZM618.8 396.5 641.2 396.5 641.2 331.6 657.1 331.6 657.1 312.2 602.6 312.2 602.6 331.6 618.8 331.6ZM694.0 397.9 700.6 397.4 705.4 396.1 709.6 394.0 713.1 391.1 716.4 386.6 718.4 382.0 719.6 376.6 720.0 370.4 719.7 365.5 718.8 361.3 717.1 357.4 714.9 354.1 712.2 351.4 708.6 348.8 694.5 341.4 692.0 338.5 691.1 335.4 691.2 332.8 691.8 331.1 692.9 330.1 694.7 329.9 696.2 330.4 696.9 331.7 697.3 337.7 718.4 337.7 718.0 328.9 716.5 323.0 715.0 320.0 713.1 317.5 710.8 315.4 708.3 313.7 705.4 312.5 701.7 311.4 694.2 310.6 688.6 311.1 683.2 312.6 678.4 315.1 674.8 318.1 671.8 322.2 669.7 327.2 668.7 332.4 668.5 338.8 668.8 343.0 669.7 346.6 671.1 350.3 673.2 353.8 676.1 356.9 679.4 359.4 691.5 365.5 695.0 368.0 696.5 369.8 697.1 371.7 697.1 374.6 696.6 376.9 695.6 378.2 694.2 378.9 692.1 378.8 690.6 378.0 689.7 376.7 689.1 374.9 688.9 368.9 667.6 368.9 667.5 370.3 667.7 377.0 668.7 382.5 670.9 387.6 673.8 391.5 677.5 394.4 681.7 396.3 687.2 397.5Z" fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" fill-rule="evenodd"></path></svg></span><span class="only-phone"><svg viewBox="-4 -6 690 486" aria-hidden="true" data-label="Logos, websites and socials for bars and restaurants" style="display: block; width: min(690px, 97.2vw); max-width: 100%; height: auto"><path d="M25.4 -0.3 4.4 -0.3 4.4 78.1 13.1 87.5 56.6 87.5 56.7 69.3 48.0 59.9 34.1 59.9 34.1 9.1ZM76.9 -0.7 71.7 1.3 66.5 5.1 63.1 9.7 60.5 15.5 58.7 22.6 57.7 31.1 57.5 42.9 58.2 52.0 59.7 59.6 62.0 65.9 65.1 71.0 77.6 84.1 82.3 86.8 87.8 88.4 95.6 88.9 101.9 88.1 108.3 85.9 113.5 82.0 116.9 77.4 119.5 71.7 121.3 64.6 122.3 56.1 122.4 44.2 121.7 35.2 120.3 27.5 118.0 21.2 115.0 16.2 102.4 3.0 97.7 0.4 92.1 -1.2 84.3 -1.7ZM87.7 60.9 87.8 33.1 88.9 28.9 91.0 26.5 92.2 26.2 92.5 47.5 92.1 54.5 90.9 58.5 88.7 60.7ZM150.2 -1.5 144.4 -0.3 139.3 2.0 135.0 5.5 131.5 10.1 128.8 15.9 126.9 23.0 125.8 31.3 125.5 41.8 126.4 52.3 128.3 61.0 130.5 66.4 134.4 72.1 143.0 81.5 147.7 85.6 153.4 88.1 159.9 88.9 165.4 88.4 170.1 86.7 174.2 83.6 177.9 87.5 188.6 87.5 188.7 43.7 183.2 37.6 188.7 37.5 188.3 30.4 187.3 25.1 185.7 20.6 183.1 16.1 174.5 6.7 171.1 3.2 167.5 1.0 162.5 -0.8 156.8 -1.7ZM156.3 30.0 158.0 27.1 159.7 26.1 159.9 28.2 165.4 34.2 155.7 34.2ZM155.6 53.5 159.2 57.4 157.8 59.9 155.8 61.0ZM211.8 -0.7 206.6 1.3 201.4 5.1 198.0 9.7 195.4 15.5 193.6 22.6 192.6 31.1 192.4 42.9 193.1 52.0 194.6 59.6 196.9 65.9 200.0 71.0 212.4 84.1 217.2 86.8 222.7 88.4 230.5 88.9 236.8 88.1 243.2 85.9 248.4 82.0 251.8 77.4 254.4 71.7 256.1 64.6 257.1 56.1 257.3 44.2 256.6 35.2 255.2 27.5 252.9 21.2 249.8 16.2 237.3 3.0 232.6 0.4 227.0 -1.2 219.2 -1.7ZM222.6 60.9 222.7 33.1 223.8 28.9 225.9 26.5 227.1 26.2 227.3 47.5 226.9 54.5 225.8 58.5 223.6 60.7ZM279.5 -1.4 274.6 -0.1 270.1 2.3 266.6 5.1 263.9 8.9 261.9 13.6 261.0 18.5 260.7 24.5 261.9 31.8 265.2 38.4 276.4 50.7 278.5 52.3 260.0 52.3 260.1 59.9 261.0 65.0 263.0 69.8 265.7 73.5 274.3 82.9 277.8 85.5 281.8 87.3 286.9 88.4 293.2 88.9 298.4 88.5 303.9 87.1 307.7 85.1 311.0 82.4 314.1 78.2 316.0 73.9 317.1 68.9 317.5 63.1 316.3 54.7 314.8 50.9 312.7 47.9 301.7 36.1 296.9 32.9 315.9 32.9 315.7 24.5 314.2 19.1 311.0 13.9 302.4 4.5 297.9 1.1 291.7 -1.2 284.8 -1.9ZM287.4 57.0 286.8 59.8 281.6 54.1ZM290.7 29.7 291.1 27.3 295.6 32.2ZM320.2 57.5 320.0 78.0 325.6 84.1 324.9 86.0 322.7 88.8 320.0 90.1 320.0 99.9 328.8 109.3 333.5 107.9 337.3 105.5 340.6 101.8 343.1 97.0 344.3 92.8 345.0 87.9 345.1 67.0 336.4 57.5ZM21.7 96.4 0.1 96.5 12.3 174.8 20.9 184.2 44.4 184.2 46.2 168.7 46.9 174.8 55.6 184.2 79.2 184.2 91.4 105.8 82.7 96.3 62.8 96.4 61.9 105.3 53.7 96.3 31.0 96.4 29.9 105.3ZM137.5 96.4 92.4 96.4 92.4 174.7 101.0 184.2 146.7 184.1 146.7 166.0 138.0 156.6 122.0 156.6 122.0 153.5 142.1 153.4 142.0 135.3 133.4 125.9 122.0 125.9 122.0 124.0 146.1 123.9 146.1 105.8ZM181.1 96.4 150.0 96.5 150.0 174.7 158.7 184.2 187.5 184.2 194.6 183.1 199.3 181.1 202.7 178.7 205.9 175.0 207.9 171.4 209.2 167.2 209.8 162.6 209.6 158.0 208.5 153.6 207.0 150.6 199.3 142.1 203.0 139.3 205.0 137.0 207.8 131.1 208.5 123.8 208.2 120.5 206.9 116.1 204.7 112.5 193.2 100.3 189.5 98.2 185.9 97.1ZM179.2 152.6 179.8 152.6 179.2 154.0ZM229.7 95.3 224.7 96.7 220.2 99.0 216.8 101.9 214.0 105.6 212.1 110.4 211.1 115.2 210.9 121.2 212.0 128.5 215.3 135.1 226.6 147.5 228.6 149.0 210.1 149.0 210.2 156.6 211.1 161.8 213.1 166.5 215.9 170.2 224.5 179.6 227.9 182.2 231.9 184.0 237.0 185.2 243.3 185.6 248.5 185.2 254.0 183.8 257.9 181.9 261.2 179.1 264.3 174.9 266.1 170.6 267.2 165.6 267.6 159.9 266.5 151.4 264.9 147.7 262.8 144.6 251.8 132.8 247.0 129.7 266.0 129.6 265.8 121.3 264.4 115.8 261.1 110.6 252.6 101.2 248.1 97.8 241.9 95.6 234.9 94.9ZM237.5 153.7 237.0 156.5 231.7 150.8ZM240.8 126.4 241.2 124.0 245.7 128.9ZM291.1 96.4 270.0 96.5 270.0 174.7 278.8 184.2 299.7 184.1 299.7 105.8ZM353.0 96.4 302.2 96.4 302.2 114.5 310.8 123.9 317.2 124.0 317.2 174.7 325.9 184.2 346.9 184.1 346.9 124.0 361.7 123.8 361.7 105.8ZM409.2 96.4 364.1 96.4 364.1 174.7 372.8 184.2 418.5 184.1 418.4 166.0 409.8 156.6 393.8 156.6 393.8 153.5 413.8 153.4 413.8 135.3 405.1 125.9 393.8 125.9 393.8 124.0 417.9 123.9 417.9 105.8ZM439.7 95.3 434.8 96.7 430.3 99.0 426.8 101.9 424.1 105.6 422.1 110.4 421.2 115.2 420.9 121.2 422.0 128.5 425.3 135.1 436.6 147.5 438.7 149.0 420.2 149.0 420.2 156.6 421.2 161.8 423.2 166.5 425.9 170.2 434.5 179.6 438.0 182.2 441.9 184.0 447.1 185.2 453.4 185.6 459.5 185.1 464.0 183.8 467.9 181.9 471.2 179.1 474.3 175.0 476.2 170.6 477.3 165.6 477.7 159.9 476.5 151.4 474.9 147.7 472.8 144.6 461.8 132.8 457.1 129.7 476.1 129.6 475.8 121.3 474.4 115.8 471.2 110.6 462.6 101.2 458.1 97.8 451.9 95.6 444.9 94.9ZM447.5 153.7 447.0 156.5 441.8 150.8ZM450.9 126.4 451.2 124.0 455.8 128.9ZM505.6 96.3 490.0 174.8 498.6 184.2 520.1 184.2 521.6 172.7 528.0 172.7 528.3 174.8 536.9 184.2 559.0 184.2 543.5 105.8 534.8 96.3ZM580.1 96.4 559.8 96.5 559.8 174.8 568.5 184.2 588.5 184.2 588.6 171.5 589.5 174.8 598.2 184.2 618.4 184.2 618.5 105.8 609.8 96.3 589.7 96.3 589.6 108.9 588.7 105.8ZM652.3 96.4 623.8 96.5 623.8 174.7 632.5 184.2 659.1 184.2 666.3 183.1 670.3 181.5 673.5 179.2 676.2 176.2 678.4 172.4 680.7 165.4 682.2 155.2 682.5 140.9 681.7 129.4 680.1 121.4 677.6 115.2 665.2 101.1 661.1 98.5 657.1 97.1ZM22.4 192.0 17.4 193.4 13.0 195.7 9.5 198.6 6.8 202.3 4.8 207.1 3.8 211.9 3.6 217.9 4.7 225.2 8.0 231.9 19.3 244.2 21.4 245.7 2.9 245.7 2.9 253.3 3.9 258.5 5.9 263.3 8.6 266.9 17.2 276.3 20.7 279.0 24.6 280.8 29.8 281.9 36.1 282.3 41.3 281.9 46.7 280.5 50.6 278.6 53.9 275.9 57.0 271.7 58.9 267.4 60.0 262.3 60.4 256.6 59.2 248.1 57.6 244.4 55.5 241.3 44.5 229.5 39.8 226.4 58.8 226.4 58.5 218.0 57.1 212.5 53.9 207.3 45.3 198.0 40.8 194.5 34.6 192.3 27.6 191.6ZM30.2 250.4 29.7 253.2 24.5 247.5ZM33.6 223.1 33.9 220.7 38.5 225.7ZM81.1 192.7 75.9 194.7 70.7 198.6 67.3 203.1 64.7 208.9 62.9 216.0 61.9 224.5 61.7 236.4 62.4 245.4 63.9 253.1 66.2 259.4 69.3 264.4 81.8 277.6 86.5 280.2 92.1 281.8 99.8 282.3 107.2 281.3 112.5 279.3 117.7 275.4 121.1 270.9 123.7 265.1 125.5 258.0 126.5 249.5 126.6 237.7 126.0 228.6 124.5 220.9 122.2 214.7 119.2 209.6 106.7 196.4 101.9 193.8 96.3 192.2 88.5 191.7ZM91.9 254.4 92.0 226.5 93.1 222.3 95.2 219.9 96.4 219.7 96.7 241.0 96.3 247.9 95.1 252.0 92.9 254.2ZM152.2 192.0 145.6 194.1 140.2 197.7 136.8 201.5 133.3 208.0 131.5 214.1 130.3 221.2 129.7 232.2 130.2 243.3 131.5 251.1 133.5 257.7 136.2 263.1 148.5 276.6 152.9 279.6 159.5 281.8 166.0 282.3 172.4 281.7 177.1 280.3 181.1 278.0 184.4 274.7 187.5 269.4 189.3 263.8 190.3 257.0 190.7 249.1 182.0 239.6 162.4 239.6 161.7 249.0 161.0 251.8 159.8 253.6 159.8 230.9 160.4 223.8 161.6 220.9 161.8 225.5 170.5 234.9 190.5 234.9 190.3 226.5 189.3 219.6 187.5 213.9 185.0 209.3 173.3 196.4 168.7 193.6 164.1 192.2 157.8 191.6ZM215.3 193.1 194.3 193.2 194.3 271.5 203.0 280.9 223.9 280.8 223.9 202.6ZM240.4 193.1 224.7 271.5 233.4 280.9 254.9 280.9 256.4 269.5 262.7 269.5 263.0 271.5 271.7 280.9 293.8 280.9 278.2 202.5 269.6 193.1ZM315.6 193.1 294.6 193.2 294.6 271.5 303.3 280.9 346.8 280.9 346.8 262.7 338.2 253.3 324.2 253.3 324.2 202.5ZM366.8 192.0 361.8 193.4 357.3 195.7 353.9 198.6 351.1 202.3 349.2 207.1 348.2 211.9 348.0 217.9 349.1 225.2 352.4 231.9 363.7 244.2 365.7 245.7 347.2 245.7 347.3 253.3 348.2 258.5 350.2 263.3 353.0 266.9 361.6 276.3 365.0 279.0 369.0 280.8 374.1 281.9 380.5 282.3 386.6 281.8 391.1 280.5 395.0 278.6 398.3 275.9 401.3 271.7 403.2 267.3 404.3 262.3 404.7 256.6 403.6 248.1 402.0 244.4 399.9 241.3 388.9 229.5 384.1 226.4 403.1 226.4 402.9 218.0 401.5 212.5 398.2 207.3 389.7 198.0 385.2 194.5 379.0 192.3 372.0 191.6ZM374.6 250.4 374.1 253.2 368.8 247.5ZM377.9 223.1 378.3 220.7 382.8 225.7ZM462.4 193.1 421.5 193.2 421.5 271.5 430.2 280.9 451.2 280.9 451.2 253.8 466.9 253.7 466.9 235.4 458.3 225.9 451.2 225.9 451.2 220.7 471.0 220.6 471.0 202.5ZM490.7 192.7 485.4 194.7 480.3 198.6 476.9 203.1 474.2 208.9 472.4 216.0 471.4 224.5 471.2 236.4 471.9 245.4 473.4 253.1 475.7 259.4 478.8 264.4 491.3 277.6 496.0 280.2 501.6 281.8 509.3 282.3 516.8 281.3 522.0 279.3 527.2 275.4 530.6 270.9 533.2 265.1 535.0 258.0 536.0 249.5 536.2 237.7 535.5 228.6 534.0 220.9 531.8 214.7 528.7 209.6 516.2 196.4 511.4 193.8 505.8 192.2 498.1 191.7ZM501.4 254.4 501.5 226.5 502.6 222.3 504.7 219.9 506.0 219.7 506.2 241.0 505.8 247.9 504.6 252.0 502.5 254.2ZM571.3 193.1 540.4 193.2 540.4 271.5 549.1 280.9 570.0 280.9 570.1 262.0 572.0 271.5 580.6 280.9 602.3 280.9 593.7 247.5 596.9 243.2 599.0 237.3 600.0 228.3 599.6 220.1 598.1 214.3 596.3 210.7 584.5 197.7 581.1 195.4 576.7 193.9ZM570.1 219.8 570.3 221.3 570.1 222.7ZM35.5 289.8 4.4 289.9 4.4 368.2 13.1 377.7 41.9 377.7 49.0 376.5 53.7 374.5 57.1 372.1 60.3 368.5 62.4 364.8 63.7 360.7 64.2 356.1 64.0 351.4 63.0 347.0 61.4 344.0 53.8 335.5 57.4 332.8 59.4 330.4 62.2 324.5 63.0 317.3 62.6 313.9 61.4 309.6 59.2 306.0 47.6 293.8 43.9 291.7 40.3 290.5ZM33.6 346.1 34.3 346.1 33.6 347.4ZM77.3 289.8 61.6 368.2 70.3 377.7 91.7 377.7 93.3 366.2 99.6 366.2 99.9 368.3 108.5 377.7 130.6 377.6 115.1 299.2 106.4 289.8ZM162.3 289.8 131.4 289.9 131.4 368.2 140.1 377.7 161.0 377.7 161.1 358.7 163.1 368.2 171.7 377.6 193.3 377.7 184.8 344.2 188.0 339.9 190.1 334.1 191.1 325.0 190.6 316.9 189.1 311.1 187.3 307.4 175.6 294.5 172.1 292.1 167.7 290.6ZM161.1 316.5 161.4 318.0 161.1 319.4ZM212.4 288.8 207.4 290.1 202.9 292.4 199.5 295.3 196.8 299.1 194.8 303.8 193.8 308.6 193.6 314.6 194.7 321.9 198.0 328.6 209.3 340.9 211.3 342.4 192.8 342.5 192.9 350.1 193.9 355.2 195.8 360.0 198.6 363.7 207.2 373.0 210.6 375.7 214.6 377.5 219.7 378.6 226.1 379.0 231.2 378.7 236.7 377.3 240.6 375.3 243.9 372.6 247.0 368.4 248.8 364.1 250.0 359.0 250.3 353.3 249.2 344.9 247.6 341.1 245.5 338.1 234.5 326.2 229.8 323.1 248.8 323.1 248.5 314.7 247.1 309.2 243.9 304.1 235.3 294.7 230.8 291.2 224.6 289.0 217.6 288.3ZM220.2 347.2 219.7 350.0 214.4 344.2ZM223.5 319.8 223.9 317.5 228.4 322.4ZM278.3 289.8 262.6 368.2 271.3 377.7 292.8 377.7 294.3 366.2 300.6 366.2 300.9 368.3 309.6 377.7 331.7 377.6 316.1 299.2 307.5 289.8ZM352.7 289.8 332.5 289.9 332.5 368.2 341.2 377.7 361.2 377.6 361.3 365.0 362.2 368.3 370.8 377.7 391.1 377.7 391.2 299.2 382.5 289.8 362.4 289.8 362.3 302.4 361.3 299.2ZM425.0 289.9 396.5 289.9 396.4 368.2 405.1 377.7 431.8 377.6 439.0 376.6 442.9 375.0 446.2 372.7 448.8 369.6 451.0 365.9 453.3 358.9 454.8 348.6 455.2 334.3 454.4 322.8 452.8 314.9 450.2 308.6 437.9 294.6 433.8 291.9 429.7 290.5ZM35.3 386.6 4.4 386.6 4.4 464.9 13.1 474.4 34.0 474.4 34.1 455.4 36.0 464.9 44.7 474.4 66.3 474.4 57.7 441.0 60.9 436.7 63.0 430.8 64.1 421.7 63.6 413.6 62.1 407.8 60.3 404.1 48.6 391.2 45.1 388.9 40.7 387.3ZM34.1 413.2 34.3 414.7 34.1 416.1ZM112.5 386.5 67.4 386.6 67.3 464.9 76.0 474.4 121.7 474.3 121.7 456.2 113.0 446.8 97.0 446.8 97.0 443.7 117.0 443.6 117.0 425.5 108.4 416.1 97.0 416.1 97.0 414.1 121.1 414.0 121.1 396.0ZM143.0 385.5 138.0 386.8 133.5 389.1 130.1 392.0 127.3 395.8 125.3 400.5 124.4 405.3 124.2 411.4 125.3 418.6 128.6 425.3 139.9 437.6 141.9 439.1 123.4 439.2 123.5 446.8 124.4 451.9 126.4 456.7 129.2 460.4 137.7 469.8 141.2 472.4 145.2 474.2 150.3 475.3 156.6 475.8 162.8 475.2 167.3 474.0 171.2 472.0 174.4 469.3 177.5 465.1 179.4 460.8 180.5 455.8 180.9 450.0 179.8 441.6 178.2 437.8 176.1 434.8 165.1 422.9 160.3 419.8 179.3 419.8 179.1 411.4 177.6 406.0 174.4 400.8 165.8 391.4 161.4 387.9 155.2 385.7 148.2 385.0ZM150.8 443.9 150.3 446.7 145.0 441.0ZM154.1 416.5 154.5 414.2 159.0 419.1ZM231.3 386.5 180.5 386.6 180.5 404.7 189.2 414.1 195.5 414.1 195.5 464.9 204.2 474.4 225.2 474.3 225.2 414.1 240.0 414.0 240.0 396.0ZM253.6 386.5 237.9 465.0 246.6 474.4 268.0 474.4 269.6 462.9 275.9 462.9 276.2 465.0 284.9 474.4 306.9 474.4 291.4 395.9 282.7 386.5ZM328.2 386.5 307.2 386.6 307.2 440.2 307.6 445.6 308.7 451.3 311.6 457.6 322.4 469.7 325.1 471.9 331.6 474.7 336.4 475.5 344.8 475.5 349.6 474.7 356.1 471.9 358.7 469.7 360.9 467.0 363.8 460.7 364.9 455.0 365.3 449.5 365.3 396.0 356.6 386.5 335.7 386.5 335.6 394.6ZM400.9 386.6 370.0 386.6 370.0 464.9 378.7 474.4 399.6 474.4 399.7 455.4 401.6 464.9 410.3 474.4 431.9 474.4 423.4 441.0 426.5 436.7 428.6 430.8 429.7 421.7 429.2 413.6 427.7 407.8 425.9 404.1 414.2 391.2 410.7 388.9 406.3 387.3ZM399.7 413.2 400.0 414.7 399.7 416.1ZM444.1 386.5 428.4 465.0 437.1 474.4 458.6 474.4 460.1 462.9 466.5 462.9 466.8 465.0 475.4 474.4 497.5 474.4 482.0 395.9 473.3 386.5ZM518.5 386.5 498.3 386.6 498.3 464.9 507.0 474.4 527.0 474.4 527.1 461.7 528.0 465.0 536.6 474.4 556.9 474.4 557.0 396.0 548.3 386.5 528.2 386.5 528.1 399.1 527.2 395.9ZM610.3 386.5 559.4 386.6 559.4 404.7 568.1 414.1 574.4 414.1 574.4 464.9 583.1 474.4 604.1 474.3 604.1 414.1 618.9 414.0 618.9 396.0ZM639.3 385.5 634.4 386.8 629.9 389.1 626.5 392.0 623.7 395.8 621.7 400.5 620.8 405.3 620.6 411.4 621.7 418.6 625.0 425.3 636.3 437.6 638.3 439.1 619.8 439.2 619.9 446.8 620.8 451.9 622.8 456.7 625.5 460.4 634.1 469.8 637.6 472.4 641.6 474.2 646.7 475.3 653.0 475.8 659.2 475.2 663.7 474.0 667.6 472.0 670.8 469.3 673.9 465.1 675.8 460.8 676.9 455.8 677.3 450.0 676.1 441.6 674.6 437.8 672.5 434.8 661.5 422.9 656.7 419.8 675.7 419.8 675.5 411.4 674.0 406.0 670.8 400.8 662.2 391.4 657.8 387.9 651.6 385.7 644.6 385.0ZM647.2 443.9 646.7 446.7 641.4 441.0ZM650.5 416.5 650.9 414.2 655.4 419.1Z" fill="#FF4B1F" stroke="#000000" stroke-width="4" stroke-linejoin="round" fill-rule="evenodd"></path><path d="M4.5 78.0 48.0 78.0 48.0 60.0 25.4 60.0 25.4 -0.2 4.5 -0.2ZM87.0 79.3 93.3 78.6 99.6 76.4 102.4 74.7 104.8 72.5 108.2 68.0 110.8 62.3 112.5 55.2 113.5 46.7 113.7 34.9 113.0 25.8 111.6 18.2 109.3 11.9 106.3 6.9 102.4 3.1 97.6 0.5 92.1 -1.1 84.3 -1.6 77.0 -0.6 71.8 1.4 69.1 3.1 66.7 5.2 63.3 9.8 60.7 15.5 58.9 22.6 57.9 31.1 57.7 42.9 58.4 51.9 59.9 59.6 62.1 65.9 65.2 70.9 69.1 74.7 73.8 77.3 79.3 78.8ZM85.3 61.5 83.0 61.1 81.4 60.0 80.2 58.4 79.4 55.8 78.8 49.3 78.8 30.2 79.1 23.7 80.2 19.5 82.3 17.0 85.7 16.3 88.1 16.6 89.8 17.6 91.2 19.5 92.0 22.0 92.6 28.4 92.6 47.5 92.2 54.5 91.0 58.6 88.8 60.9ZM151.4 79.4 156.8 78.9 161.4 77.2 165.3 74.5 168.2 70.7 169.3 78.0 180.0 78.0 180.0 34.3 152.8 34.3 152.8 50.3 160.5 50.3 159.9 56.0 159.1 58.2 157.9 60.0 156.4 61.0 154.5 61.5 151.8 61.3 149.9 60.6 148.6 59.2 147.6 56.9 146.8 49.1 146.9 25.5 147.6 20.6 148.3 18.9 149.3 17.6 151.2 16.6 153.5 16.3 155.8 16.6 157.6 17.7 158.8 19.4 159.5 21.6 160.0 28.1 180.0 28.1 179.6 21.1 178.6 15.8 177.0 11.3 174.4 6.8 171.0 3.3 167.4 1.1 162.5 -0.7 156.8 -1.5 150.2 -1.4 144.4 -0.2 139.4 2.1 135.1 5.6 131.6 10.2 128.9 16.0 127.0 23.0 125.9 31.3 125.7 41.8 126.5 52.2 128.5 61.0 130.6 66.4 134.5 72.1 139.2 76.1 144.8 78.6ZM221.9 79.3 228.1 78.6 234.5 76.4 237.2 74.7 239.7 72.5 243.1 68.0 245.6 62.3 247.4 55.2 248.4 46.7 248.6 34.9 247.9 25.8 246.4 18.2 244.2 11.9 241.1 6.9 237.2 3.1 232.5 0.5 227.0 -1.1 219.2 -1.6 211.8 -0.6 206.6 1.4 203.9 3.1 201.5 5.2 198.1 9.8 195.5 15.5 193.7 22.6 192.7 31.1 192.5 42.9 193.2 51.9 194.7 59.6 197.0 65.9 200.1 70.9 203.9 74.7 208.6 77.3 214.2 78.8ZM220.2 61.5 217.9 61.1 216.3 60.0 215.1 58.4 214.3 55.8 213.7 49.3 213.6 30.2 214.0 23.7 215.1 19.5 217.2 17.0 220.6 16.3 223.0 16.6 224.7 17.6 226.0 19.5 226.9 22.0 227.5 28.4 227.5 47.5 227.1 54.5 225.9 58.6 223.7 60.9ZM284.6 79.4 289.8 79.0 295.2 77.6 299.1 75.7 302.3 73.0 305.4 68.8 307.3 64.5 308.4 59.5 308.7 53.8 308.5 49.2 307.6 45.4 306.0 41.7 304.0 38.6 301.5 36.2 298.1 33.8 285.1 26.8 282.7 24.2 281.9 21.2 282.0 18.8 282.5 17.3 283.6 16.4 285.2 16.2 286.6 16.6 287.3 17.8 287.7 23.4 307.3 23.4 306.9 15.2 305.5 9.8 304.1 7.0 302.3 4.6 297.9 1.2 291.7 -1.0 284.8 -1.7 279.6 -1.3 274.6 0.1 270.2 2.4 266.8 5.2 264.0 9.0 262.1 13.7 261.1 18.5 260.9 24.5 262.0 31.7 263.3 35.1 265.3 38.3 268.0 41.3 271.0 43.5 282.3 49.3 285.6 51.5 286.9 53.2 287.5 55.0 287.5 57.7 287.0 59.8 286.1 61.0 284.8 61.7 282.9 61.6 281.4 60.9 280.1 58.0 279.9 52.4 260.1 52.4 260.0 53.7 260.2 59.9 261.2 65.0 263.1 69.8 265.8 73.4 269.3 76.0 273.2 77.8 278.3 78.9ZM320.2 99.8 324.9 98.4 328.7 96.0 331.9 92.4 334.4 87.6 335.6 83.4 336.2 78.6 336.3 57.6 320.2 57.6 320.2 78.0 326.9 78.0 326.4 82.3 325.0 86.1 322.8 88.9 320.2 90.2ZM12.4 174.7 35.8 174.7 41.0 126.7 42.1 126.7 43.0 139.0 47.1 174.7 70.5 174.7 82.7 96.5 62.9 96.5 59.4 134.1 58.9 144.5 57.9 144.5 53.7 96.5 31.0 96.5 26.8 132.2 25.8 144.5 24.8 144.5 21.6 96.5 0.2 96.5ZM92.5 174.7 138.0 174.7 138.0 156.8 113.3 156.8 113.3 144.0 133.3 144.0 133.3 126.1 113.3 126.1 113.3 114.5 137.4 114.5 137.4 96.5 92.5 96.5ZM150.1 174.7 178.9 174.7 186.0 173.6 190.6 171.6 194.0 169.2 197.2 165.6 199.2 162.0 200.5 157.8 201.0 153.3 200.8 148.6 199.8 144.3 198.3 141.3 196.0 138.6 192.7 136.3 188.4 134.4 188.4 133.9 191.5 132.1 194.3 129.9 196.3 127.6 197.9 124.8 199.0 121.7 199.6 118.7 199.8 114.5 199.5 111.2 198.2 106.8 196.0 103.3 193.1 100.4 189.4 98.4 185.8 97.2 181.1 96.5 150.1 96.5ZM170.5 156.5 170.5 143.1 176.3 143.1 178.3 144.0 179.8 146.1 180.3 149.0 179.9 152.8 178.7 155.2 176.5 156.5ZM170.5 127.0 170.5 113.7 175.5 113.7 177.0 114.1 178.6 115.7 179.6 118.3 179.5 122.2 178.6 124.9 177.2 126.4 175.4 127.0ZM234.8 176.1 239.9 175.7 245.3 174.3 249.2 172.4 252.5 169.7 255.5 165.5 257.4 161.2 258.5 156.2 258.9 150.5 258.6 146.0 257.7 142.1 256.2 138.4 254.1 135.4 251.7 132.9 248.3 130.5 235.2 123.6 232.9 120.9 232.1 118.0 232.2 115.6 232.7 114.0 233.7 113.1 235.4 112.9 236.8 113.4 237.4 114.5 237.8 120.1 257.4 120.1 257.1 111.9 255.6 106.5 254.2 103.7 252.4 101.4 248.0 97.9 241.9 95.7 234.9 95.0 229.7 95.5 224.8 96.8 220.3 99.1 216.9 102.0 214.2 105.7 212.2 110.4 211.3 115.2 211.0 121.2 212.1 128.4 213.5 131.8 215.4 135.1 218.1 138.0 221.1 140.3 232.5 146.0 235.7 148.2 237.0 149.9 237.6 151.7 237.7 154.4 237.2 156.5 236.3 157.7 234.9 158.4 233.0 158.3 231.5 157.6 230.2 154.7 230.0 149.1 210.2 149.1 210.1 150.4 210.3 156.6 211.3 161.7 213.3 166.5 216.0 170.1 219.4 172.8 223.4 174.5 228.5 175.7ZM270.2 174.7 291.0 174.7 291.0 96.5 270.2 96.5ZM317.3 174.7 338.1 174.7 338.1 114.5 352.9 114.5 352.9 96.5 302.3 96.5 302.3 114.5 317.3 114.5ZM364.3 174.7 409.7 174.7 409.7 156.8 385.1 156.8 385.1 144.0 405.1 144.0 405.1 126.1 385.1 126.1 385.1 114.5 409.2 114.5 409.2 96.5 364.3 96.5ZM444.8 176.1 450.9 175.6 455.4 174.3 459.3 172.4 462.5 169.7 465.6 165.5 467.4 161.2 468.6 156.2 468.9 150.5 468.6 146.0 467.8 142.1 466.2 138.4 464.2 135.4 461.7 132.9 458.3 130.5 445.3 123.6 442.9 120.9 442.1 118.0 442.2 115.6 442.7 114.0 443.8 113.1 445.4 112.9 446.8 113.4 447.5 114.5 447.9 120.1 467.4 120.1 467.1 111.9 465.7 106.5 464.3 103.7 462.5 101.4 458.0 97.9 451.9 95.7 444.9 95.0 439.7 95.5 434.8 96.8 430.4 99.1 426.9 102.0 424.2 105.7 422.2 110.4 421.3 115.2 421.1 121.2 422.2 128.4 423.5 131.8 425.5 135.1 428.1 138.0 431.2 140.3 442.5 146.0 445.7 148.2 447.1 149.9 447.7 151.7 447.7 154.4 447.2 156.5 446.3 157.7 445.0 158.4 443.1 158.3 441.6 157.6 440.3 154.7 440.0 149.1 420.3 149.1 420.1 150.4 420.4 156.6 421.3 161.7 423.3 166.5 426.0 170.1 429.5 172.8 433.4 174.5 438.5 175.7ZM490.1 174.7 511.5 174.7 512.9 163.2 526.8 163.2 528.4 174.7 550.3 174.7 534.8 96.5 505.7 96.5ZM515.3 146.0 519.4 113.9 520.4 113.9 524.5 146.0ZM560.0 174.7 579.9 174.7 579.9 141.7 580.4 141.7 589.6 174.7 609.8 174.7 609.8 96.5 589.8 96.5 589.8 128.2 589.2 128.2 580.0 96.5 560.0 96.5ZM623.9 174.7 650.5 174.7 657.7 173.6 661.6 172.1 664.8 169.8 667.5 166.7 669.6 163.0 671.9 156.0 673.4 145.8 673.8 131.5 673.0 120.0 671.4 112.1 668.9 105.9 665.1 101.3 661.1 98.6 657.0 97.3 652.3 96.6 623.9 96.5ZM644.7 156.8 644.7 114.5 648.4 114.5 650.0 115.0 651.3 116.3 652.0 118.2 652.5 121.3 652.7 147.1 652.4 151.8 651.7 154.7 650.9 155.8 649.6 156.5ZM27.5 272.8 32.7 272.4 38.1 271.0 42.0 269.1 45.2 266.4 48.3 262.2 50.1 258.0 51.3 252.9 51.6 247.2 51.3 242.7 50.5 238.8 48.9 235.1 46.9 232.1 44.4 229.6 41.0 227.2 28.0 220.3 25.6 217.6 24.8 214.7 24.9 212.3 25.4 210.7 26.5 209.8 28.1 209.6 29.5 210.1 30.2 211.3 30.6 216.9 50.1 216.9 49.8 208.7 48.4 203.2 47.0 200.4 45.2 198.1 40.7 194.6 34.6 192.4 27.6 191.7 22.4 192.2 17.5 193.5 13.0 195.8 9.6 198.7 6.9 202.4 4.9 207.1 4.0 211.9 3.8 217.9 4.9 225.2 6.2 228.5 8.2 231.8 10.8 234.7 13.9 237.0 25.2 242.7 28.4 245.0 29.8 246.6 30.4 248.4 30.4 251.1 29.9 253.2 29.0 254.5 27.7 255.1 25.8 255.1 24.3 254.3 23.0 251.4 22.7 245.9 3.0 245.9 2.8 247.2 3.1 253.3 4.0 258.5 6.0 263.2 8.7 266.8 12.2 269.5 16.1 271.3 21.2 272.4ZM91.2 272.8 98.6 271.8 103.8 269.8 106.6 268.1 109.0 266.0 112.4 261.5 115.0 255.7 116.7 248.6 117.7 240.1 117.9 228.3 117.2 219.3 115.8 211.6 113.5 205.4 110.5 200.3 106.6 196.6 101.9 193.9 96.3 192.4 88.5 191.9 81.2 192.9 76.0 194.9 73.3 196.6 70.9 198.7 67.5 203.2 64.9 209.0 63.1 216.0 62.1 224.5 61.9 236.3 62.6 245.4 64.1 253.0 66.3 259.3 69.4 264.3 73.3 268.1 78.0 270.7 83.5 272.3ZM89.6 254.9 87.2 254.5 85.6 253.5 84.4 251.8 83.6 249.3 83.0 242.8 83.0 223.7 83.3 217.1 84.4 212.9 86.6 210.5 89.9 209.7 92.3 210.0 94.0 211.0 95.4 212.9 96.2 215.5 96.8 221.9 96.8 241.0 96.4 247.9 95.2 252.0 93.0 254.3ZM157.4 272.8 163.8 272.2 168.5 270.8 172.4 268.5 175.7 265.2 178.7 260.0 180.5 254.4 181.6 247.7 181.9 239.7 162.4 239.7 161.9 249.1 161.1 251.8 160.2 253.5 158.4 254.7 155.8 254.9 153.9 254.2 152.4 252.4 151.5 249.6 151.1 244.5 151.0 221.5 151.6 214.4 152.3 212.3 153.3 210.9 155.1 209.9 157.4 209.7 159.0 210.3 160.4 211.7 161.6 215.8 161.9 225.4 181.9 225.4 181.6 217.2 180.5 210.2 178.7 204.6 176.3 200.0 173.2 196.6 168.6 193.7 164.1 192.3 157.8 191.7 152.2 192.2 145.7 194.2 140.3 197.8 136.9 201.6 133.5 208.1 131.6 214.1 130.4 221.2 129.9 232.2 130.4 243.3 131.6 251.1 133.6 257.7 136.4 263.0 140.0 267.2 144.4 270.1 150.9 272.3ZM194.4 271.4 215.2 271.4 215.2 193.2 194.4 193.2ZM224.8 271.4 246.2 271.4 247.7 260.0 261.6 260.0 263.1 271.4 285.1 271.4 269.5 193.2 240.4 193.2ZM250.1 242.7 254.2 210.6 255.2 210.6 259.3 242.7ZM294.7 271.4 338.1 271.4 338.1 253.5 315.5 253.5 315.5 193.2 294.7 193.2ZM371.9 272.8 378.0 272.3 382.4 271.0 386.3 269.1 389.6 266.4 392.6 262.2 394.5 258.0 395.6 252.9 396.0 247.2 395.7 242.7 394.8 238.8 393.3 235.1 391.2 232.1 388.8 229.6 385.4 227.2 372.3 220.3 370.0 217.6 369.2 214.7 369.3 212.3 369.8 210.7 370.8 209.8 372.5 209.6 373.9 210.1 374.5 211.3 374.9 216.9 394.5 216.9 394.2 208.7 392.7 203.2 391.3 200.4 389.5 198.1 385.1 194.6 379.0 192.4 372.0 191.7 366.8 192.2 361.9 193.5 357.4 195.8 354.0 198.7 351.3 202.4 349.3 207.1 348.4 211.9 348.1 217.9 349.2 225.2 350.6 228.5 352.5 231.8 355.2 234.7 358.2 237.0 369.6 242.7 372.8 245.0 374.1 246.6 374.7 248.4 374.8 251.1 374.3 253.2 373.4 254.5 372.0 255.1 370.1 255.1 368.6 254.3 367.3 251.4 367.1 245.9 347.3 245.9 347.2 247.2 347.4 253.3 348.4 258.5 350.4 263.2 353.1 266.8 356.5 269.5 360.5 271.3 365.6 272.4ZM421.7 271.4 442.5 271.4 442.5 244.3 458.2 244.3 458.2 226.1 442.5 226.1 442.5 211.2 462.3 211.2 462.3 193.2 421.7 193.2ZM500.8 272.8 508.1 271.8 513.4 269.8 516.1 268.1 518.5 266.0 521.9 261.5 524.5 255.7 526.2 248.6 527.2 240.1 527.4 228.3 526.7 219.3 525.3 211.6 523.0 205.4 520.0 200.3 516.1 196.6 511.4 193.9 505.8 192.4 498.1 191.9 490.7 192.9 485.5 194.9 482.8 196.6 480.4 198.7 477.0 203.2 474.4 209.0 472.6 216.0 471.6 224.5 471.4 236.3 472.1 245.4 473.6 253.0 475.9 259.3 478.9 264.3 482.8 268.1 487.5 270.7 493.0 272.3ZM499.1 254.9 496.8 254.5 495.1 253.5 493.9 251.8 493.1 249.3 492.5 242.8 492.5 223.7 492.8 217.1 493.9 212.9 496.1 210.5 499.4 209.7 501.8 210.0 503.5 211.0 504.9 212.9 505.7 215.5 506.3 221.9 506.3 241.0 505.9 247.9 504.8 252.0 502.5 254.3ZM540.5 271.4 561.3 271.4 561.3 245.2 566.8 245.2 572.1 271.4 593.6 271.4 585.0 238.1 588.2 233.8 590.3 228.0 591.3 218.9 590.8 210.8 589.4 205.0 587.6 201.4 584.4 197.9 581.0 195.6 576.6 194.0 571.3 193.3 540.5 193.2ZM561.3 228.7 561.3 210.3 567.5 210.5 568.6 211.2 569.3 212.3 570.3 215.9 570.5 221.3 569.6 226.2 568.1 228.2 566.1 228.7ZM4.5 368.2 33.4 368.1 40.4 367.0 45.1 365.0 48.4 362.7 51.6 359.0 53.7 355.4 54.9 351.3 55.5 346.7 55.3 342.0 54.2 337.7 52.7 334.8 50.4 332.0 47.1 329.7 42.9 327.8 42.9 327.3 46.0 325.5 48.7 323.3 50.7 321.0 52.3 318.3 53.5 315.1 54.0 312.1 54.2 307.9 53.9 304.6 52.7 300.3 50.5 296.7 47.5 293.9 43.8 291.8 40.3 290.6 35.5 290.0 4.5 289.9ZM24.9 350.0 24.9 336.6 30.7 336.6 32.8 337.5 34.2 339.6 34.8 342.4 34.4 346.3 33.2 348.6 30.9 349.9ZM24.9 320.4 24.9 307.1 29.9 307.1 31.4 307.5 33.0 309.1 34.0 311.8 33.9 315.6 33.1 318.3 31.6 319.9 29.9 320.4ZM61.7 368.2 83.1 368.2 84.5 356.7 98.4 356.7 100.0 368.2 122.0 368.2 106.4 289.9 77.3 289.9ZM86.9 339.4 91.0 307.3 92.1 307.3 96.1 339.4ZM131.6 368.2 152.4 368.2 152.4 341.9 157.8 341.9 163.2 368.2 184.7 368.2 176.0 334.8 179.2 330.5 181.3 324.7 182.4 315.7 181.9 307.5 180.4 301.8 178.6 298.1 175.5 294.6 172.1 292.3 167.7 290.7 162.3 290.0 131.6 289.9ZM152.4 325.4 152.4 307.0 158.5 307.2 159.6 307.9 160.4 309.0 161.4 312.7 161.5 318.0 160.6 322.9 159.4 324.7 157.2 325.4ZM217.5 369.5 222.6 369.2 228.1 367.8 231.9 365.8 235.2 363.1 238.3 359.0 240.1 354.7 241.2 349.7 241.6 343.9 241.3 339.4 240.5 335.5 238.9 331.8 236.8 328.8 234.4 326.3 231.0 323.9 217.9 317.0 215.6 314.3 214.8 311.4 214.9 309.0 215.4 307.4 216.4 306.5 218.1 306.3 219.5 306.8 220.2 308.0 220.6 313.6 240.1 313.6 239.8 305.4 238.4 299.9 236.9 297.2 235.2 294.8 230.7 291.3 224.6 289.2 217.6 288.5 212.4 288.9 207.5 290.2 203.0 292.6 199.6 295.4 196.9 299.2 194.9 303.8 194.0 308.6 193.7 314.6 194.9 321.9 196.2 325.3 198.1 328.5 200.8 331.4 203.9 333.7 215.2 339.4 218.4 341.7 219.7 343.4 220.4 345.2 220.4 347.9 219.9 350.0 219.0 351.2 217.6 351.8 215.7 351.8 214.3 351.0 212.9 348.2 212.7 342.6 192.9 342.6 192.8 343.9 193.1 350.0 194.0 355.2 196.0 359.9 198.7 363.6 202.1 366.2 206.1 368.0 211.2 369.1ZM262.8 368.2 284.1 368.2 285.6 356.7 299.5 356.7 301.1 368.2 323.0 368.2 307.4 289.9 278.3 289.9ZM288.0 339.4 292.1 307.3 293.1 307.3 297.2 339.4ZM332.6 368.2 352.5 368.2 352.5 335.2 353.1 335.2 362.3 368.2 382.4 368.2 382.4 289.9 362.4 289.9 362.4 321.7 361.9 321.7 352.6 289.9 332.6 289.9ZM396.6 368.2 423.2 368.1 430.3 367.1 434.3 365.5 437.5 363.2 440.2 360.2 442.3 356.5 444.6 349.5 446.1 339.3 446.5 325.0 445.6 313.5 444.1 305.6 441.5 299.3 437.8 294.7 433.7 292.1 429.7 290.7 424.9 290.0 396.6 289.9ZM417.4 350.2 417.4 307.9 421.1 307.9 422.7 308.4 424.0 309.8 424.7 311.6 425.1 314.7 425.3 340.5 425.1 345.2 424.4 348.1 423.6 349.2 422.3 350.0ZM4.5 464.9 25.4 464.9 25.4 438.6 30.8 438.6 36.2 464.9 57.6 464.9 49.0 431.6 52.2 427.2 54.3 421.4 55.3 412.4 54.9 404.2 53.4 398.5 51.6 394.9 48.5 391.3 45.0 389.0 40.6 387.4 35.3 386.7 4.5 386.7ZM25.4 422.1 25.4 403.7 31.5 403.9 32.6 404.6 33.3 405.7 34.4 409.4 34.5 414.7 33.6 419.6 32.4 421.4 30.1 422.1ZM67.5 464.9 113.0 464.9 113.0 446.9 88.3 446.9 88.3 434.2 108.3 434.2 108.3 416.2 88.3 416.2 88.3 404.6 112.4 404.6 112.4 386.7 67.5 386.7ZM148.1 466.2 154.2 465.7 158.6 464.5 162.5 462.5 165.8 459.8 168.8 455.7 170.7 451.4 171.8 446.4 172.2 440.7 171.9 436.1 171.0 432.2 169.5 428.6 167.4 425.5 165.0 423.1 161.6 420.6 148.5 413.7 146.2 411.1 145.4 408.1 145.4 405.7 146.0 404.2 147.0 403.3 148.7 403.0 150.0 403.5 150.7 404.7 151.1 410.3 170.7 410.3 170.4 402.1 168.9 396.7 167.5 393.9 165.7 391.5 161.3 388.1 155.1 385.9 148.2 385.2 143.0 385.6 138.0 387.0 133.6 389.3 130.2 392.1 127.5 395.9 125.5 400.5 124.5 405.4 124.3 411.4 125.4 418.6 126.8 422.0 128.7 425.2 131.4 428.2 134.4 430.4 145.8 436.2 149.0 438.4 150.3 440.1 150.9 441.9 150.9 444.6 150.5 446.7 149.6 447.9 148.2 448.5 146.3 448.5 144.8 447.7 143.5 444.9 143.3 439.3 123.5 439.3 123.4 440.6 123.6 446.8 124.6 451.9 126.5 456.6 129.3 460.3 132.7 462.9 136.7 464.7 141.8 465.8ZM195.7 464.9 216.5 464.9 216.5 404.6 231.2 404.6 231.2 386.7 180.6 386.7 180.6 404.6 195.7 404.6ZM238.0 464.9 259.4 464.9 260.9 453.4 274.7 453.4 276.3 464.9 298.3 464.9 282.7 386.7 253.6 386.7ZM263.3 436.1 267.4 404.0 268.4 404.0 272.5 436.1ZM327.8 466.0 336.2 466.0 341.0 465.2 344.4 464.0 347.4 462.4 350.0 460.3 352.2 457.5 354.0 454.2 355.1 451.3 356.2 445.6 356.6 440.2 356.6 386.7 335.8 386.7 335.7 442.5 334.7 447.1 333.7 448.1 331.8 448.5 330.0 448.1 329.0 447.1 328.2 442.5 328.1 386.7 307.3 386.7 307.3 440.2 307.7 445.6 308.8 451.3 309.9 454.2 311.7 457.5 313.9 460.3 316.5 462.4 319.6 464.0 323.1 465.2ZM370.2 464.9 391.0 464.9 391.0 438.6 396.4 438.6 401.8 464.9 423.3 464.9 414.6 431.6 417.8 427.2 419.9 421.4 421.0 412.4 420.5 404.2 419.0 398.5 417.2 394.9 414.1 391.3 410.6 389.0 406.3 387.4 400.9 386.7 370.2 386.7ZM391.0 422.1 391.0 403.7 397.1 403.9 398.2 404.6 399.0 405.7 400.0 409.4 400.1 414.7 399.2 419.6 398.0 421.4 395.7 422.1ZM428.6 464.9 449.9 464.9 451.4 453.4 465.3 453.4 466.9 464.9 488.8 464.9 473.2 386.7 444.1 386.7ZM453.8 436.1 457.9 404.0 458.9 404.0 463.0 436.1ZM498.4 464.9 518.3 464.9 518.3 431.9 518.9 431.9 528.1 464.9 548.2 464.9 548.2 386.7 528.2 386.7 528.2 418.4 527.7 418.4 518.5 386.7 498.4 386.7ZM574.6 464.9 595.4 464.9 595.4 404.6 610.2 404.6 610.2 386.7 559.6 386.7 559.6 404.6 574.6 404.6ZM644.5 466.2 650.6 465.7 655.0 464.5 658.9 462.5 662.2 459.8 665.2 455.7 667.1 451.4 668.2 446.4 668.6 440.7 668.3 436.1 667.4 432.2 665.9 428.6 663.8 425.5 661.4 423.1 658.0 420.6 644.9 413.7 642.6 411.1 641.7 408.1 641.8 405.7 642.4 404.2 643.4 403.3 645.1 403.0 646.4 403.5 647.1 404.7 647.5 410.3 667.1 410.3 666.8 402.1 665.3 396.7 663.9 393.9 662.1 391.5 657.7 388.1 651.5 385.9 644.6 385.2 639.4 385.6 634.4 387.0 630.0 389.3 626.6 392.1 623.8 395.9 621.9 400.5 620.9 405.4 620.7 411.4 621.8 418.6 623.2 422.0 625.1 425.2 627.8 428.2 630.8 430.4 642.1 436.2 645.4 438.4 646.7 440.1 647.3 441.9 647.3 444.6 646.9 446.7 646.0 447.9 644.6 448.5 642.7 448.5 641.2 447.7 639.9 444.9 639.7 439.3 619.9 439.3 619.8 440.6 620.0 446.8 621.0 451.9 622.9 456.6 625.7 460.3 629.1 462.9 633.1 464.7 638.2 465.8Z" fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" fill-rule="evenodd"></path></svg></span></h1><p class="lede">People decide where to eat on their phone before they ever see your door. I design brands, websites and socials for bars and restaurants that make that decision easy. I'm based in Gateshead and I work with independents all over the UK.</p></div></section>
 <section class="band cost" aria-labelledby="h-needs"><div class="wrap">
 <h2 id="h-needs" class="h2 soft">What a bar or restaurant needs</h2>
 <div><ul class="needs"><li><b>A logo that works on the menu, the glass and the sign outside.</b>The Logo Kit comes in every size and colour you'll need. £149.</li><li><b>Your menu, opening times and a map, on a website that works on a phone.</b>From £395.</li><li><b>Tables booked online, with reminders that send themselves.</b>Bookings and review requests, from £149.</li><li><b>Menus and window signs.</b>Ready for your printer, from £39.</li><li><b>What's on this week, in front of the right people.</b>Stay Loud is 12 posts a month, £99 a month.</li><li><b>Photos that show the place at its best.</b>A Photo Day, £129.</li></ul></div>
@@ -1246,24 +1173,12 @@ html.lenis,html.lenis body{height:auto}
 </section>
 </main>
 
-<footer class="band foot v8">
-  <div class="wrap">
-    <div class="fsign">
-      <a class="logo" href="#top" aria-label="Little Loud Studio, home">
-      <svg viewBox="0 0 220 220" aria-hidden="true"><g fill="#FF4B1F" transform="translate(10 10)"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="#141414" stroke="#F3ECDF" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"/><path d="M70 36H108V132H176V176H70Z"/></g><g fill="none" stroke="#F3ECDF" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"/><path d="M138 60A34 34 0 0 1 138 108"/><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"/></g></svg>
-      <span class="l1">little</span><span class="l2">LOUD</span><span class="l3">STUDIO</span>
-    </a>
-      <p class="fline">Logos, websites, socials and photo days for independents. Designed in the North East, working all over the UK.</p>
-    </div>
-    <nav class="fcols" aria-label="Footer">
-      <div><p class="fh">What I design</p><a href="logos-and-branding.html">Logos &amp; branding</a><a href="websites-and-online-shops.html">Websites &amp; shops</a><a href="social-media.html">Social media</a><a href="photo-days.html">Photo days</a><a href="/prices.html">Prices</a></div>
-      <div><p class="fh">Work</p><a href="work/second-sitting.html">Second Sitting <small>concept</small></a><a href="work/prove.html">PROVE <small>concept</small></a><a href="work/haar.html">HAAR <small>concept</small></a><a href="work/low-tide.html">Low Tide <small>concept</small></a><a href="work/gather-and-give.html">Gather &amp; Give</a><a href="work/clear-fitness.html">Clear Fitness</a></div>
-      <div><p class="fh">Say hello</p><a href="mailto:hello@littleloud.studio">Email</a><a href="https://calendar.app.google/dwZQTGmrqvkhXYaU9" target="_blank" rel="noopener">Book a free chat</a><a href="https://www.instagram.com/littleloud.studio/">Instagram</a><a href="https://www.facebook.com/littleloudstudio">Facebook</a></div>
-    </nav>
-    <p class="legal">This website was designed and built by me, in Gateshead · <a href="/websites-and-online-shops.html">Want one like it?</a></p>
-      <p class="legal">Little Loud Studio is the trading name of Steven Malcolm · Sunderland Road, Felling, NE10 9LR · <a href="privacy.html">Privacy</a></p>
-  </div>
-</footer>
+<footer class="llx" style="background: #000000; color: #ffffff; padding: 56px var(--pad) 40px; font-size: 16px"><div class="x-foot"><div style="flex: 1 1 260px; max-width: 340px"><a class="x-logo" href="/" aria-label="Little Loud Studio, home">
+<svg viewBox="0 0 220 220" aria-hidden="true"><g fill="#FF4B1F" transform="translate(10 10)"><path d="M30 118H54V176H30Z"></path><path d="M70 36H108V132H176V176H70Z"></path></g><g fill="#ffffff" stroke="#000000" stroke-width="11" stroke-linejoin="round"><path d="M30 118H54V176H30Z"></path><path d="M70 36H108V132H176V176H70Z"></path></g><g fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"><path d="M126.7 71.3A18 18 0 0 1 126.7 96.7"></path><path d="M138 60A34 34 0 0 1 138 108"></path><path d="M149.4 48.6A50 50 0 0 1 149.4 119.4"></path></g></svg>
+<span class="x-l1" style="font-family: 'Instrument Serif', serif; font-style: italic">little</span>
+<span class="x-l2" style="font-family: 'Big Shoulders', sans-serif; font-weight: 900; color: #ffffff; text-shadow: 3px 3px 0 #000000">LOUD</span>
+<span class="x-l3" style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 3px; align-self: flex-end; padding-bottom: 12px">STUDIO</span>
+</a><p style="margin-top: 14px">Logos, websites, socials and photo days for independents. Designed in the North East, working all over the UK.</p></div><nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 32px 64px"><div><p style="font-size: 15px; font-weight: 800; color: #F2B417; margin-bottom: 6px">What I design</p><a class="x-fl" href="/logos-and-branding.html">Logos and branding</a><a class="x-fl" href="/websites-and-online-shops.html">Websites and shops</a><a class="x-fl" href="/social-media.html">Social media</a><a class="x-fl" href="/photo-days.html">Photo days</a><a class="x-fl" href="/prices.html">Prices</a></div><div><p style="font-size: 15px; font-weight: 800; color: #F2B417; margin-bottom: 6px">Work</p><a class="x-fl" href="/work/second-sitting.html">Second Sitting concept</a><a class="x-fl" href="/work/prove.html">PROVE concept</a><a class="x-fl" href="/work/haar.html">HAAR concept</a><a class="x-fl" href="/work/low-tide.html">Low Tide concept</a><a class="x-fl" href="/work/gather-and-give.html">Gather &amp; Give</a><a class="x-fl" href="/work/clear-fitness.html">Clear Fitness</a></div><div><p style="font-size: 15px; font-weight: 800; color: #F2B417; margin-bottom: 6px">Say hello</p><a class="x-fl" href="mailto:hello@littleloud.studio">Email</a><a class="x-fl" href="https://calendar.app.google/dwZQTGmrqvkhXYaU9">Book a free chat</a></div></nav></div><p style="margin-top: 40px; border-top: 3px solid #ffffff; padding-top: 18px; font-size: 15px">This website was designed and built by me, in Gateshead. <a class="x-tl" href="/websites-and-online-shops.html">Want one like it?</a></p><p style="font-size: 15px">Little Loud Studio is the trading name of Steven Malcolm, Sunderland Road, Felling, NE10 9LR. <a class="x-tl" href="/privacy.html">Privacy</a></p></footer>
 
 <svg class="grain" aria-hidden="true"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
 <script>
@@ -1456,26 +1371,6 @@ html.lenis,html.lenis body{height:auto}
 })();
 </script>
 <script>
-(function(){
-  var d=document,b=d.querySelector('.mbtn'),m=d.getElementById('mnav'),nav=d.querySelector('.nav');if(!b||!m||!nav)return;
-  function place(){m.style.setProperty('--navb',Math.max(0,nav.getBoundingClientRect().bottom)+'px')}
-  function open(){place();m.hidden=false;b.setAttribute('aria-expanded','true');b.setAttribute('aria-label','Close menu');d.documentElement.classList.add('mopen');var f=m.querySelector('a');if(f)f.focus({preventScroll:true})}
-  function close(back){m.hidden=true;b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Menu');d.documentElement.classList.remove('mopen');if(back)b.focus()}
-  b.addEventListener('click',function(){if(m.hidden)open();else close(true)});
-  m.addEventListener('click',function(e){if(e.target.closest('a'))close(false)});
-  d.addEventListener('keydown',function(e){
-    if(m.hidden)return;
-    if(e.key==='Escape'){close(true);return}
-    if(e.key!=='Tab')return;
-    var f=[b].concat([].slice.call(m.querySelectorAll('a'))),i=f.indexOf(d.activeElement);
-    if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}
-    else if(!e.shiftKey&&(i===f.length-1||i<0)){e.preventDefault();f[0].focus()}
-  });
-  addEventListener('resize',function(){if(!m.hidden)place()});
-  var mq=matchMedia('(min-width:901px)');(mq.addEventListener?mq.addEventListener('change',function(e){if(e.matches)close(false)}):0);
-})();
-</script>
-<script>
 (function(){var r=document.querySelector('.brands');if(!r)return;
   function go(d){r.scrollBy({left:d*Math.max(260,r.clientWidth*.8),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
   var p=document.querySelector('.rprev'),n=document.querySelector('.rnext');if(p)p.addEventListener('click',function(){go(-1)});if(n)n.addEventListener('click',function(){go(1)});
@@ -1551,43 +1446,8 @@ b.addEventListener('click',function(){var open=w.classList.toggle('fold')===fals
   tick(); setInterval(tick,15000);
 })();
 </script>
-<script id="mm-js">
-/* --- the studio menu: one panel open at a time; click, hover (mouse only), Escape and click-away all work --- */
-(function(){
-  var d=document,nav=d.querySelector('.nav'),ts=[].slice.call(d.querySelectorAll('.mm-t'));
-  if(!nav||!ts.length) return;
-  var fine=matchMedia('(hover: hover) and (pointer: fine)').matches,cur=null,tm=0;
-  function pan(t){return d.getElementById(t.getAttribute('aria-controls'))}
-  function shut(back){
-    if(!cur) return;
-    var t=cur; cur=null;
-    t.setAttribute('aria-expanded','false'); pan(t).hidden=true;
-    if(back) t.focus();
-  }
-  function show(t){
-    if(cur===t) return;
-    shut(false); cur=t;
-    t.setAttribute('aria-expanded','true'); pan(t).hidden=false;
-  }
-  ts.forEach(function(t){
-    t.addEventListener('click',function(){ clearTimeout(tm); if(cur===t) shut(false); else show(t); });
-    if(fine) t.addEventListener('mouseenter',function(){ clearTimeout(tm); tm=setTimeout(function(){show(t)},90); });
-  });
-  if(fine){
-    [].slice.call(nav.querySelectorAll('.links > a, .links > .clock')).forEach(function(a){
-      a.addEventListener('mouseenter',function(){ clearTimeout(tm); tm=setTimeout(function(){shut(false)},120); });
-    });
-    nav.addEventListener('mouseenter',function(){ clearTimeout(tm); });
-    nav.addEventListener('mouseleave',function(){ clearTimeout(tm); tm=setTimeout(function(){shut(false)},260); });
-  }
-  d.addEventListener('keydown',function(e){ if(e.key==='Escape' && cur) shut(true); });
-  d.addEventListener('click',function(e){ if(cur && !e.target.closest('.mm, .mm-t')) shut(false); });
-  nav.addEventListener('click',function(e){ if(cur && e.target.closest('.mm a')) shut(false); });
-  nav.addEventListener('focusout',function(e){ if(cur && e.relatedTarget && !nav.contains(e.relatedTarget)) shut(false); });
-  addEventListener('resize',function(){ if(innerWidth<=900) shut(false); });
-})();
-</script>
 <script src="/lenis.min.js" defer></script>
 <script src="/motion.js" defer></script>
+<script src="/ll/chrome.js" defer></script>
 </body>
 </html>

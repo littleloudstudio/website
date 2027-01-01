@@ -1,0 +1,30 @@
+/* The new look on every page but the homepage. Loaded last, so it wins over each page's own styles. */
+:root{color-scheme:light;--bg:#ffffff;--ink:#000000;--card:#ffffff;--line:#000000;--soft:#262626;--green:#0F4A38;--glass:#EAF2EE}
+body{font-family:Archivo,Arial,sans-serif;background:#ffffff}
+.hp{position:absolute;left:-9999px}
+.ll-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1.ll-title{margin:0;padding:0;line-height:0;max-width:none;filter:none;text-shadow:none;letter-spacing:normal}
+h1.ll-title svg{display:block;height:auto;overflow:visible}
+h1.ll-title .only-desk,h1.ll-title .only-phone{display:block}
+@media (min-width:700px){h1.ll-title .only-phone{display:none}}
+@media (max-width:699px){h1.ll-title .only-desk{display:none}}
+
+/* the top of each page is the shop: bottle green, white lettering, scalloped edge */
+main section.pghead:not(.slim),main section.cs-hero{--ink:#ffffff;--soft:#E3EFE9;--bg:#0F4A38;background:#0F4A38;color:#ffffff;border-bottom:5px solid #000000;padding-top:clamp(28px,4vw,48px);padding-bottom:clamp(36px,5vw,60px);position:relative}
+main section.pghead:not(.slim) .crumb,main section.cs-hero .crumb{color:#E3EFE9}
+main section.pghead:not(.slim) .crumb a,main section.cs-hero .crumb a{color:#ffffff}
+main section.pghead:not(.slim) h1.ll-title,main section.cs-hero h1.ll-title{margin:0 0 20px}
+main section.pghead:not(.slim) .btn,main section.cs-hero .btn{--ink:#000000;color:#000000}
+main section.cs-hero .btn.loud,main section.pghead:not(.slim) .btn.loud{background:#FF4B1F}
+main section.cs-hero .btn:not(.loud),main section.pghead:not(.slim) .btn:not(.loud){background:#ffffff}
+main section.cs-hero figure,main section.cs-hero .facts{--line:#ffffff}
+
+/* one voice for headings */
+.h2,.h2.soft,.pains-h{font-family:'LL Cond',Arial,sans-serif!important;font-style:normal!important;font-weight:900!important;text-transform:uppercase}
+.quote p,.cs-say .quote p{font-family:Archivo,Arial,sans-serif!important;font-style:normal!important;font-weight:800;font-stretch:78%}
+.ftxt .win{font-style:normal}
+
+/* the slim breadcrumb strip joins whatever sits under it */
+main section.pghead.slim{border:0;padding-bottom:4px}
+main section.pghead.slim + section{border-top:0}
+main section.pghead.slim.ll-green{background:#0F4A38;color:#ffffff;--soft:#E3EFE9;--ink:#ffffff}
