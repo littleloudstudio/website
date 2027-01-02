@@ -575,3 +575,19 @@ footer.ft2 .ft-legal span{margin-top:8px}
 }
 /* 86 (part): the terms line on Prices is readable */
 main .fine{font-size:16px;max-width:68ch}
+
+/* round nine */
+/* 42: the logo family fits one screen on a computer (main, small mark and wide version in a row, the colours under) */
+@media (min-width:940px){
+main .lf-g{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-areas:"main mark wide" "cols cols cols"!important;gap:14px!important;margin-top:26px}
+main .lf .st{padding:26px 22px}
+main .lf.main .lg{max-width:220px!important}
+main .lf.wide .lg{max-width:290px!important}
+main .lf.mark .big{max-width:112px}
+main .lf.mark .st{gap:14px}
+main .lf .sw>span{padding:18px 44px}
+}
+/* 44: Gather & Give shown in use on the Logos page */
+main .real.one img.real-use{display:block;width:100%;height:auto;border:1px solid rgba(0,0,0,.18)}
+/* 56: Second Sitting, the website picture at a calmer size */
+@media (min-width:940px){main .cx-one:has(img[src*="ss-site"]){max-width:860px}}
