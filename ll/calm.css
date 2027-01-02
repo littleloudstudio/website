@@ -782,3 +782,10 @@ section.fam .payoff p,section.fam h2.ph,section.fam p{color:#000000!important}
 /* pictures and frames that sat on white keep a quiet edge on the off-white */
 .shot-card img{outline:1px solid rgba(0,0,0,.2)}
 main .cs-cover.gg-work{border-top-color:#F3ECDF}
+
+/* ===== Round nineteen, 2 January 2027 (evening audit): put right what the off-white ground did to pale things ===== */
+/* extras prices were orange on white; on off-white orange fails to read (2.8 to 1), so they are black like the Prices page */
+main .adds .add h3 span{color:#000000!important}
+/* pale pictures and tiles keep an edge: Gather & Give's cream, HAAR's chalk, wide-version logo tiles */
+main .cs-shot img,main figure.ph img,main .stage img,main a.shot-card img,main .gg-logo img,main figure.lf,main .cs-band figure:not([class]) img{outline:1px solid rgba(0,0,0,.55);outline-offset:-1px}
+main .gg-logo img{border:0}
