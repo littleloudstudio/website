@@ -431,3 +431,23 @@ footer.llx.ft2{padding:54px var(--pad) 10px!important}
 footer.ft2 nav{gap:2px 40px!important}
 footer.ft2 .ft-legal{margin-top:8px;padding-top:8px}
 }
+
+/* round five (2 Jan): the new prices. A four-figure Full Works price has to sit inside its tags. */
+main .swing{width:380px}
+main .swing .amt{font-size:112px;letter-spacing:-.01em}
+.hangers .hg:nth-child(3){width:138px}
+@media (max-width:699px){
+.hangers{gap:6px}
+.hangers .hg{flex:1 1 0;width:auto;min-width:0;padding-inline:2px}
+.hangers .hg:nth-child(3){flex:1.16 1 0;width:auto}
+.hangers .hg:nth-child(3) b{letter-spacing:-.02em}
+.hangers .hg b{font-size:33px}
+main .swing{width:100%;max-width:340px;margin-inline:auto}
+main .swing .amt{font-size:96px}
+}
+@media (max-width:379px){
+.hangers{gap:3px}
+.hangers .hg{padding-inline:0}
+.hangers .hg small{letter-spacing:-.02em}
+.hangers .hg b{font-size:31px}
+}
