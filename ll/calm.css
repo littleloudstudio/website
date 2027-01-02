@@ -384,3 +384,50 @@ main .tryit .svc-more{gap:0 24px;margin-top:10px}
 main .tryit .svc-more a{font-weight:700;text-underline-offset:3px}
 @media (max-width:700px){main .cs-site:has(>figure.ph){grid-template-columns:minmax(0,3.46fr) minmax(0,1fr)!important;gap:8px;align-items:start}main .cs-site .ph{max-width:none!important}}
 main .tryit .ttxt>p.svc-more{max-width:none}
+/* ---- round four, sections A and B (2 Jan) ---- */
+/* A2: one lettering style in all three menus */
+.llx .x-wkl{padding:7px 0;line-height:1.35;text-decoration:none}
+.llx .x-wkl b{display:block;font-size:var(--t3);font-weight:800}
+.llx .x-wkl span{font-size:var(--t1)}
+.llx .x-wkl:hover,.llx .x-wkl.x-on{text-decoration:none}
+.llx .x-wkl:hover b,.llx .x-wkl.x-on b{text-decoration:underline;text-decoration-color:#FF4B1F;text-decoration-thickness:4px;text-underline-offset:4px}
+/* B1: real work leads the homepage, big */
+.reals.lead{gap:40px 48px}
+.reals.lead .real{display:block}
+.reals.lead .real .shot-card{display:block;grid-row:auto;margin-bottom:18px}
+.reals.lead .real .shot-card img{display:block;width:100%;height:auto}
+.reals.lead .real h3{font-size:var(--t5)}
+.reals.lead .real .did{margin:0 0 14px;max-width:52ch;font-size:var(--t2);line-height:1.45;font-weight:600}
+.reals.lead .real .q{font-size:var(--t3)}
+#work.hw .sect-h.range{margin-top:64px}
+#work.hw .sect-h.range .sub{margin:0 0 10px}
+.ll-nolabel::before{content:none!important}
+@media (min-width:1000px){.rail.four.mini{grid-template-columns:1.1fr .92fr 1.02fr .92fr 1fr!important;gap:0 18px}.rail.four.mini .unit figcaption{min-height:104px}.rail.four.mini .unit .made{font-size:14px}}
+#work.hw .sect-h.range{align-items:end}
+/* B6: the other extras fold away on a computer too */
+main .xtras.fold .xi:nth-child(n+3){display:none}
+main .xtras.fold .xmore,main .xtras .xmore:not([hidden]){display:inline-block;margin-top:16px}
+/* A5: small text links get a proper tap area on a phone, without moving anything */
+@media (max-width:760px){main p a:not(.btn):not(.awn):not(.awnbtn),main li a:not(.btn),main figcaption a,main dd a{padding-block:12px}}
+/* A6: no lonely colour swatch */
+@media (max-width:699px){main .cx-sw:has(li:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px}main .cx-sw:has(li:nth-child(3):last-child) div{padding:8px}main .cx-sw li:nth-child(5):last-child{grid-column:1/-1}}
+/* A7: the side-by-side table becomes cards on a phone */
+@media (max-width:699px){
+main table.ptable.cmp,main table.ptable.cmp tbody,main table.ptable.cmp tr,main table.ptable.cmp td{display:block;width:auto!important}
+main table.ptable.cmp thead{display:none}
+main table.ptable.cmp{border:0!important}
+main table.ptable.cmp tr{margin:0 0 16px;border:3px solid #000000}
+main table.ptable.cmp td{border:0!important;padding:10px 14px!important}
+main table.ptable.cmp td:first-child{background:#000000!important;color:#ffffff!important;font-weight:900}
+main table.ptable.cmp td:first-child *{color:#ffffff!important}
+main table.ptable.cmp td:nth-child(2)::before{content:'Squarespace';display:block;font-weight:900;font-size:14px}
+main table.ptable.cmp td:nth-child(3)::before{content:'Custom';display:block;font-weight:900;font-size:14px}
+main table.ptable.cmp td:nth-child(3){border-top:2px solid #000000!important}
+}
+/* A13: a shorter ending on a phone */
+@media (max-width:699px){
+main section.band.slimcta .go,main section.band.slimcta .acts{display:flex;flex-wrap:wrap;gap:10px}
+footer.llx.ft2{padding:54px var(--pad) 10px!important}
+footer.ft2 nav{gap:2px 40px!important}
+footer.ft2 .ft-legal{margin-top:8px;padding-top:8px}
+}
