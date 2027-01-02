@@ -85,3 +85,21 @@
   function time() { try { clock.textContent = new Date().toLocaleTimeString('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit' }); } catch (e) {} }
   if (clock) { time(); setInterval(time, 15000); }
 })();
+
+/* round four: Work menu pictures load when the menu is first used; films play only when you can see them */
+(function () {
+  var d = document, wp = d.getElementById('p-work');
+  function load() { if (!wp) return; [].forEach.call(wp.querySelectorAll('img[data-src]'), function (im) { im.src = im.getAttribute('data-src'); im.removeAttribute('data-src'); }); }
+  if (wp) {
+    try { new MutationObserver(function () { if (!wp.hidden) load(); }).observe(wp, { attributes: true, attributeFilter: ['hidden'] }); } catch (e) { load(); }
+    var hd = d.querySelector('header');
+    if (hd) ['pointerenter', 'focusin', 'touchstart'].forEach(function (ev) { hd.addEventListener(ev, load, { once: true, passive: true }); });
+  }
+  var vids = d.querySelectorAll('video[data-auto]');
+  if (vids.length) {
+    if ('IntersectionObserver' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); } else { e.target.pause(); } }); }, { threshold: 0.25 });
+      [].forEach.call(vids, function (v) { io.observe(v); });
+    }
+  }
+})();
