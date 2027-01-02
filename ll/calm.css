@@ -789,3 +789,57 @@ main .adds .add h3 span{color:#000000!important}
 /* pale pictures and tiles keep an edge: Gather & Give's cream, HAAR's chalk, wide-version logo tiles */
 main .cs-shot img,main figure.ph img,main .stage img,main a.shot-card img,main .gg-logo img,main figure.lf,main .cs-band figure:not([class]) img{outline:1px solid rgba(0,0,0,.55);outline-offset:-1px}
 main .gg-logo img{border:0}
+
+/* ===== Round twenty, 2 January 2027 (audit fixes 4 to 15, Stevie's yes at 17:20): one voice on every page ===== */
+/* 4. one closing form: the white card with the orange Send button, as on Home */
+main section.band.quick form.qf{background:#ffffff;color:#000000;border:4px solid #000000;padding:22px 28px 24px;box-shadow:10px 10px 0 #000000}
+main section.band.quick .qlib{color:#000000!important}
+main section.band.quick .qlib .blank,main section.band.quick .qlib select{color:#000000;border-bottom-color:#000000}
+main section.band.quick .qlib .blank::placeholder{color:#5c5c5c}
+main section.band.quick .qlib select{background-image:linear-gradient(45deg,transparent 50%,#000000 50%),linear-gradient(135deg,#000000 50%,transparent 50%)}
+main section.band.quick .qfoot .qsmall,main section.band.quick .qfoot .qsmall a{color:#000000}
+main section.band.quick .qfoot button.btn.loud{background:#FF4B1F!important;color:#000000!important;--c:#FF4B1F!important;--t:#000000!important}
+main section.band.quick .qfoot button.btn.loud:hover{background:#000000!important;color:#ffffff!important}
+@media(max-width:700px){main section.band.quick form.qf{padding:18px 16px 20px;box-shadow:6px 6px 0 #000000;margin-top:6px}}
+/* 5. one weight of line between sections and rows: the fine one */
+main section.band{border-top-width:1px!important}
+main section.band:is(.t-green,.quick,.slimcta,.cs-next){border-top-width:0!important}
+main section.band.t-green+section.band.t-green{border-top:1px solid rgba(255,255,255,.45)!important}
+section.fam,section.vs-home{border-top-width:1px!important}
+#design,#start{border-top-width:0!important}
+main ul.needs li,main section.cost ul:not(.needs):not(.rules) li,main section.cost ol li{border-top-width:1px}
+/* 8. trade pages: the lead line carries by size, not weight */
+main ul.needs li b{font-weight:500}
+/* 9. footer uses the full width on a computer */
+@media(min-width:1000px){
+footer.llx .x-foot{display:grid!important;grid-template-columns:300px minmax(0,1fr);gap:24px 72px;align-items:start}
+footer.llx .x-foot>div:first-child{max-width:none!important}
+footer.llx .x-foot nav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 32px!important;width:100%}
+footer.llx .x-foot nav .ft-br{display:none}
+footer.llx .x-foot nav>*{min-width:0}
+}
+/* 10. questions: group names on the left, questions on the right, across the page */
+@media(min-width:1000px){
+main .faq .wrap.qall{display:block;max-width:none}
+main .faq .qall>div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:56px}
+main .faq .qall>div>*{grid-column:2}
+main .faq .qall>div>h3.qg{grid-column:1;align-self:start;height:0;overflow:visible;margin:14px 0 0!important}
+main .faq .qall>div>h3.qg:not(:first-child){margin-top:58px!important}
+main .faq .qall>div>h3.qg:not(:first-child)+details{margin-top:44px}
+}
+/* 11. the demo screen: words sit at the top, beside the heading */
+@media(min-width:900px){main .tryit{align-items:start}main .tryit .ttxt{padding-top:18px}}
+/* 12. Second Sitting photographs use the full width */
+main section[aria-labelledby="h-shots"] .cs-shots:has(>.cs-shot:nth-child(6)){max-width:none}
+/* 13. Work: shops come up the page */
+main section.band.pghead:has(+section.streetsec){padding-bottom:22px}
+main section.streetsec{padding-top:30px!important}
+/* 15. phones: concept pages open on one picture so off-white leads sooner */
+@media(max-width:700px){main section.cs-hero .cx-pair>figure:nth-child(2){display:none}}
+/* 14. Logos: scribble to sign folds away */
+main details.fold.bfold>summary h2{display:inline;margin:0;font:inherit;letter-spacing:inherit;text-transform:inherit}
+main details.fold.bfold>.copy{margin:14px 0 22px;max-width:34em}
+main details.fold.bfold{margin-top:0;border-top:0!important;border-bottom:0!important}
+main details.fold.bfold>summary{pointer-events:auto;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0}
+main details.fold.bfold>summary::after{content:'+';border-color:#000000;background:#FF4B1F;color:#000000}
+main details.fold.bfold[open]>summary{padding-bottom:6px}
