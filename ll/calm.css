@@ -451,3 +451,5 @@ main .swing .amt{font-size:96px}
 .hangers .hg small{letter-spacing:-.02em}
 .hangers .hg b{font-size:31px}
 }
+/* a link in the middle of a sentence must not push its line apart (the old rule meant a paragraph that was only a link) */
+main .copy p>a:only-child{display:inline;padding:0}
