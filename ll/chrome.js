@@ -3,7 +3,6 @@
   var d = document;
   d.querySelectorAll('[data-until]').forEach(function (e) { if (Date.now() >= Date.parse(e.getAttribute('data-until'))) e.remove(); });
 
-  if (innerWidth < 700) d.querySelectorAll('details.fold').forEach(function (x) { x.open = false; });
 
   var hd = d.querySelector('header.x-hd');
   if (!hd) return;
@@ -102,4 +101,22 @@
       [].forEach.call(vids, function (v) { io.observe(v); });
     }
   }
+})();
+
+/* round six: menus open when the mouse is over them (they still open on a click or a tap), and the footer lists are open on a computer */
+(function () {
+  var d = document, hd = d.querySelector('header.x-hd');
+  if (hd && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    var t = null;
+    [].forEach.call(hd.querySelectorAll('[data-menu]'), function (b) {
+      if (b.getAttribute('data-menu') === 'mobile') return;
+      b.addEventListener('pointerenter', function () { clearTimeout(t); if (innerWidth > 939 && b.getAttribute('aria-expanded') !== 'true') b.click(); });
+    });
+    hd.addEventListener('pointerenter', function () { clearTimeout(t); });
+    hd.addEventListener('pointerleave', function () {
+      clearTimeout(t);
+      t = setTimeout(function () { var o = hd.querySelector('[data-menu][aria-expanded="true"]'); if (o && o.getAttribute('data-menu') !== 'mobile') o.click(); }, 350);
+    });
+  }
+  if (innerWidth >= 700) [].forEach.call(d.querySelectorAll('details.ft-d'), function (x) { x.open = true; });
 })();
