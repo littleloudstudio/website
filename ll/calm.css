@@ -520,3 +520,18 @@ footer.llx .ft-br{flex:1 1 100%;height:0;grid-column:1/-1}
 /* the Clear Fitness picture keeps its headline in view, and captions run the width of their picture */
 main figure.tfig img[src*="clear-fitness"]{aspect-ratio:4/5;object-position:50% 100%}
 main figure.tfig figcaption{max-width:none}
+
+/* round seven */
+/* Gather & Give: a white gap between the studio green and the group's own green, and the logo on its own */
+main .cs-cover.gg-work{border-top:28px solid #fff}
+main figure.gg-logo{margin:40px 0 0;max-width:620px}
+main figure.gg-logo img{display:block;width:100%;height:auto;border:1px solid rgba(0,0,0,.18)}
+main figure.gg-logo figcaption{margin-top:10px;font-size:15px}
+/* Social media: every caption shown in full */
+main .mo-post .mo-cap{display:block;-webkit-line-clamp:unset;overflow:visible}
+main .mo-post .mo-more{display:none!important}
+/* Websites: the two prices sit side by side on the tag (item 41) */
+main .svc-price .duo:has(.amt + .amt){flex-wrap:nowrap;gap:0;align-items:flex-start}
+main .svc-price .duo:has(.amt + .amt) .amt{font-size:clamp(46px,4.6vw,68px);padding:0 14px}
+main .svc-price .duo:has(.amt + .amt) .amt small{margin-top:6px}
+main .svc-price .duo .amt + .amt{border-left:1px solid rgba(0,0,0,.25)}
