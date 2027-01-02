@@ -591,3 +591,21 @@ main .lf .sw>span{padding:18px 44px}
 main .real.one img.real-use{display:block;width:100%;height:auto;border:1px solid rgba(0,0,0,.18)}
 /* 56: Second Sitting, the website picture at a calmer size */
 @media (min-width:940px){main .cx-one:has(img[src*="ss-site"]){max-width:860px}}
+
+/* round eleven */
+/* 37: the extras sit on white, at a readable size */
+main .adds-band details.fold{margin-top:0;border-top:0!important;border-bottom:0!important}
+main .adds-band .add h3 span{color:var(--loud,#F0501E)}
+main .adds-band .add p{font-size:17px;line-height:1.5}
+main .adds-band .adds{row-gap:6px}
+/* 40: the working demo is the biggest thing in its section, and the section heading leads */
+@media (min-width:940px){
+main .tryit .phone{width:360px;height:744px}
+main .tryit iframe{transform:scale(.9067)}
+main .tryit h3{font-size:var(--t4)}
+}
+/* 86 (part): Paying questions laid out like the questions on the other pages */
+main section.faq .wrap.grid:has(#h-pay){display:block}
+main section.faq .wrap.grid:has(#h-pay)>h2{margin-bottom:18px}
+main .faq-all{margin:18px 0 0}
+main .faq-all a{font-weight:700;text-underline-offset:3px}
