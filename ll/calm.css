@@ -764,3 +764,21 @@ main table.ptable.typ td:nth-child(2),main table.ptable.typ td:nth-child(3){whit
 main table.ptable.typ td:last-child{font-weight:800}
 main p.srcs{margin-top:16px;font-size:var(--t1)}
 @media (max-width:699px){main table.ptable.typ td:nth-child(2),main table.ptable.typ td:nth-child(3){white-space:normal}}
+
+/* round eighteen */
+/* ===== Round eighteen, 2 January 2027: colour A, approved by Stevie at 16:30 =====
+   Off-white (#F3ECDF) is the ground. Green is kept for the opening, the price board and the closing band. Orange is the spark. White is for cards, tags and forms. */
+body{background:#F3ECDF}
+main section.band,main section.band.pghead.slim{background:#F3ECDF}
+.page,#work.hw,#stevie,section.vs-home{background:#F3ECDF!important}
+/* Home: BIG NOISE gets orange behind the letters, like every other page title and the Facebook cover */
+#top svg g[fill="#000000"][stroke-width="4.5"]{fill:#FF4B1F}
+/* Home: Sound familiar comes off green; the price board is a green panel on the off-white */
+section.fam{background:#F3ECDF!important;color:#000000!important}
+section.fam .payoff p,section.fam h2.ph,section.fam p{color:#000000!important}
+#design{background:#F3ECDF!important}
+#design>div{background:#0F4A38}
+#design .notch{background:#F3ECDF!important}
+/* pictures and frames that sat on white keep a quiet edge on the off-white */
+.shot-card img{outline:1px solid rgba(0,0,0,.2)}
+main .cs-cover.gg-work{border-top-color:#F3ECDF}
