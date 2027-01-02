@@ -879,3 +879,11 @@ main section.adds-band:has(#strategy) .adds .add:nth-child(n+4){display:none}
 main section.adds-band:has(#strategy) .adds .add:target{display:block!important}
 main p.adds-more{display:block;margin:14px 0 0;font-size:17px}
 }
+
+/* ===== Round twenty-five, 2 January 2027 (audit fixes 15 and 16): Photo days opens shorter on phones; real posts first on Social media ===== */
+main .realposts .gg-out+.gg-out-cap{margin-bottom:34px}
+main .realposts .gg-out-cap:last-child{margin-bottom:0}
+main .realposts .gg-out img{border:0!important;outline:1px solid rgba(0,0,0,.55);outline-offset:-1px}
+@media(max-width:699px){
+main section.cs-hero figure.hv-cam{max-width:132px!important;margin:2px 0 4px!important}
+}
