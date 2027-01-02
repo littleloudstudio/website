@@ -857,3 +857,5 @@ main section.band.pboard>.wrap{padding:14px 10px 18px;box-shadow:6px 6px 0 #0000
 .rail.four.mini{grid-template-columns:1.1fr .92fr 1.02fr!important}
 @media(min-width:1000px){.rail.grid{grid-template-columns:1.12fr .92fr 1.04fr!important}}
 #work .rail.four.mini .unit a[href="/work/haar"] .win img{object-position:50% 100%}
+@media(min-width:1000px){.rail.grid{padding-left:max(22px,5vw,calc(50% - 480px))!important;padding-right:max(22px,5vw,calc(50% - 480px))!important}
+main .streetsec .gridnote{margin-left:max(22px,5vw,calc(50% - 480px))!important}}
