@@ -695,3 +695,72 @@ main li>div>p{font-size:var(--t1)}
 @media (max-width:699px){#work .rail.four .unit{flex:0 0 64%!important;width:64%!important;min-width:0!important}#work p.all{margin-top:6px!important}#work .sect-h.range{margin-top:34px!important}}
 main li>div>p{font-size:var(--t1)!important}
 @media (max-width:699px){.rail.grid .tolet .win h3{font-size:var(--t4)!important}}
+
+/* round fourteen */
+main .gg-out{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:26px}main .gg-out figure{margin:0}main .gg-out figure{overflow:visible}main .gg-out img{display:block;box-sizing:border-box;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;border:3px solid #000000;transform:none}main .gg-out-cap{margin-top:14px;font-size:var(--t1)}@media (max-width:699px){main .gg-out{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+
+/* round fifteen */
+/* ===== Round fifteen, 2 January 2027: items 56, 57 ===== */
+/* 57. Concept pages: name, line, facts and both pictures fit in the first screen on a computer */
+@media (min-width:1000px){
+ main section.cs-hero .wrap:has(>.cx-pair){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:56px;align-items:start}
+ main section.cs-hero .wrap:has(>.cx-pair)>*{grid-column:1}
+ main section.cs-hero .wrap:has(>.cx-pair)>.cx-pair{grid-column:2;grid-row:1/span 4;margin-top:0;align-self:center}
+ main section.cs-hero .wrap:has(>.cx-pair)>.facts{grid-template-columns:1fr 1fr;margin-top:26px}
+ main section.cs-hero .wrap:has(>.cx-pair)>.facts>div:nth-child(odd){border-left:0}
+ main section.cs-hero .wrap:has(>.cx-pair)>.facts>div:nth-child(n+3){border-top:4px solid #000000}
+ main section.cs-hero .wrap:has(>.cx-pair)>.facts dd{font-size:var(--t3)}
+ main section.cs-hero .wrap:has(>.cx-pair) h1.ll-title svg{max-width:100%!important;height:auto}
+ main section.cs-hero .wrap:has(>.cx-pair) .cx-pair img{max-height:calc(100vh - 190px);width:100%;object-fit:cover}
+}
+/* 56. Second Sitting shorter: the comparison sits beside its words, and the six scenes are a tighter set */
+@media (min-width:1000px){
+ main section[aria-labelledby="h-vs"]>.wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);column-gap:56px;align-items:center}
+ main section[aria-labelledby="h-vs"] .cx-vs{margin-top:0!important}
+ main section[aria-labelledby="h-shots"] .cs-shots:has(>.cs-shot:nth-child(6)){max-width:820px}
+}
+
+/* round sixteen */
+/* ===== Round sixteen, 2 January 2027: item 43, the comparison on Logos and Home ===== */
+.vsx{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);column-gap:56px;align-items:center}
+.vsx h2.ph{margin-bottom:16px}
+.vsx .vsx-t p{margin:0 0 12px;max-width:30em}
+.vsx .vsx-t p.src{font-size:var(--t1);margin-top:16px}
+.vsx .vsx-p{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:640px}
+.vsx figure{margin:0;border:3px solid #000000;background:#ffffff;color:#000000}
+.vsx figure img{display:block;width:100%;height:auto}
+.vsx figcaption{padding:12px 16px 14px;border-top:3px solid #000000;font-size:var(--t1);line-height:1.45;font-weight:400}
+.vsx figcaption b{display:block;font-family:'LL Cond',Impact,sans-serif;font-weight:900;font-stretch:66%;text-transform:uppercase;font-size:var(--t3);line-height:1;margin-bottom:4px}
+.vsx figure.no figcaption b{text-decoration:line-through;text-decoration-thickness:3px}
+section.vs-home{background:#ffffff;color:#000000;padding:var(--sp) var(--pad);border-top:5px solid #000000}
+section.vs-home a.tl{color:#000000}
+@media (max-width:899px){.vsx{grid-template-columns:minmax(0,1fr);row-gap:22px}.vsx .vsx-p{gap:12px;max-width:none}.vsx figcaption{padding:10px 10px 12px}}
+@media (max-width:699px){section.vs-home .vsx figcaption span{display:none}}
+@media (max-width:699px){section.vs-home .vsx-t p:not(.src){display:none}section.vs-home .vsx-t p.src{margin-top:0}section.vs-home .vsx{row-gap:14px}section.vs-home .vsx figcaption b{font-size:var(--t2)}}
+
+/* round seventeen */
+/* ===== Round seventeen, 2 January 2027: items 46, 47, 48 (town, trade and guide pages) ===== */
+/* 46. One right edge: the words column is one readable width and ends where the page ends */
+@media (min-width:1000px){
+ main section.cost>.wrap,main:has(section.cost) section.faq>.wrap.grid{grid-template-columns:minmax(0,1fr) minmax(0,36em)}
+ main section.cost>.wrap>*:not(h2),main section.cost>.wrap>*:not(h2) p,main section.cost>.wrap>*:not(h2) li{max-width:none!important}
+}
+/* 46. Three pictures where there was one */
+main figure.tfig.trio{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:10px}
+main figure.tfig.trio>img{grid-column:1;grid-row:1/span 2;aspect-ratio:4/5!important;width:100%;height:auto;object-fit:cover}
+main figure.tfig.trio>img.tf-s{grid-column:2;grid-row:auto;aspect-ratio:auto!important;width:100%;height:0;min-height:100%;object-fit:cover}
+main figure.tfig.trio>img.tf-s.top{object-position:50% 0}
+main figure.tfig.trio>figcaption{grid-column:1/-1;grid-row:3;margin-top:-10px}
+/* 47. Guides: one picture each */
+main figure.tfig.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+main figure.tfig.duo>img{aspect-ratio:4/5;object-fit:cover;object-position:50% 0}
+main figure.tfig.duo>figcaption{grid-column:1/-1;margin-top:-10px}
+main figure.tfig.wide>img{aspect-ratio:16/10;object-fit:cover;object-position:50% 0}
+main figure.tfig.draw{margin-top:22px}
+main figure.tfig.draw>svg{display:block;width:100%;height:auto;border:4px solid #000000;background:#ffffff}
+main section.cost figure.tfig{margin-top:22px;margin-bottom:0}
+/* 48. Cost guide: what is typical */
+main table.ptable.typ td:nth-child(2),main table.ptable.typ td:nth-child(3){white-space:nowrap}
+main table.ptable.typ td:last-child{font-weight:800}
+main p.srcs{margin-top:16px;font-size:var(--t1)}
+@media (max-width:699px){main table.ptable.typ td:nth-child(2),main table.ptable.typ td:nth-child(3){white-space:normal}}
