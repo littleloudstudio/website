@@ -852,3 +852,8 @@ main section.band.works{background:#F3ECDF!important;border-top:0!important;padd
 main section.band.pboard{padding:26px 12px 30px!important}
 main section.band.pboard>.wrap{padding:14px 10px 18px;box-shadow:6px 6px 0 #000000}
 }
+
+/* ===== Round twenty-three, 2 January 2027: three concepts on the shop window (Low Tide and Side B off Work, Home and the menus) ===== */
+.rail.four.mini{grid-template-columns:1.1fr .92fr 1.02fr!important}
+@media(min-width:1000px){.rail.grid{grid-template-columns:1.12fr .92fr 1.04fr!important}}
+#work .rail.four.mini .unit a[href="/work/haar"] .win img{object-position:50% 100%}
