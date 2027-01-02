@@ -377,3 +377,10 @@ main table.ptable.cmp td:first-child{background:#ffffff!important;color:#000000!
 .payoff{margin-top:30px}
 /* captions line up whether or not a shop has the concept line */
 .unit figcaption:not(:has(.cpt))::before{content:'';display:block;height:20px}
+/* ---- round four (2 Jan): founding offer gone, websites page tidied ---- */
+h2.ph,main h2.ph{text-wrap:balance}
+main .tryit{margin-top:6px;padding-top:0;border-top:0}
+main .tryit .svc-more{gap:0 24px;margin-top:10px}
+main .tryit .svc-more a{font-weight:700;text-underline-offset:3px}
+@media (max-width:700px){main .cs-site:has(>figure.ph){grid-template-columns:minmax(0,3.46fr) minmax(0,1fr)!important;gap:8px;align-items:start}main .cs-site .ph{max-width:none!important}}
+main .tryit .ttxt>p.svc-more{max-width:none}
