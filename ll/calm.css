@@ -859,3 +859,23 @@ main section.band.pboard>.wrap{padding:14px 10px 18px;box-shadow:6px 6px 0 #0000
 #work .rail.four.mini .unit a[href="/work/haar"] .win img{object-position:50% 100%}
 @media(min-width:1000px){.rail.grid{padding-left:max(22px,5vw,calc(50% - 480px))!important;padding-right:max(22px,5vw,calc(50% - 480px))!important}
 main .streetsec .gridnote{margin-left:max(22px,5vw,calc(50% - 480px))!important}}
+
+/* ===== Round twenty-four, 2 January 2027 (audit fix 14, Stevie's click ~19:45): Logos page tightened on phones, nothing cut ===== */
+main p.adds-more{display:none}
+@media(max-width:699px){
+main .lf-g{grid-template-areas:"main mark" "wide wide" "cols cols"!important}
+main .lf.main .st,main .lf.mark .st{padding:16px 10px!important;min-height:0!important}
+main .lf.main .lg{max-width:120px!important}
+main .lf.mark .big{max-width:74px!important}
+main .lf.mark .st{gap:10px!important}
+main .lf.mark .sizes{gap:6px!important;justify-content:center!important;flex-wrap:nowrap}
+main .lf.mark .sizes li{font-size:14px!important}
+main .lf.wide .st{padding:18px 16px!important;min-height:0!important}
+main .lf.wide .lg{max-width:210px!important}
+main .lf.cols .sw{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+main .lf.cols .sw>span{padding:12px 8px!important}
+main .lf figcaption{padding:10px 12px 12px!important}
+main section.adds-band:has(#strategy) .adds .add:nth-child(n+4){display:none}
+main section.adds-band:has(#strategy) .adds .add:target{display:block!important}
+main p.adds-more{display:block;margin:14px 0 0;font-size:17px}
+}
