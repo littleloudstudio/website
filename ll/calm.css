@@ -453,3 +453,22 @@ main .swing .amt{font-size:96px}
 }
 /* a link in the middle of a sentence must not push its line apart (the old rule meant a paragraph that was only a link) */
 main .copy p>a:only-child{display:inline;padding:0}
+
+/* ---------- round five (2 Jan 2027): corrections from the audit fix list ---------- */
+/* 10: caption boxes run the full width of their tile */
+main .lf figcaption{max-width:none}
+/* 8: "from" sits above the price on the hanging tag */
+.hangers .hg b em{display:block;font:800 14px/1 Archivo,Arial,sans-serif;font-style:normal;letter-spacing:0;margin-bottom:3px}
+/* 13: website pictures fill the column, and the Reel lines up with everything else */
+main .cx-one{max-width:none}
+@media (min-width:860px){main .cx-film{grid-template-columns:minmax(0,360px) minmax(0,1fr)}main .cx-film .reelbox,main .cx-film>video{justify-self:start}}
+/* 12: Clear Fitness, the four rules start level with the picture */
+main .rulesx{align-items:start}
+/* 83: three things that go well with a Photo Day sit in one row */
+@media (min-width:900px){main .adds:has(>.add:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 77: the Clear Fitness picture on the home page, lifted so it reads on black */
+#work .reals img[src*="clear-fitness"]{filter:brightness(1.22) contrast(1.04)}
+/* 27: footer links are a proper thumb's height on a phone */
+@media (max-width:699px){footer.llx .x-fl,footer.llx.ft2 .x-foot a.x-fl{display:flex;align-items:center;min-height:44px;padding:6px 0}}
+/* 9: nothing white can show behind the Work menu picture */
+#p-work .x-frames{background:#000000}
