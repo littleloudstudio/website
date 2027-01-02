@@ -472,3 +472,48 @@ main .rulesx{align-items:start}
 @media (max-width:699px){footer.llx .x-fl,footer.llx.ft2 .x-foot a.x-fl{display:flex;align-items:center;min-height:44px;padding:6px 0}}
 /* 9: nothing white can show behind the Work menu picture */
 #p-work .x-frames{background:#000000}
+
+/* ---------- round six (2 Jan 2027): the calmer look Stevie approved. Thick black stays on Little Loud's own objects. ---------- */
+/* 32: fine lines between rows and questions */
+main details.rv,main details{border-width:1px 0 0!important}
+main details.rv:last-of-type,main details:last-of-type{border-bottom:1px solid currentColor!important}
+main ul.rules>li,main .adds .add,main .xmenu>li.xi{border-width:1px 0 0!important}
+main section.band.cs-band{border-top-width:1px!important}
+/* 33: no heavy frame round the work */
+main .lf,main .cs-shot,main .cx-one,main .cs-site figure,main .hero-vis img,main .cx-pair figure,main .mo-post{border:1px solid rgba(0,0,0,.18)!important;box-shadow:none!important}
+main .lf figcaption{border-top:1px solid rgba(0,0,0,.18)!important}
+main .real a.shot-card{border-width:1px!important;box-shadow:none!important}
+/* 34: less bold */
+main ul.rules>li{font-weight:500!important;font-size:var(--t2)!important}
+main summary{font-weight:700!important}
+main li,main dd{font-weight:400}
+main .kind,main .who,main .cpt,main .time{font-weight:600!important}
+/* 35: orange once per screen: the closing form button and second buttons go black */
+main .qfoot button.btn.loud,#start button.awn,main .tick a.btn{background:#000000!important;color:#ffffff!important;--c:#000000!important;--t:#ffffff!important}
+/* 36: The Full Works is an orange panel sitting on the green, not a wall of orange */
+main section.band.works{background:#0F4A38!important;color:#ffffff!important}
+main section.band.works>.wrap{background:#FF4B1F;color:#000000;border:3px solid #000000;padding:clamp(24px,4vw,48px)!important;max-width:1160px;margin-inline:auto}
+/* 114: buttons change colour when the mouse is over them */
+main .btn:hover,main .awnbtn:hover{background:#000000!important;color:#ffffff!important}
+main .btn.dark:hover,main .btn.ink:hover,main .qfoot button.btn.loud:hover,main .tick a.btn:hover,main section.band.works .btn:hover{background:#ffffff!important;color:#000000!important}
+/* 45: post cards in a row share one height */
+main .mo-grid{align-items:stretch}
+main .mo-grid>.mo-post{height:100%}
+/* 46: the picture on town and trade pages fills its column */
+main figure.tfig{max-width:none;width:100%}
+main figure.tfig img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+/* 59: big quotes are smaller on a phone */
+@media (max-width:699px){main blockquote p,main p.q{font-size:22px!important;line-height:1.2!important}}
+/* 89: How I work, the bar titles come down a size */
+main .stgbox summary b{font-size:var(--t4)!important}
+/* 52: the Questions page, every question in groups, one wide column */
+main .faq .wrap.qall{display:block;max-width:920px}
+main .faq .qall h3.qg{font:900 var(--t4)/1 'LL Cond',Archivo,Arial,sans-serif;text-transform:uppercase;margin:44px 0 10px}
+main .faq .qall h3.qg:first-child{margin-top:0}
+/* 60: the footer's extra lists */
+@media (min-width:700px){footer.llx details.ft-d{min-width:170px}}
+footer.llx details.ft-d summary{list-style:none;cursor:pointer;font-size:var(--t1);font-weight:800;color:#F2B417;min-height:32px;display:flex;align-items:center;margin-bottom:6px}
+footer.llx details.ft-d summary::-webkit-details-marker{display:none}
+@media (min-width:700px){footer.llx details.ft-d summary{cursor:default;pointer-events:none}}
+@media (max-width:699px){footer.llx details.ft-d{flex:1 1 100%;grid-column:1/-1;min-width:0;border-top:1px solid rgba(255,255,255,.35)}footer.llx details.ft-d summary{min-height:48px;margin:0}footer.llx details.ft-d summary::after{content:'+';margin-left:auto;font-size:22px}footer.llx details.ft-d[open] summary::after{content:'\2212'}}
+footer.llx .ft-br{flex:1 1 100%;height:0;grid-column:1/-1}
